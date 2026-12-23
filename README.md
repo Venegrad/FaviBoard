@@ -25,7 +25,7 @@ Your shortcuts, settings, and uploaded images stay in your Chrome profile. FaviB
 
 You can search Chrome’s **Bookmarks** and **History** right from your new tab. Each needs your permission. You can turn either off in **Settings**.
 
-[Permissions](manifest.json) · [Source code](src/) · [How FaviBoard handles bookmarks and history](src/newtab/library.js)
+[Privacy policy](PRIVACY.md) · [Permissions](manifest.json) · [Source code](src/) · [How FaviBoard handles bookmarks and history](src/newtab/library.js)
 
 ---
 
