@@ -1,0 +1,296 @@
+{
+  "extensionName": {
+    "message": "FaviBoard – Favoris visuels dans chaque nouvel onglet"
+  },
+  "description": {
+    "message": "Accès rapide aux sites par icônes et groupes, avec thèmes. Retrouvez vos favoris et votre historique Chrome dans un nouvel onglet."
+  },
+  "bookmarks": {
+    "message": "Favoris"
+  },
+  "chromeBookmarks": {
+    "message": "Favoris Chrome"
+  },
+  "settingsTitle": {
+    "message": "Paramètres"
+  },
+  "groups": {
+    "message": "Groupes"
+  },
+  "sites": {
+    "message": "Sites"
+  },
+  "favorites": {
+    "message": "Mes favoris"
+  },
+  "addGroup": {
+    "message": "Nouveau groupe"
+  },
+  "editGroup": {
+    "message": "Modifier le groupe"
+  },
+  "editItem": {
+    "message": "Modifier « $1 »"
+  },
+  "addSite": {
+    "message": "Ajouter un site"
+  },
+  "editSite": {
+    "message": "Modifier le site"
+  },
+  "address": {
+    "message": "Adresse du site"
+  },
+  "name": {
+    "message": "Nom"
+  },
+  "group": {
+    "message": "Groupe"
+  },
+  "save": {
+    "message": "Enregistrer"
+  },
+  "add": {
+    "message": "Ajouter"
+  },
+  "remove": {
+    "message": "Supprimer"
+  },
+  "cancel": {
+    "message": "Annuler"
+  },
+  "dismiss": {
+    "message": "Fermer"
+  },
+  "confirmDelete": {
+    "message": "Supprimer « $1 » ?"
+  },
+  "deleteSite": {
+    "message": "Le raccourci sera retiré de FaviBoard. Vos favoris Chrome resteront intacts."
+  },
+  "deleteGroup": {
+    "message": "Le groupe sera supprimé. Ses sites seront déplacés dans « Mes favoris »."
+  },
+  "theme": {
+    "message": "Thème"
+  },
+  "system": {
+    "message": "Système"
+  },
+  "light": {
+    "message": "Clair"
+  },
+  "dark": {
+    "message": "Sombre"
+  },
+  "background": {
+    "message": "Arrière-plan du nouvel onglet"
+  },
+  "chooseBackground": {
+    "message": "Importer une image"
+  },
+  "resetBackground": {
+    "message": "Rétablir l’arrière-plan par défaut"
+  },
+  "backgroundError": {
+    "message": "Impossible d’ouvrir cette image. Essayez un autre fichier JPG, PNG, WebP, AVIF, GIF ou BMP."
+  },
+  "clock": {
+    "message": "Afficher l’heure et la date"
+  },
+  "consentText": {
+    "message": "Autorisez FaviBoard à afficher vos favoris Chrome et à y effectuer des recherches. Toute suppression exige votre confirmation."
+  },
+  "allow": {
+    "message": "Autoriser l’accès"
+  },
+  "disconnect": {
+    "message": "Retirer l’accès aux favoris"
+  },
+  "denied": {
+    "message": "L’accès aux favoris est désactivé. Vous pouvez toujours ajouter des sites manuellement."
+  },
+  "empty": {
+    "message": "Aucun site dans vos favoris pour le moment."
+  },
+  "pin": {
+    "message": "Ajouter « $1 » à FaviBoard"
+  },
+  "invalidUrl": {
+    "message": "Saisissez une adresse HTTP ou HTTPS valide sans identifiant ni mot de passe."
+  },
+  "invalidName": {
+    "message": "Saisissez un nom de groupe."
+  },
+  "exists": {
+    "message": "Un groupe porte déjà ce nom."
+  },
+  "failed": {
+    "message": "Impossible d’enregistrer les modifications. Réessayez."
+  },
+  "changed": {
+    "message": "Cet élément a été modifié dans un autre onglet. Rouvrez-le."
+  },
+  "history": {
+    "message": "Historique"
+  },
+  "chromeHistory": {
+    "message": "Historique Chrome"
+  },
+  "searchBookmarks": {
+    "message": "Rechercher dans les favoris"
+  },
+  "searchHistory": {
+    "message": "Rechercher dans l’historique"
+  },
+  "historyConsent": {
+    "message": "FaviBoard consulte l’historique Chrome tant que ce panneau est ouvert, sans jamais le stocker ni le transmettre. La suppression d’une page ou de tout l’historique nécessite votre confirmation."
+  },
+  "disconnectHistory": {
+    "message": "Retirer l’accès à l’historique"
+  },
+  "historyDenied": {
+    "message": "L’accès à l’historique est désactivé."
+  },
+  "emptyHistory": {
+    "message": "Votre historique est vide."
+  },
+  "noMatches": {
+    "message": "Aucun résultat."
+  },
+  "today": {
+    "message": "Aujourd’hui"
+  },
+  "yesterday": {
+    "message": "Hier"
+  },
+  "loading": {
+    "message": "Chargement…"
+  },
+  "libraryError": {
+    "message": "Impossible de charger la liste. Rouvrez le panneau."
+  },
+  "defaultBackground": {
+    "message": "Par défaut"
+  },
+  "myImages": {
+    "message": "Mes images"
+  },
+  "myImage": {
+    "message": "Mon image $1"
+  },
+  "removeMyImage": {
+    "message": "Retirer l’image $1"
+  },
+  "removeImage": {
+    "message": "Retirer cette image ?"
+  },
+  "removeImageInfo": {
+    "message": "Les groupes qui utilisent cette image reprendront l’arrière-plan commun. Si c’est l’arrière-plan commun, le paysage d’origine sera rétabli. Le fichier restera sur votre ordinateur."
+  },
+  "wallpaper_orbit": {
+    "message": "Planète aux anneaux"
+  },
+  "wallpaper_citadel": {
+    "message": "Château dans les nuages"
+  },
+  "wallpaper_sanctuary": {
+    "message": "Portail en forêt"
+  },
+  "wallpaper_coast": {
+    "message": "Crique turquoise"
+  },
+  "wallpaper_peaks": {
+    "message": "Sommets enneigés"
+  },
+  "wallpaper_dunes": {
+    "message": "Coucher de soleil dans le désert"
+  },
+  "wallpaper_lanterns": {
+    "message": "Ville des lanternes"
+  },
+  "wallpaper_blossoms": {
+    "message": "Fleurs de cerisier"
+  },
+  "wallpaper_silk": {
+    "message": "Soie violette"
+  },
+  "removeBookmark": {
+    "message": "Supprimer le favori « $1 »"
+  },
+  "removeVisit": {
+    "message": "Retirer « $1 » de l’historique"
+  },
+  "clearHistory": {
+    "message": "Effacer l’historique"
+  },
+  "confirmBookmark": {
+    "message": "Supprimer ce favori ?"
+  },
+  "deleteBookmarkInfo": {
+    "message": "Seul ce favori sera supprimé de Chrome. Vos raccourcis FaviBoard seront conservés."
+  },
+  "confirmVisit": {
+    "message": "Retirer cette page de l’historique ?"
+  },
+  "deleteVisitInfo": {
+    "message": "Chrome supprimera toutes les visites à cette adresse précise. Les autres pages du site et vos favoris seront conservés."
+  },
+  "confirmHistory": {
+    "message": "Effacer tout l’historique Chrome ?"
+  },
+  "clearHistoryInfo": {
+    "message": "Chrome effacera définitivement tout l’historique de navigation, y compris les pages absentes des résultats de recherche. Les favoris et les cookies seront conservés."
+  },
+  "deleteFailed": {
+    "message": "Chrome n’a pas pu terminer la suppression. Vérifiez les autorisations et réessayez."
+  },
+  "groupBackground": {
+    "message": "Arrière-plan du groupe"
+  },
+  "sharedBackground": {
+    "message": "Arrière-plan commun"
+  },
+  "backgroundOverride": {
+    "message": "Ce groupe a son propre arrière-plan. Pour utiliser l’arrière-plan commun, modifiez le groupe et choisissez « Arrière-plan commun »."
+  },
+  "addCurrentPage": {
+    "message": "Ajouter la page actuelle à FaviBoard"
+  },
+  "addToFavorites": {
+    "message": "Ajouter à Mes favoris"
+  },
+  "addToGroup": {
+    "message": "Ajouter à un groupe"
+  },
+  "inFavorites": {
+    "message": "Dans Mes favoris"
+  },
+  "addedToFavorites": {
+    "message": "Page ajoutée à Mes favoris."
+  },
+  "addedToGroup": {
+    "message": "Page ajoutée à « $1 »."
+  },
+  "alreadyInGroup": {
+    "message": "Déjà dans « $1 »"
+  },
+  "unsupportedPage": {
+    "message": "Ouvrez un site et cliquez sur FaviBoard pour enregistrer la page. Seules les adresses HTTP et HTTPS sont acceptées."
+  },
+  "pageChanged": {
+    "message": "La page a changé. Cliquez à nouveau sur l’icône FaviBoard."
+  },
+  "pageReadError": {
+    "message": "Impossible de lire la page actuelle. Rouvrez FaviBoard et réessayez."
+  },
+  "language": {
+    "message": "Langue"
+  },
+  "automatic": {
+    "message": "Automatique"
+  },
+  "createdBy": {
+    "message": "Créé par"
+  }
+}

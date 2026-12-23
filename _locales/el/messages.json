@@ -1,0 +1,296 @@
+{
+  "extensionName": {
+    "message": "FaviBoard – Οπτικοί σελιδοδείκτες στη νέα καρτέλα"
+  },
+  "description": {
+    "message": "Γρήγορη πρόσβαση με εικονίδια, ομάδες και θέματα. Ανοίξτε τους σελιδοδείκτες και το ιστορικό του Chrome στη νέα καρτέλα."
+  },
+  "bookmarks": {
+    "message": "Σελιδοδείκτες"
+  },
+  "chromeBookmarks": {
+    "message": "Σελιδοδείκτες του Chrome"
+  },
+  "settingsTitle": {
+    "message": "Ρυθμίσεις"
+  },
+  "groups": {
+    "message": "Ομάδες"
+  },
+  "sites": {
+    "message": "Ιστότοποι"
+  },
+  "favorites": {
+    "message": "Αγαπημένα"
+  },
+  "addGroup": {
+    "message": "Νέα ομάδα"
+  },
+  "editGroup": {
+    "message": "Επεξεργασία ομάδας"
+  },
+  "editItem": {
+    "message": "Επεξεργασία «$1»"
+  },
+  "addSite": {
+    "message": "Προσθήκη ιστοτόπου"
+  },
+  "editSite": {
+    "message": "Επεξεργασία ιστοτόπου"
+  },
+  "address": {
+    "message": "Διεύθυνση ιστοτόπου"
+  },
+  "name": {
+    "message": "Όνομα"
+  },
+  "group": {
+    "message": "Ομάδα"
+  },
+  "save": {
+    "message": "Αποθήκευση"
+  },
+  "add": {
+    "message": "Προσθήκη"
+  },
+  "remove": {
+    "message": "Διαγραφή"
+  },
+  "cancel": {
+    "message": "Ακύρωση"
+  },
+  "dismiss": {
+    "message": "Κλείσιμο"
+  },
+  "confirmDelete": {
+    "message": "Να διαγραφεί το «$1»;"
+  },
+  "deleteSite": {
+    "message": "Η συντόμευση θα αφαιρεθεί από το FaviBoard. Οι σελιδοδείκτες του Chrome δεν θα αλλάξουν."
+  },
+  "deleteGroup": {
+    "message": "Η ομάδα θα διαγραφεί. Οι ιστότοποί της θα μεταφερθούν στα Αγαπημένα."
+  },
+  "theme": {
+    "message": "Θέμα"
+  },
+  "system": {
+    "message": "Σύστημα"
+  },
+  "light": {
+    "message": "Ανοιχτό"
+  },
+  "dark": {
+    "message": "Σκούρο"
+  },
+  "background": {
+    "message": "Φόντο νέας καρτέλας"
+  },
+  "chooseBackground": {
+    "message": "Μεταφόρτωση δικής σας εικόνας"
+  },
+  "resetBackground": {
+    "message": "Επαναφορά προεπιλεγμένου φόντου"
+  },
+  "backgroundError": {
+    "message": "Δεν ήταν δυνατό το άνοιγμα της εικόνας. Δοκιμάστε άλλο αρχείο JPG, PNG, WebP, AVIF, GIF ή BMP."
+  },
+  "clock": {
+    "message": "Εμφάνιση ώρας και ημερομηνίας"
+  },
+  "consentText": {
+    "message": "Επιτρέψτε στο FaviBoard να εμφανίζει και να αναζητά τους σελιδοδείκτες σας στο Chrome. Οι σελιδοδείκτες διαγράφονται μόνο μετά από επιβεβαίωση."
+  },
+  "allow": {
+    "message": "Να επιτρέπεται η πρόσβαση"
+  },
+  "disconnect": {
+    "message": "Ανάκληση πρόσβασης στους σελιδοδείκτες"
+  },
+  "denied": {
+    "message": "Η πρόσβαση στους σελιδοδείκτες είναι απενεργοποιημένη. Μπορείτε να προσθέτετε ιστοτόπους με μη αυτόματο τρόπο."
+  },
+  "empty": {
+    "message": "Δεν υπάρχουν ακόμη ιστότοποι στους σελιδοδείκτες."
+  },
+  "pin": {
+    "message": "Προσθήκη του «$1» στο FaviBoard"
+  },
+  "invalidUrl": {
+    "message": "Εισαγάγετε έγκυρη διεύθυνση HTTP ή HTTPS χωρίς όνομα χρήστη ή κωδικό πρόσβασης."
+  },
+  "invalidName": {
+    "message": "Εισαγάγετε όνομα ομάδας."
+  },
+  "exists": {
+    "message": "Υπάρχει ήδη ομάδα με αυτό το όνομα."
+  },
+  "failed": {
+    "message": "Η αποθήκευση απέτυχε. Δοκιμάστε ξανά."
+  },
+  "changed": {
+    "message": "Αυτό το στοιχείο άλλαξε σε άλλη καρτέλα. Ανοίξτε το ξανά."
+  },
+  "history": {
+    "message": "Ιστορικό"
+  },
+  "chromeHistory": {
+    "message": "Ιστορικό του Chrome"
+  },
+  "searchBookmarks": {
+    "message": "Αναζήτηση σελιδοδεικτών"
+  },
+  "searchHistory": {
+    "message": "Αναζήτηση στο ιστορικό"
+  },
+  "historyConsent": {
+    "message": "Το FaviBoard διαβάζει το ιστορικό του Chrome μόνο όσο αυτό το πλαίσιο είναι ανοιχτό. Δεν το αποθηκεύει ούτε το στέλνει ποτέ. Η αφαίρεση σελίδας ή η εκκαθάριση του ιστορικού απαιτεί επιβεβαίωση."
+  },
+  "disconnectHistory": {
+    "message": "Ανάκληση πρόσβασης στο ιστορικό"
+  },
+  "historyDenied": {
+    "message": "Η πρόσβαση στο ιστορικό είναι απενεργοποιημένη."
+  },
+  "emptyHistory": {
+    "message": "Δεν υπάρχουν ακόμη σελίδες στο ιστορικό."
+  },
+  "noMatches": {
+    "message": "Δεν βρέθηκαν αποτελέσματα."
+  },
+  "today": {
+    "message": "Σήμερα"
+  },
+  "yesterday": {
+    "message": "Χθες"
+  },
+  "loading": {
+    "message": "Φόρτωση…"
+  },
+  "libraryError": {
+    "message": "Η φόρτωση της λίστας απέτυχε. Ανοίξτε ξανά το πλαίσιο."
+  },
+  "defaultBackground": {
+    "message": "Προεπιλογή"
+  },
+  "myImages": {
+    "message": "Οι εικόνες μου"
+  },
+  "myImage": {
+    "message": "Η εικόνα μου $1"
+  },
+  "removeMyImage": {
+    "message": "Αφαίρεση εικόνας $1"
+  },
+  "removeImage": {
+    "message": "Να αφαιρεθεί αυτή η εικόνα;"
+  },
+  "removeImageInfo": {
+    "message": "Οι ομάδες με αυτή την εικόνα θα χρησιμοποιούν το κοινό φόντο. Αν είναι το κοινό φόντο, θα επανέλθει το αρχικό τοπίο. Το αρχείο θα παραμείνει στον υπολογιστή σας."
+  },
+  "wallpaper_orbit": {
+    "message": "Πλανήτης με δακτυλίους"
+  },
+  "wallpaper_citadel": {
+    "message": "Κάστρο στα σύννεφα"
+  },
+  "wallpaper_sanctuary": {
+    "message": "Πύλη στο δάσος"
+  },
+  "wallpaper_coast": {
+    "message": "Τιρκουάζ όρμος"
+  },
+  "wallpaper_peaks": {
+    "message": "Χιονισμένες κορυφές"
+  },
+  "wallpaper_dunes": {
+    "message": "Ηλιοβασίλεμα στην έρημο"
+  },
+  "wallpaper_lanterns": {
+    "message": "Πόλη των φαναριών"
+  },
+  "wallpaper_blossoms": {
+    "message": "Άνθη κερασιάς"
+  },
+  "wallpaper_silk": {
+    "message": "Μοβ μετάξι"
+  },
+  "removeBookmark": {
+    "message": "Διαγραφή σελιδοδείκτη «$1»"
+  },
+  "removeVisit": {
+    "message": "Αφαίρεση του «$1» από το ιστορικό"
+  },
+  "clearHistory": {
+    "message": "Εκκαθάριση ιστορικού"
+  },
+  "confirmBookmark": {
+    "message": "Να διαγραφεί αυτός ο σελιδοδείκτης;"
+  },
+  "deleteBookmarkInfo": {
+    "message": "Μόνο αυτός ο σελιδοδείκτης θα αφαιρεθεί από το Chrome. Οι συντομεύσεις στο FaviBoard θα παραμείνουν."
+  },
+  "confirmVisit": {
+    "message": "Να αφαιρεθεί αυτή η σελίδα από το ιστορικό;"
+  },
+  "deleteVisitInfo": {
+    "message": "Το Chrome θα αφαιρέσει όλες τις επισκέψεις στη συγκεκριμένη ακριβώς διεύθυνση. Οι άλλες σελίδες του ιστοτόπου και οι σελιδοδείκτες σας θα παραμείνουν."
+  },
+  "confirmHistory": {
+    "message": "Να διαγραφεί όλο το ιστορικό του Chrome;"
+  },
+  "clearHistoryInfo": {
+    "message": "Το Chrome θα διαγράψει οριστικά όλο το ιστορικό περιήγησης, μαζί με τις σελίδες εκτός των αποτελεσμάτων αναζήτησης. Η ενέργεια δεν αναιρείται. Οι σελιδοδείκτες και τα cookie θα παραμείνουν."
+  },
+  "deleteFailed": {
+    "message": "Το Chrome δεν ολοκλήρωσε τη διαγραφή. Ελέγξτε τα δικαιώματα και δοκιμάστε ξανά."
+  },
+  "groupBackground": {
+    "message": "Φόντο ομάδας"
+  },
+  "sharedBackground": {
+    "message": "Κοινό φόντο"
+  },
+  "backgroundOverride": {
+    "message": "Αυτή η ομάδα έχει δικό της φόντο. Για να χρησιμοποιήσετε το κοινό φόντο, επεξεργαστείτε την ομάδα και επιλέξτε «Κοινό φόντο»."
+  },
+  "addCurrentPage": {
+    "message": "Προσθήκη τρέχουσας σελίδας στο FaviBoard"
+  },
+  "addToFavorites": {
+    "message": "Προσθήκη στα Αγαπημένα"
+  },
+  "addToGroup": {
+    "message": "Προσθήκη σε ομάδα"
+  },
+  "inFavorites": {
+    "message": "Στα Αγαπημένα"
+  },
+  "addedToFavorites": {
+    "message": "Προστέθηκε στα Αγαπημένα."
+  },
+  "addedToGroup": {
+    "message": "Προστέθηκε στην ομάδα «$1»."
+  },
+  "alreadyInGroup": {
+    "message": "Ήδη στην ομάδα «$1»"
+  },
+  "unsupportedPage": {
+    "message": "Ανοίξτε έναν ιστότοπο και κάντε κλικ στο FaviBoard για να αποθηκεύσετε τη σελίδα. Υποστηρίζονται μόνο διευθύνσεις HTTP και HTTPS."
+  },
+  "pageChanged": {
+    "message": "Η σελίδα άλλαξε. Κάντε ξανά κλικ στο εικονίδιο του FaviBoard."
+  },
+  "pageReadError": {
+    "message": "Δεν ήταν δυνατή η ανάγνωση της τρέχουσας σελίδας. Ανοίξτε ξανά το FaviBoard και δοκιμάστε πάλι."
+  },
+  "language": {
+    "message": "Γλώσσα"
+  },
+  "automatic": {
+    "message": "Αυτόματα"
+  },
+  "createdBy": {
+    "message": "Δημιουργός"
+  }
+}

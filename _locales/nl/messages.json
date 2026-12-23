@@ -1,0 +1,296 @@
+{
+  "extensionName": {
+    "message": "FaviBoard – Visuele bladwijzers op je nieuwe tabblad"
+  },
+  "description": {
+    "message": "Snel naar je sites met pictogrammen, groepen en thema’s. Open je Chrome-bladwijzers en geschiedenis op een nieuw tabblad."
+  },
+  "bookmarks": {
+    "message": "Bladwijzers"
+  },
+  "chromeBookmarks": {
+    "message": "Chrome-bladwijzers"
+  },
+  "settingsTitle": {
+    "message": "Instellingen"
+  },
+  "groups": {
+    "message": "Groepen"
+  },
+  "sites": {
+    "message": "Sites"
+  },
+  "favorites": {
+    "message": "Favorieten"
+  },
+  "addGroup": {
+    "message": "Nieuwe groep"
+  },
+  "editGroup": {
+    "message": "Groep bewerken"
+  },
+  "editItem": {
+    "message": "‘$1’ bewerken"
+  },
+  "addSite": {
+    "message": "Site toevoegen"
+  },
+  "editSite": {
+    "message": "Site bewerken"
+  },
+  "address": {
+    "message": "Webadres"
+  },
+  "name": {
+    "message": "Naam"
+  },
+  "group": {
+    "message": "Groep"
+  },
+  "save": {
+    "message": "Opslaan"
+  },
+  "add": {
+    "message": "Toevoegen"
+  },
+  "remove": {
+    "message": "Verwijderen"
+  },
+  "cancel": {
+    "message": "Annuleren"
+  },
+  "dismiss": {
+    "message": "Sluiten"
+  },
+  "confirmDelete": {
+    "message": "‘$1’ verwijderen?"
+  },
+  "deleteSite": {
+    "message": "De snelkoppeling verdwijnt uit FaviBoard. Je Chrome-bladwijzers blijven behouden."
+  },
+  "deleteGroup": {
+    "message": "De groep verdwijnt. De sites worden naar Favorieten verplaatst."
+  },
+  "theme": {
+    "message": "Thema"
+  },
+  "system": {
+    "message": "Systeem"
+  },
+  "light": {
+    "message": "Licht"
+  },
+  "dark": {
+    "message": "Donker"
+  },
+  "background": {
+    "message": "Achtergrond van nieuw tabblad"
+  },
+  "chooseBackground": {
+    "message": "Eigen afbeelding uploaden"
+  },
+  "resetBackground": {
+    "message": "Standaardachtergrond herstellen"
+  },
+  "backgroundError": {
+    "message": "Kan de afbeelding niet openen. Probeer een ander JPG-, PNG-, WebP-, AVIF-, GIF- of BMP-bestand."
+  },
+  "clock": {
+    "message": "Klok en datum tonen"
+  },
+  "consentText": {
+    "message": "Geef FaviBoard toestemming om je Chrome-bladwijzers te tonen en te doorzoeken. Ze worden alleen na je bevestiging verwijderd."
+  },
+  "allow": {
+    "message": "Toegang toestaan"
+  },
+  "disconnect": {
+    "message": "Toegang tot bladwijzers intrekken"
+  },
+  "denied": {
+    "message": "Toegang tot bladwijzers staat uit. Je kunt nog steeds handmatig sites toevoegen."
+  },
+  "empty": {
+    "message": "Nog geen sites als bladwijzer opgeslagen."
+  },
+  "pin": {
+    "message": "‘$1’ toevoegen aan FaviBoard"
+  },
+  "invalidUrl": {
+    "message": "Voer een geldig HTTP- of HTTPS-adres in zonder gebruikersnaam of wachtwoord."
+  },
+  "invalidName": {
+    "message": "Voer een groepsnaam in."
+  },
+  "exists": {
+    "message": "Er bestaat al een groep met deze naam."
+  },
+  "failed": {
+    "message": "Opslaan is mislukt. Probeer het opnieuw."
+  },
+  "changed": {
+    "message": "Dit item is op een ander tabblad gewijzigd. Open het opnieuw."
+  },
+  "history": {
+    "message": "Geschiedenis"
+  },
+  "chromeHistory": {
+    "message": "Chrome-geschiedenis"
+  },
+  "searchBookmarks": {
+    "message": "Bladwijzers doorzoeken"
+  },
+  "searchHistory": {
+    "message": "Geschiedenis doorzoeken"
+  },
+  "historyConsent": {
+    "message": "FaviBoard leest je Chrome-geschiedenis zolang dit paneel open is en slaat deze nooit op of stuurt deze nooit door. Je moet bevestigen dat je een pagina wilt verwijderen of de geschiedenis wilt wissen."
+  },
+  "disconnectHistory": {
+    "message": "Toegang tot geschiedenis intrekken"
+  },
+  "historyDenied": {
+    "message": "Toegang tot geschiedenis staat uit."
+  },
+  "emptyHistory": {
+    "message": "Nog geen pagina’s in je geschiedenis."
+  },
+  "noMatches": {
+    "message": "Geen resultaten."
+  },
+  "today": {
+    "message": "Vandaag"
+  },
+  "yesterday": {
+    "message": "Gisteren"
+  },
+  "loading": {
+    "message": "Laden…"
+  },
+  "libraryError": {
+    "message": "Kan de lijst niet laden. Open het paneel opnieuw."
+  },
+  "defaultBackground": {
+    "message": "Standaard"
+  },
+  "myImages": {
+    "message": "Mijn afbeeldingen"
+  },
+  "myImage": {
+    "message": "Mijn afbeelding $1"
+  },
+  "removeMyImage": {
+    "message": "Afbeelding $1 verwijderen"
+  },
+  "removeImage": {
+    "message": "Deze afbeelding verwijderen?"
+  },
+  "removeImageInfo": {
+    "message": "Groepen met deze afbeelding krijgen de gedeelde achtergrond. Als dit de gedeelde achtergrond is, wordt het oorspronkelijke landschap hersteld. Het bestand blijft op je computer staan."
+  },
+  "wallpaper_orbit": {
+    "message": "Planeet met ringen"
+  },
+  "wallpaper_citadel": {
+    "message": "Kasteel in de wolken"
+  },
+  "wallpaper_sanctuary": {
+    "message": "Poort in het bos"
+  },
+  "wallpaper_coast": {
+    "message": "Turquoise baai"
+  },
+  "wallpaper_peaks": {
+    "message": "Besneeuwde toppen"
+  },
+  "wallpaper_dunes": {
+    "message": "Zonsondergang in de woestijn"
+  },
+  "wallpaper_lanterns": {
+    "message": "Stad van lantaarns"
+  },
+  "wallpaper_blossoms": {
+    "message": "Kersenbloesem"
+  },
+  "wallpaper_silk": {
+    "message": "Paarse zijde"
+  },
+  "removeBookmark": {
+    "message": "Bladwijzer ‘$1’ verwijderen"
+  },
+  "removeVisit": {
+    "message": "‘$1’ uit geschiedenis verwijderen"
+  },
+  "clearHistory": {
+    "message": "Geschiedenis wissen"
+  },
+  "confirmBookmark": {
+    "message": "Deze bladwijzer verwijderen?"
+  },
+  "deleteBookmarkInfo": {
+    "message": "Alleen deze bladwijzer wordt uit Chrome verwijderd. Je FaviBoard-snelkoppelingen blijven staan."
+  },
+  "confirmVisit": {
+    "message": "Deze pagina uit de geschiedenis verwijderen?"
+  },
+  "deleteVisitInfo": {
+    "message": "Chrome verwijdert alle bezoeken aan dit exacte adres. Andere pagina’s van deze site en je bladwijzers blijven behouden."
+  },
+  "confirmHistory": {
+    "message": "Alle Chrome-geschiedenis wissen?"
+  },
+  "clearHistoryInfo": {
+    "message": "Chrome wist je volledige browsegeschiedenis, ook pagina’s buiten de zoekresultaten. Dit kan niet ongedaan worden gemaakt. Bladwijzers en cookies blijven behouden."
+  },
+  "deleteFailed": {
+    "message": "Verwijderen in Chrome is mislukt. Controleer de rechten en probeer het opnieuw."
+  },
+  "groupBackground": {
+    "message": "Groepsachtergrond"
+  },
+  "sharedBackground": {
+    "message": "Gedeelde achtergrond"
+  },
+  "backgroundOverride": {
+    "message": "Deze groep heeft een eigen achtergrond. Bewerk de groep en kies ‘Gedeelde achtergrond’ om de gedeelde versie te gebruiken."
+  },
+  "addCurrentPage": {
+    "message": "Huidige pagina toevoegen aan FaviBoard"
+  },
+  "addToFavorites": {
+    "message": "Toevoegen aan Favorieten"
+  },
+  "addToGroup": {
+    "message": "Toevoegen aan een groep"
+  },
+  "inFavorites": {
+    "message": "In Favorieten"
+  },
+  "addedToFavorites": {
+    "message": "Toegevoegd aan Favorieten."
+  },
+  "addedToGroup": {
+    "message": "Toegevoegd aan ‘$1’."
+  },
+  "alreadyInGroup": {
+    "message": "Staat al in ‘$1’"
+  },
+  "unsupportedPage": {
+    "message": "Open een website en klik op FaviBoard om de pagina op te slaan. Alleen HTTP- en HTTPS-adressen worden ondersteund."
+  },
+  "pageChanged": {
+    "message": "De pagina is gewijzigd. Klik opnieuw op het FaviBoard-pictogram."
+  },
+  "pageReadError": {
+    "message": "Kan de huidige pagina niet lezen. Open FaviBoard opnieuw en probeer het nog eens."
+  },
+  "language": {
+    "message": "Taal"
+  },
+  "automatic": {
+    "message": "Automatisch"
+  },
+  "createdBy": {
+    "message": "Gemaakt door"
+  }
+}

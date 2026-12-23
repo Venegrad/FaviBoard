@@ -1,0 +1,296 @@
+{
+  "extensionName": {
+    "message": "FaviBoard — Dấu trang trực quan trên thẻ mới"
+  },
+  "description": {
+    "message": "Truy cập nhanh với biểu tượng trang web, nhóm và giao diện. Mở dấu trang và nhật ký Chrome ngay trên thẻ mới."
+  },
+  "bookmarks": {
+    "message": "Dấu trang"
+  },
+  "chromeBookmarks": {
+    "message": "Dấu trang Chrome"
+  },
+  "settingsTitle": {
+    "message": "Cài đặt"
+  },
+  "groups": {
+    "message": "Nhóm"
+  },
+  "sites": {
+    "message": "Trang web"
+  },
+  "favorites": {
+    "message": "Yêu thích"
+  },
+  "addGroup": {
+    "message": "Nhóm mới"
+  },
+  "editGroup": {
+    "message": "Chỉnh sửa nhóm"
+  },
+  "editItem": {
+    "message": "Chỉnh sửa “$1”"
+  },
+  "addSite": {
+    "message": "Thêm trang web"
+  },
+  "editSite": {
+    "message": "Chỉnh sửa trang web"
+  },
+  "address": {
+    "message": "Địa chỉ trang web"
+  },
+  "name": {
+    "message": "Tên"
+  },
+  "group": {
+    "message": "Nhóm"
+  },
+  "save": {
+    "message": "Lưu"
+  },
+  "add": {
+    "message": "Thêm"
+  },
+  "remove": {
+    "message": "Xóa"
+  },
+  "cancel": {
+    "message": "Hủy"
+  },
+  "dismiss": {
+    "message": "Đóng"
+  },
+  "confirmDelete": {
+    "message": "Xóa “$1”?"
+  },
+  "deleteSite": {
+    "message": "Lối tắt sẽ bị xóa khỏi FaviBoard. Dấu trang Chrome vẫn giữ nguyên."
+  },
+  "deleteGroup": {
+    "message": "Nhóm sẽ bị xóa. Các trang web trong nhóm sẽ được chuyển vào mục Yêu thích."
+  },
+  "theme": {
+    "message": "Giao diện"
+  },
+  "system": {
+    "message": "Hệ thống"
+  },
+  "light": {
+    "message": "Sáng"
+  },
+  "dark": {
+    "message": "Tối"
+  },
+  "background": {
+    "message": "Hình nền thẻ mới"
+  },
+  "chooseBackground": {
+    "message": "Tải ảnh của bạn lên"
+  },
+  "resetBackground": {
+    "message": "Khôi phục hình nền mặc định"
+  },
+  "backgroundError": {
+    "message": "Không mở được ảnh này. Hãy thử một tệp JPG, PNG, WebP, AVIF, GIF hoặc BMP khác."
+  },
+  "clock": {
+    "message": "Hiện đồng hồ và ngày tháng"
+  },
+  "consentText": {
+    "message": "Cho phép FaviBoard hiển thị và tìm kiếm trong dấu trang Chrome của bạn. Dấu trang chỉ bị xóa sau khi bạn xác nhận."
+  },
+  "allow": {
+    "message": "Cho phép truy cập"
+  },
+  "disconnect": {
+    "message": "Thu hồi quyền truy cập dấu trang"
+  },
+  "denied": {
+    "message": "Quyền truy cập dấu trang đã tắt. Bạn vẫn có thể thêm trang web theo cách thủ công."
+  },
+  "empty": {
+    "message": "Bạn chưa đánh dấu trang web nào."
+  },
+  "pin": {
+    "message": "Thêm “$1” vào FaviBoard"
+  },
+  "invalidUrl": {
+    "message": "Nhập địa chỉ HTTP hoặc HTTPS hợp lệ không chứa tên đăng nhập hay mật khẩu."
+  },
+  "invalidName": {
+    "message": "Nhập tên nhóm."
+  },
+  "exists": {
+    "message": "Đã có nhóm mang tên này."
+  },
+  "failed": {
+    "message": "Không lưu được thay đổi. Hãy thử lại."
+  },
+  "changed": {
+    "message": "Mục này đã thay đổi trên thẻ khác. Hãy mở lại."
+  },
+  "history": {
+    "message": "Nhật ký"
+  },
+  "chromeHistory": {
+    "message": "Nhật ký Chrome"
+  },
+  "searchBookmarks": {
+    "message": "Tìm trong dấu trang"
+  },
+  "searchHistory": {
+    "message": "Tìm trong nhật ký"
+  },
+  "historyConsent": {
+    "message": "FaviBoard chỉ đọc nhật ký Chrome khi bảng này đang mở. Tiện ích không bao giờ lưu hoặc gửi nhật ký của bạn. Bạn cần xác nhận trước khi xóa một trang hoặc toàn bộ nhật ký."
+  },
+  "disconnectHistory": {
+    "message": "Thu hồi quyền truy cập nhật ký"
+  },
+  "historyDenied": {
+    "message": "Quyền truy cập nhật ký đã tắt."
+  },
+  "emptyHistory": {
+    "message": "Chưa có trang nào trong nhật ký."
+  },
+  "noMatches": {
+    "message": "Không tìm thấy kết quả."
+  },
+  "today": {
+    "message": "Hôm nay"
+  },
+  "yesterday": {
+    "message": "Hôm qua"
+  },
+  "loading": {
+    "message": "Đang tải…"
+  },
+  "libraryError": {
+    "message": "Không tải được danh sách. Hãy mở lại bảng."
+  },
+  "defaultBackground": {
+    "message": "Mặc định"
+  },
+  "myImages": {
+    "message": "Ảnh của tôi"
+  },
+  "myImage": {
+    "message": "Ảnh của tôi $1"
+  },
+  "removeMyImage": {
+    "message": "Xóa ảnh $1"
+  },
+  "removeImage": {
+    "message": "Xóa ảnh này?"
+  },
+  "removeImageInfo": {
+    "message": "Các nhóm đang dùng ảnh này sẽ chuyển sang hình nền chung. Nếu đây là hình nền chung, ảnh phong cảnh ban đầu sẽ được khôi phục. Tệp trên máy tính của bạn vẫn được giữ lại."
+  },
+  "wallpaper_orbit": {
+    "message": "Hành tinh có vành đai"
+  },
+  "wallpaper_citadel": {
+    "message": "Lâu đài trên mây"
+  },
+  "wallpaper_sanctuary": {
+    "message": "Cánh cổng giữa rừng"
+  },
+  "wallpaper_coast": {
+    "message": "Vịnh xanh ngọc"
+  },
+  "wallpaper_peaks": {
+    "message": "Đỉnh núi phủ tuyết"
+  },
+  "wallpaper_dunes": {
+    "message": "Hoàng hôn trên sa mạc"
+  },
+  "wallpaper_lanterns": {
+    "message": "Thành phố đèn lồng"
+  },
+  "wallpaper_blossoms": {
+    "message": "Hoa anh đào"
+  },
+  "wallpaper_silk": {
+    "message": "Lụa tím"
+  },
+  "removeBookmark": {
+    "message": "Xóa dấu trang “$1”"
+  },
+  "removeVisit": {
+    "message": "Xóa “$1” khỏi nhật ký"
+  },
+  "clearHistory": {
+    "message": "Xóa nhật ký"
+  },
+  "confirmBookmark": {
+    "message": "Xóa dấu trang này?"
+  },
+  "deleteBookmarkInfo": {
+    "message": "Chỉ dấu trang này bị xóa khỏi Chrome. Các lối tắt trên FaviBoard vẫn được giữ lại."
+  },
+  "confirmVisit": {
+    "message": "Xóa trang này khỏi nhật ký?"
+  },
+  "deleteVisitInfo": {
+    "message": "Chrome sẽ xóa mọi lượt truy cập vào đúng địa chỉ này. Các trang khác trên cùng trang web và dấu trang của bạn vẫn được giữ lại."
+  },
+  "confirmHistory": {
+    "message": "Xóa toàn bộ nhật ký Chrome?"
+  },
+  "clearHistoryInfo": {
+    "message": "Chrome sẽ xóa nhật ký duyệt web từ trước đến nay, kể cả các trang không có trong kết quả tìm kiếm. Bạn không thể hoàn tác thao tác này. Dấu trang và cookie vẫn được giữ lại."
+  },
+  "deleteFailed": {
+    "message": "Chrome không thể hoàn tất thao tác xóa. Hãy kiểm tra quyền và thử lại."
+  },
+  "groupBackground": {
+    "message": "Hình nền nhóm"
+  },
+  "sharedBackground": {
+    "message": "Hình nền chung"
+  },
+  "backgroundOverride": {
+    "message": "Nhóm này có hình nền riêng. Để dùng hình nền chung, hãy chỉnh sửa nhóm rồi chọn “Hình nền chung”."
+  },
+  "addCurrentPage": {
+    "message": "Thêm trang hiện tại vào FaviBoard"
+  },
+  "addToFavorites": {
+    "message": "Thêm vào mục Yêu thích"
+  },
+  "addToGroup": {
+    "message": "Thêm vào nhóm"
+  },
+  "inFavorites": {
+    "message": "Trong mục Yêu thích"
+  },
+  "addedToFavorites": {
+    "message": "Đã thêm vào mục Yêu thích."
+  },
+  "addedToGroup": {
+    "message": "Đã thêm vào “$1”."
+  },
+  "alreadyInGroup": {
+    "message": "Đã có trong “$1”"
+  },
+  "unsupportedPage": {
+    "message": "Mở trang web rồi nhấp vào FaviBoard để lưu trang. Chỉ hỗ trợ địa chỉ HTTP và HTTPS."
+  },
+  "pageChanged": {
+    "message": "Trang đã thay đổi. Hãy nhấp lại vào biểu tượng FaviBoard."
+  },
+  "pageReadError": {
+    "message": "Không đọc được trang hiện tại. Hãy mở lại FaviBoard và thử lại."
+  },
+  "language": {
+    "message": "Ngôn ngữ"
+  },
+  "automatic": {
+    "message": "Tự động"
+  },
+  "createdBy": {
+    "message": "Nhà phát triển"
+  }
+}

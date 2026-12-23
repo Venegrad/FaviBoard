@@ -1,0 +1,296 @@
+{
+  "extensionName": {
+    "message": "FaviBoard – Leabharmharcanna amhairc ar chluaisín nua"
+  },
+  "description": {
+    "message": "Rochtain thapa le deilbhíní, grúpaí agus téamaí. Oscail leabharmharcanna agus stair Chrome ar chluaisín nua."
+  },
+  "bookmarks": {
+    "message": "Leabharmharcanna"
+  },
+  "chromeBookmarks": {
+    "message": "Leabharmharcanna Chrome"
+  },
+  "settingsTitle": {
+    "message": "Socruithe"
+  },
+  "groups": {
+    "message": "Grúpaí"
+  },
+  "sites": {
+    "message": "Suíomhanna"
+  },
+  "favorites": {
+    "message": "Ceanáin"
+  },
+  "addGroup": {
+    "message": "Grúpa nua"
+  },
+  "editGroup": {
+    "message": "Cuir grúpa in eagar"
+  },
+  "editItem": {
+    "message": "Cuir “$1” in eagar"
+  },
+  "addSite": {
+    "message": "Cuir suíomh leis"
+  },
+  "editSite": {
+    "message": "Cuir suíomh in eagar"
+  },
+  "address": {
+    "message": "Seoladh gréasáin"
+  },
+  "name": {
+    "message": "Ainm"
+  },
+  "group": {
+    "message": "Grúpa"
+  },
+  "save": {
+    "message": "Sábháil"
+  },
+  "add": {
+    "message": "Cuir leis"
+  },
+  "remove": {
+    "message": "Scrios"
+  },
+  "cancel": {
+    "message": "Cealaigh"
+  },
+  "dismiss": {
+    "message": "Dún"
+  },
+  "confirmDelete": {
+    "message": "An bhfuil fonn ort “$1” a scriosadh?"
+  },
+  "deleteSite": {
+    "message": "Bainfear an t-aicearra de FaviBoard. Ní athrófar do leabharmharcanna in Chrome."
+  },
+  "deleteGroup": {
+    "message": "Scriosfar an grúpa. Bogfar a chuid suíomhanna go dtí na Ceanáin."
+  },
+  "theme": {
+    "message": "Téama"
+  },
+  "system": {
+    "message": "An córas"
+  },
+  "light": {
+    "message": "Geal"
+  },
+  "dark": {
+    "message": "Dorcha"
+  },
+  "background": {
+    "message": "Cúlra an chluaisín nua"
+  },
+  "chooseBackground": {
+    "message": "Uaslódáil d’íomhá féin"
+  },
+  "resetBackground": {
+    "message": "Athchóirigh an cúlra réamhshocraithe"
+  },
+  "backgroundError": {
+    "message": "Níorbh fhéidir an íomhá a oscailt. Bain triail as comhad eile JPG, PNG, WebP, AVIF, GIF nó BMP."
+  },
+  "clock": {
+    "message": "Taispeáin an clog agus an dáta"
+  },
+  "consentText": {
+    "message": "Lig do FaviBoard do leabharmharcanna Chrome a thaispeáint agus a chuardach. Ní scriosfar iad gan do dheimhniú."
+  },
+  "allow": {
+    "message": "Ceadaigh rochtain"
+  },
+  "disconnect": {
+    "message": "Cúlghair rochtain ar leabharmharcanna"
+  },
+  "denied": {
+    "message": "Tá rochtain ar leabharmharcanna múchta. Is féidir leat suíomhanna a chur leis de láimh fós."
+  },
+  "empty": {
+    "message": "Níl aon suíomhanna sna leabharmharcanna fós."
+  },
+  "pin": {
+    "message": "Cuir “$1” le FaviBoard"
+  },
+  "invalidUrl": {
+    "message": "Cuir isteach seoladh bailí HTTP nó HTTPS gan ainm úsáideora ná pasfhocal."
+  },
+  "invalidName": {
+    "message": "Cuir isteach ainm grúpa."
+  },
+  "exists": {
+    "message": "Tá grúpa ann cheana leis an ainm sin."
+  },
+  "failed": {
+    "message": "Níorbh fhéidir na hathruithe a shábháil. Bain triail eile as."
+  },
+  "changed": {
+    "message": "Athraíodh an mhír seo i gcluaisín eile. Oscail arís í."
+  },
+  "history": {
+    "message": "Stair"
+  },
+  "chromeHistory": {
+    "message": "Stair Chrome"
+  },
+  "searchBookmarks": {
+    "message": "Cuardaigh leabharmharcanna"
+  },
+  "searchHistory": {
+    "message": "Cuardaigh an stair"
+  },
+  "historyConsent": {
+    "message": "Ní léann FaviBoard stair Chrome ach nuair atá an painéal seo ar oscailt. Ní stórálann ná ní sheolann sé do stair riamh. Ní mór duit baint leathanaigh nó glanadh na staire a dheimhniú."
+  },
+  "disconnectHistory": {
+    "message": "Cúlghair rochtain ar an stair"
+  },
+  "historyDenied": {
+    "message": "Tá rochtain ar an stair múchta."
+  },
+  "emptyHistory": {
+    "message": "Níl aon leathanaigh sa stair fós."
+  },
+  "noMatches": {
+    "message": "Níor aimsíodh aon toradh."
+  },
+  "today": {
+    "message": "Inniu"
+  },
+  "yesterday": {
+    "message": "Inné"
+  },
+  "loading": {
+    "message": "Á luchtú…"
+  },
+  "libraryError": {
+    "message": "Níorbh fhéidir an liosta a luchtú. Oscail an painéal arís."
+  },
+  "defaultBackground": {
+    "message": "Réamhshocrú"
+  },
+  "myImages": {
+    "message": "M’íomhánna"
+  },
+  "myImage": {
+    "message": "M’íomhá $1"
+  },
+  "removeMyImage": {
+    "message": "Bain íomhá $1"
+  },
+  "removeImage": {
+    "message": "An bhfuil fonn ort an íomhá seo a bhaint?"
+  },
+  "removeImageInfo": {
+    "message": "Úsáidfidh na grúpaí a bhfuil an íomhá seo acu an cúlra comhroinnte. Más é seo an cúlra comhroinnte, athchóireofar an tírdhreach bunaidh. Fanfaidh an comhad ar do ríomhaire."
+  },
+  "wallpaper_orbit": {
+    "message": "Pláinéad le fáinní"
+  },
+  "wallpaper_citadel": {
+    "message": "Caisleán sna scamaill"
+  },
+  "wallpaper_sanctuary": {
+    "message": "Geata san fhoraois"
+  },
+  "wallpaper_coast": {
+    "message": "Cuas gormghlas"
+  },
+  "wallpaper_peaks": {
+    "message": "Beanna faoi shneachta"
+  },
+  "wallpaper_dunes": {
+    "message": "Luí na gréine san fhásach"
+  },
+  "wallpaper_lanterns": {
+    "message": "Cathair na lóchrann"
+  },
+  "wallpaper_blossoms": {
+    "message": "Bláthanna silíní"
+  },
+  "wallpaper_silk": {
+    "message": "Síoda corcra"
+  },
+  "removeBookmark": {
+    "message": "Scrios an leabharmharc “$1”"
+  },
+  "removeVisit": {
+    "message": "Bain “$1” den stair"
+  },
+  "clearHistory": {
+    "message": "Glan an stair"
+  },
+  "confirmBookmark": {
+    "message": "An bhfuil fonn ort an leabharmharc seo a scriosadh?"
+  },
+  "deleteBookmarkInfo": {
+    "message": "Ní bhainfear de Chrome ach an leabharmharc seo. Fanfaidh d’aicearraí in FaviBoard."
+  },
+  "confirmVisit": {
+    "message": "An bhfuil fonn ort an leathanach seo a bhaint den stair?"
+  },
+  "deleteVisitInfo": {
+    "message": "Bainfidh Chrome gach cuairt ar an seoladh beacht seo. Coinneofar leathanaigh eile an tsuímh agus do leabharmharcanna."
+  },
+  "confirmHistory": {
+    "message": "An bhfuil fonn ort stair iomlán Chrome a ghlanadh?"
+  },
+  "clearHistoryInfo": {
+    "message": "Scriosfaidh Chrome do stair bhrabhsála ar fad, leathanaigh nach bhfuil sna torthaí cuardaigh san áireamh. Ní féidir é seo a chealú. Coinneofar leabharmharcanna agus fianáin."
+  },
+  "deleteFailed": {
+    "message": "Níor éirigh le Chrome an scriosadh a chríochnú. Seiceáil na ceadanna agus bain triail eile as."
+  },
+  "groupBackground": {
+    "message": "Cúlra an ghrúpa"
+  },
+  "sharedBackground": {
+    "message": "Cúlra comhroinnte"
+  },
+  "backgroundOverride": {
+    "message": "Tá a chúlra féin ag an ngrúpa seo. Chun an cúlra comhroinnte a úsáid, cuir an grúpa in eagar agus roghnaigh “Cúlra comhroinnte”."
+  },
+  "addCurrentPage": {
+    "message": "Cuir an leathanach reatha le FaviBoard"
+  },
+  "addToFavorites": {
+    "message": "Cuir le Ceanáin"
+  },
+  "addToGroup": {
+    "message": "Cuir le grúpa"
+  },
+  "inFavorites": {
+    "message": "Sna Ceanáin"
+  },
+  "addedToFavorites": {
+    "message": "Cuireadh leis na Ceanáin é."
+  },
+  "addedToGroup": {
+    "message": "Cuireadh le “$1” é."
+  },
+  "alreadyInGroup": {
+    "message": "In “$1” cheana"
+  },
+  "unsupportedPage": {
+    "message": "Oscail suíomh agus cliceáil ar FaviBoard chun an leathanach a shábháil. Ní thacaítear ach le seoltaí HTTP agus HTTPS."
+  },
+  "pageChanged": {
+    "message": "Tá an leathanach athraithe. Cliceáil ar dheilbhín FaviBoard arís."
+  },
+  "pageReadError": {
+    "message": "Níorbh fhéidir an leathanach reatha a léamh. Oscail FaviBoard arís agus bain triail eile as."
+  },
+  "language": {
+    "message": "Teanga"
+  },
+  "automatic": {
+    "message": "Uathoibríoch"
+  },
+  "createdBy": {
+    "message": "Cruthaithe ag"
+  }
+}

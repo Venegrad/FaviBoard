@@ -1,0 +1,52 @@
+:root {
+  color-scheme: light dark;
+  --ink: light-dark(#182e50, #eff3ff);
+  --muted: light-dark(#425979, #c1cce9);
+  --accent: light-dark(#3355bc, #b5c5ff);
+  --paper: light-dark(#fff, #202a41);
+  --glass: light-dark(#ffffff80, #2434589e);
+  --line: light-dark(#ffffffa6, #d7e4ff36);
+  --border: light-dark(#cbd6e5, #505d78);
+  --wash: light-dark(#1931580d, #dee8ff14);
+  --danger: light-dark(#b02637, #ff9eab);
+  --gap: clamp(12px, 1.45vw, 21px);
+  font: 15px/1.4 -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: var(--ink);
+  background: light-dark(#edf2fa, #121d33);
+}
+:root[data-theme="dark"] { color-scheme: dark }
+:root[data-theme="light"] { color-scheme: light }
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+body, h1, h2, p { margin: 0 }
+button, input, select { font: inherit; color: inherit }
+button, a, summary, select, [type=checkbox], [type=radio] { cursor: pointer }
+button, a { text-decoration: none; color: inherit; -webkit-tap-highlight-color: transparent }
+button {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  border: none; background: none; padding: 0 14px; min-height: 38px; border-radius: 12px;
+  font-size: 14px; font-weight: 520; transition: background .16s, box-shadow .16s;
+}
+button:hover, summary:hover, .library-row:hover { background: var(--wash) }
+button:disabled { opacity: .6 }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px }
+button svg, .library-search svg, .consent-icon svg, summary svg, #developer svg {
+  flex: none; width: 19px; height: 19px; fill: none; stroke: currentColor;
+  stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round;
+}
+.symbols { position: absolute; width: 0; height: 0 }
+.square { width: 38px; padding: 0 }
+.primary { background: #3455bb; color: white }
+.primary:hover { background: #254396 }
+.site-icon, .add svg { width: 37px; height: 37px; display: grid; place-items: center }
+.site-icon img { width: 100%; height: 100%; object-fit: contain }
+/* Match the effective theme, including OS changes while in System mode. */
+:root[data-theme="light"] img[data-ink="light"],
+:root[data-theme="dark"] img[data-ink="dark"] { filter: grayscale(1) invert(1) }
+@media (prefers-color-scheme: light) {
+  :root[data-theme="system"] img[data-ink="light"] { filter: grayscale(1) invert(1) }
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-theme="system"] img[data-ink="dark"] { filter: grayscale(1) invert(1) }
+}
+.initial:not(:has(img)) { border-radius: 11px; background: var(--accent); color: var(--paper); font-weight: 620; font-size: 21px }

@@ -1,0 +1,296 @@
+{
+  "extensionName": {
+    "message": "FaviBoard — 新しいタブにビジュアルブックマークを表示"
+  },
+  "description": {
+    "message": "サイトのアイコン、グループ、テーマで使いやすいスピードダイヤルに。新しいタブから Chrome のブックマークや履歴を開けます。"
+  },
+  "bookmarks": {
+    "message": "ブックマーク"
+  },
+  "chromeBookmarks": {
+    "message": "Chrome のブックマーク"
+  },
+  "settingsTitle": {
+    "message": "設定"
+  },
+  "groups": {
+    "message": "グループ"
+  },
+  "sites": {
+    "message": "サイト"
+  },
+  "favorites": {
+    "message": "お気に入り"
+  },
+  "addGroup": {
+    "message": "新しいグループ"
+  },
+  "editGroup": {
+    "message": "グループを編集"
+  },
+  "editItem": {
+    "message": "「$1」を編集"
+  },
+  "addSite": {
+    "message": "サイトを追加"
+  },
+  "editSite": {
+    "message": "サイトを編集"
+  },
+  "address": {
+    "message": "サイトのアドレス"
+  },
+  "name": {
+    "message": "名前"
+  },
+  "group": {
+    "message": "グループ"
+  },
+  "save": {
+    "message": "保存"
+  },
+  "add": {
+    "message": "追加"
+  },
+  "remove": {
+    "message": "削除"
+  },
+  "cancel": {
+    "message": "キャンセル"
+  },
+  "dismiss": {
+    "message": "閉じる"
+  },
+  "confirmDelete": {
+    "message": "「$1」を削除しますか？"
+  },
+  "deleteSite": {
+    "message": "FaviBoard からショートカットを削除します。Chrome のブックマークはそのまま残ります。"
+  },
+  "deleteGroup": {
+    "message": "グループを削除し、グループ内のサイトを「お気に入り」に移動します。"
+  },
+  "theme": {
+    "message": "テーマ"
+  },
+  "system": {
+    "message": "システム"
+  },
+  "light": {
+    "message": "ライト"
+  },
+  "dark": {
+    "message": "ダーク"
+  },
+  "background": {
+    "message": "新しいタブの背景"
+  },
+  "chooseBackground": {
+    "message": "自分の画像をアップロード"
+  },
+  "resetBackground": {
+    "message": "既定の背景に戻す"
+  },
+  "backgroundError": {
+    "message": "画像を開けませんでした。別の JPG、PNG、WebP、AVIF、GIF、BMP ファイルをお試しください。"
+  },
+  "clock": {
+    "message": "時計と日付を表示"
+  },
+  "consentText": {
+    "message": "FaviBoard に Chrome のブックマークの表示と検索を許可します。ブックマークは確認後にのみ削除されます。"
+  },
+  "allow": {
+    "message": "アクセスを許可"
+  },
+  "disconnect": {
+    "message": "ブックマークへのアクセスを取り消す"
+  },
+  "denied": {
+    "message": "ブックマークへのアクセスは無効です。サイトは手動で追加できます。"
+  },
+  "empty": {
+    "message": "ブックマークにサイトがありません。"
+  },
+  "pin": {
+    "message": "「$1」を FaviBoard に追加"
+  },
+  "invalidUrl": {
+    "message": "ユーザー名やパスワードを含まない有効な HTTP または HTTPS アドレスを入力してください。"
+  },
+  "invalidName": {
+    "message": "グループ名を入力してください。"
+  },
+  "exists": {
+    "message": "同じ名前のグループがすでにあります。"
+  },
+  "failed": {
+    "message": "変更を保存できませんでした。もう一度お試しください。"
+  },
+  "changed": {
+    "message": "この項目は別のタブで変更されました。開き直してください。"
+  },
+  "history": {
+    "message": "履歴"
+  },
+  "chromeHistory": {
+    "message": "Chrome の履歴"
+  },
+  "searchBookmarks": {
+    "message": "ブックマークを検索"
+  },
+  "searchHistory": {
+    "message": "履歴を検索"
+  },
+  "historyConsent": {
+    "message": "FaviBoard はこのパネルが開いている間だけ Chrome の履歴を読み取ります。履歴を保存したり送信したりすることはありません。ページの削除や履歴の消去には確認が必要です。"
+  },
+  "disconnectHistory": {
+    "message": "履歴へのアクセスを取り消す"
+  },
+  "historyDenied": {
+    "message": "履歴へのアクセスは無効です。"
+  },
+  "emptyHistory": {
+    "message": "履歴にページがありません。"
+  },
+  "noMatches": {
+    "message": "該当する結果はありません。"
+  },
+  "today": {
+    "message": "今日"
+  },
+  "yesterday": {
+    "message": "昨日"
+  },
+  "loading": {
+    "message": "読み込み中…"
+  },
+  "libraryError": {
+    "message": "一覧を読み込めませんでした。パネルを開き直してください。"
+  },
+  "defaultBackground": {
+    "message": "既定に戻す"
+  },
+  "myImages": {
+    "message": "自分の画像"
+  },
+  "myImage": {
+    "message": "自分の画像 $1"
+  },
+  "removeMyImage": {
+    "message": "画像 $1 を削除"
+  },
+  "removeImage": {
+    "message": "この画像を削除しますか？"
+  },
+  "removeImageInfo": {
+    "message": "この画像を使っているグループは共通の背景に切り替わります。共通の背景に使われている場合は、元の風景に戻ります。パソコン上のファイルは残ります。"
+  },
+  "wallpaper_orbit": {
+    "message": "環のある惑星"
+  },
+  "wallpaper_citadel": {
+    "message": "雲の上の城"
+  },
+  "wallpaper_sanctuary": {
+    "message": "森の異界の門"
+  },
+  "wallpaper_coast": {
+    "message": "青緑の入り江"
+  },
+  "wallpaper_peaks": {
+    "message": "雪の峰々"
+  },
+  "wallpaper_dunes": {
+    "message": "砂漠の夕暮れ"
+  },
+  "wallpaper_lanterns": {
+    "message": "ランタンの街"
+  },
+  "wallpaper_blossoms": {
+    "message": "桜の花"
+  },
+  "wallpaper_silk": {
+    "message": "紫のシルク"
+  },
+  "removeBookmark": {
+    "message": "ブックマーク「$1」を削除"
+  },
+  "removeVisit": {
+    "message": "履歴から「$1」を削除"
+  },
+  "clearHistory": {
+    "message": "履歴を消去"
+  },
+  "confirmBookmark": {
+    "message": "このブックマークを削除しますか？"
+  },
+  "deleteBookmarkInfo": {
+    "message": "Chrome からこのブックマークだけを削除します。FaviBoard のショートカットは残ります。"
+  },
+  "confirmVisit": {
+    "message": "履歴からこのページを削除しますか？"
+  },
+  "deleteVisitInfo": {
+    "message": "Chrome からこのアドレスに一致するすべてのアクセス履歴を削除します。同じサイトの他のページの履歴やブックマークは残ります。"
+  },
+  "confirmHistory": {
+    "message": "Chrome の履歴をすべて消去しますか？"
+  },
+  "clearHistoryInfo": {
+    "message": "検索結果に含まれないページも含め、Chrome の全期間の閲覧履歴を削除します。この操作は元に戻せません。ブックマークと Cookie は残ります。"
+  },
+  "deleteFailed": {
+    "message": "Chrome で削除を完了できませんでした。権限を確認してもう一度お試しください。"
+  },
+  "groupBackground": {
+    "message": "グループの背景"
+  },
+  "sharedBackground": {
+    "message": "共通の背景"
+  },
+  "backgroundOverride": {
+    "message": "このグループには専用の背景が設定されています。共通の背景を使うには、グループを編集して「共通の背景」を選択してください。"
+  },
+  "addCurrentPage": {
+    "message": "現在のページを FaviBoard に追加"
+  },
+  "addToFavorites": {
+    "message": "お気に入りに追加"
+  },
+  "addToGroup": {
+    "message": "グループに追加"
+  },
+  "inFavorites": {
+    "message": "お気に入りに追加済み"
+  },
+  "addedToFavorites": {
+    "message": "お気に入りに追加しました。"
+  },
+  "addedToGroup": {
+    "message": "「$1」に追加しました。"
+  },
+  "alreadyInGroup": {
+    "message": "「$1」に追加済み"
+  },
+  "unsupportedPage": {
+    "message": "サイトを開き、FaviBoard をクリックしてページを保存してください。HTTP と HTTPS のアドレスにのみ対応しています。"
+  },
+  "pageChanged": {
+    "message": "ページが変わりました。FaviBoard アイコンをもう一度クリックしてください。"
+  },
+  "pageReadError": {
+    "message": "現在のページを読み取れませんでした。FaviBoard を開き直してもう一度お試しください。"
+  },
+  "language": {
+    "message": "言語"
+  },
+  "automatic": {
+    "message": "自動"
+  },
+  "createdBy": {
+    "message": "開発元"
+  }
+}

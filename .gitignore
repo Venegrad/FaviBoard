@@ -1,0 +1,8 @@
+.DS_Store
+output/
+_metadata/
+*.pem
+*.crx
+
+# Private project notes and research
+/.local/

@@ -1,0 +1,296 @@
+{
+  "extensionName": {
+    "message": "FaviBoard — 新分頁視覺化書籤"
+  },
+  "description": {
+    "message": "透過網站圖示、群組和主題快速前往常用網站，直接在新分頁開啟 Chrome 書籤和瀏覽記錄。"
+  },
+  "bookmarks": {
+    "message": "書籤"
+  },
+  "chromeBookmarks": {
+    "message": "Chrome 書籤"
+  },
+  "settingsTitle": {
+    "message": "設定"
+  },
+  "groups": {
+    "message": "群組"
+  },
+  "sites": {
+    "message": "網站"
+  },
+  "favorites": {
+    "message": "我的最愛"
+  },
+  "addGroup": {
+    "message": "新增群組"
+  },
+  "editGroup": {
+    "message": "編輯群組"
+  },
+  "editItem": {
+    "message": "編輯「$1」"
+  },
+  "addSite": {
+    "message": "新增網站"
+  },
+  "editSite": {
+    "message": "編輯網站"
+  },
+  "address": {
+    "message": "網址"
+  },
+  "name": {
+    "message": "名稱"
+  },
+  "group": {
+    "message": "群組"
+  },
+  "save": {
+    "message": "儲存"
+  },
+  "add": {
+    "message": "新增"
+  },
+  "remove": {
+    "message": "刪除"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "dismiss": {
+    "message": "關閉"
+  },
+  "confirmDelete": {
+    "message": "要刪除「$1」嗎？"
+  },
+  "deleteSite": {
+    "message": "這個捷徑將從 FaviBoard 移除。您的 Chrome 書籤不受影響。"
+  },
+  "deleteGroup": {
+    "message": "這個群組將被刪除，群組中的網站會移到「我的最愛」。"
+  },
+  "theme": {
+    "message": "主題"
+  },
+  "system": {
+    "message": "依照系統"
+  },
+  "light": {
+    "message": "淺色"
+  },
+  "dark": {
+    "message": "深色"
+  },
+  "background": {
+    "message": "新分頁背景"
+  },
+  "chooseBackground": {
+    "message": "上傳自己的圖片"
+  },
+  "resetBackground": {
+    "message": "還原預設背景"
+  },
+  "backgroundError": {
+    "message": "無法開啟這張圖片。請改用其他 JPG、PNG、WebP、AVIF、GIF 或 BMP 檔案。"
+  },
+  "clock": {
+    "message": "顯示時鐘和日期"
+  },
+  "consentText": {
+    "message": "允許 FaviBoard 顯示及搜尋您的 Chrome 書籤。只有在您確認後才會刪除書籤。"
+  },
+  "allow": {
+    "message": "允許存取"
+  },
+  "disconnect": {
+    "message": "取消書籤存取權"
+  },
+  "denied": {
+    "message": "已關閉書籤存取權。您仍可手動新增網站。"
+  },
+  "empty": {
+    "message": "您尚未將任何網站加入書籤。"
+  },
+  "pin": {
+    "message": "將「$1」加入 FaviBoard"
+  },
+  "invalidUrl": {
+    "message": "請輸入有效的 HTTP 或 HTTPS 網址，且不要包含使用者名稱或密碼。"
+  },
+  "invalidName": {
+    "message": "請輸入群組名稱。"
+  },
+  "exists": {
+    "message": "已有同名的群組。"
+  },
+  "failed": {
+    "message": "無法儲存變更，請再試一次。"
+  },
+  "changed": {
+    "message": "這個項目已在其他分頁中變更，請重新開啟。"
+  },
+  "history": {
+    "message": "瀏覽記錄"
+  },
+  "chromeHistory": {
+    "message": "Chrome 瀏覽記錄"
+  },
+  "searchBookmarks": {
+    "message": "搜尋書籤"
+  },
+  "searchHistory": {
+    "message": "搜尋瀏覽記錄"
+  },
+  "historyConsent": {
+    "message": "FaviBoard 只會在這個面板開啟時讀取 Chrome 瀏覽記錄，絕不會儲存或傳送您的瀏覽記錄。從記錄中移除網頁或清除所有瀏覽記錄都需要您確認。"
+  },
+  "disconnectHistory": {
+    "message": "取消瀏覽記錄存取權"
+  },
+  "historyDenied": {
+    "message": "已關閉瀏覽記錄存取權。"
+  },
+  "emptyHistory": {
+    "message": "目前沒有瀏覽記錄。"
+  },
+  "noMatches": {
+    "message": "找不到相符的結果。"
+  },
+  "today": {
+    "message": "今天"
+  },
+  "yesterday": {
+    "message": "昨天"
+  },
+  "loading": {
+    "message": "載入中…"
+  },
+  "libraryError": {
+    "message": "無法載入清單，請重新開啟面板。"
+  },
+  "defaultBackground": {
+    "message": "預設"
+  },
+  "myImages": {
+    "message": "我的圖片"
+  },
+  "myImage": {
+    "message": "我的圖片 $1"
+  },
+  "removeMyImage": {
+    "message": "移除圖片 $1"
+  },
+  "removeImage": {
+    "message": "要移除這張圖片嗎？"
+  },
+  "removeImageInfo": {
+    "message": "使用這張圖片的群組將改用共用背景。如果這張圖片是共用背景，系統會還原原本的風景圖。電腦上的檔案會保留。"
+  },
+  "wallpaper_orbit": {
+    "message": "有光環的行星"
+  },
+  "wallpaper_citadel": {
+    "message": "雲中城堡"
+  },
+  "wallpaper_sanctuary": {
+    "message": "森林傳送門"
+  },
+  "wallpaper_coast": {
+    "message": "碧藍海灣"
+  },
+  "wallpaper_peaks": {
+    "message": "白雪山峰"
+  },
+  "wallpaper_dunes": {
+    "message": "沙漠夕陽"
+  },
+  "wallpaper_lanterns": {
+    "message": "燈籠之城"
+  },
+  "wallpaper_blossoms": {
+    "message": "櫻花"
+  },
+  "wallpaper_silk": {
+    "message": "紫色絲綢"
+  },
+  "removeBookmark": {
+    "message": "刪除書籤「$1」"
+  },
+  "removeVisit": {
+    "message": "從瀏覽記錄移除「$1」"
+  },
+  "clearHistory": {
+    "message": "清除瀏覽記錄"
+  },
+  "confirmBookmark": {
+    "message": "要刪除這個書籤嗎？"
+  },
+  "deleteBookmarkInfo": {
+    "message": "只會從 Chrome 刪除這個書籤。您的 FaviBoard 捷徑會保留。"
+  },
+  "confirmVisit": {
+    "message": "要從瀏覽記錄移除這個網頁嗎？"
+  },
+  "deleteVisitInfo": {
+    "message": "Chrome 會移除這個確切網址的所有瀏覽記錄。這個網站的其他網頁記錄和您的書籤會保留。"
+  },
+  "confirmHistory": {
+    "message": "要清除 Chrome 的所有瀏覽記錄嗎？"
+  },
+  "clearHistoryInfo": {
+    "message": "Chrome 會刪除所有時段的瀏覽記錄，包括搜尋結果以外的網頁。這項操作無法復原。書籤和 Cookie 會保留。"
+  },
+  "deleteFailed": {
+    "message": "Chrome 無法完成刪除作業。請確認權限後再試一次。"
+  },
+  "groupBackground": {
+    "message": "群組背景"
+  },
+  "sharedBackground": {
+    "message": "共用背景"
+  },
+  "backgroundOverride": {
+    "message": "這個群組使用專屬背景。如要改用共用背景，請編輯群組並選取「共用背景」。"
+  },
+  "addCurrentPage": {
+    "message": "將目前的網頁加入 FaviBoard"
+  },
+  "addToFavorites": {
+    "message": "加入我的最愛"
+  },
+  "addToGroup": {
+    "message": "加入群組"
+  },
+  "inFavorites": {
+    "message": "已在我的最愛中"
+  },
+  "addedToFavorites": {
+    "message": "已加入我的最愛。"
+  },
+  "addedToGroup": {
+    "message": "已加入「$1」。"
+  },
+  "alreadyInGroup": {
+    "message": "已在「$1」中"
+  },
+  "unsupportedPage": {
+    "message": "開啟網站後，按一下 FaviBoard 即可儲存網頁。僅支援 HTTP 和 HTTPS 網址。"
+  },
+  "pageChanged": {
+    "message": "網頁已變更。請再按一下 FaviBoard 圖示。"
+  },
+  "pageReadError": {
+    "message": "無法讀取目前的網頁。請重新開啟 FaviBoard 再試一次。"
+  },
+  "language": {
+    "message": "語言"
+  },
+  "automatic": {
+    "message": "自動"
+  },
+  "createdBy": {
+    "message": "開發人員"
+  }
+}

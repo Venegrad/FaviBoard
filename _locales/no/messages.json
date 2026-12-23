@@ -1,0 +1,296 @@
+{
+  "extensionName": {
+    "message": "FaviBoard – Visuelle bokmerker på nye faner"
+  },
+  "description": {
+    "message": "Hurtigvalg med nettstedsikoner, grupper og temaer. Åpne bokmerker og logg fra Chrome direkte på en ny fane."
+  },
+  "bookmarks": {
+    "message": "Bokmerker"
+  },
+  "chromeBookmarks": {
+    "message": "Bokmerker i Chrome"
+  },
+  "settingsTitle": {
+    "message": "Innstillinger"
+  },
+  "groups": {
+    "message": "Grupper"
+  },
+  "sites": {
+    "message": "Nettsteder"
+  },
+  "favorites": {
+    "message": "Favoritter"
+  },
+  "addGroup": {
+    "message": "Ny gruppe"
+  },
+  "editGroup": {
+    "message": "Rediger gruppe"
+  },
+  "editItem": {
+    "message": "Rediger «$1»"
+  },
+  "addSite": {
+    "message": "Legg til nettsted"
+  },
+  "editSite": {
+    "message": "Rediger nettsted"
+  },
+  "address": {
+    "message": "Nettadresse"
+  },
+  "name": {
+    "message": "Navn"
+  },
+  "group": {
+    "message": "Gruppe"
+  },
+  "save": {
+    "message": "Lagre"
+  },
+  "add": {
+    "message": "Legg til"
+  },
+  "remove": {
+    "message": "Slett"
+  },
+  "cancel": {
+    "message": "Avbryt"
+  },
+  "dismiss": {
+    "message": "Lukk"
+  },
+  "confirmDelete": {
+    "message": "Vil du slette «$1»?"
+  },
+  "deleteSite": {
+    "message": "Snarveien fjernes fra FaviBoard. Bokmerkene i Chrome forblir uendret."
+  },
+  "deleteGroup": {
+    "message": "Gruppen slettes. Nettstedene flyttes til Favoritter."
+  },
+  "theme": {
+    "message": "Tema"
+  },
+  "system": {
+    "message": "System"
+  },
+  "light": {
+    "message": "Lyst"
+  },
+  "dark": {
+    "message": "Mørkt"
+  },
+  "background": {
+    "message": "Bakgrunn på nye faner"
+  },
+  "chooseBackground": {
+    "message": "Last opp eget bilde"
+  },
+  "resetBackground": {
+    "message": "Gjenopprett standardbakgrunnen"
+  },
+  "backgroundError": {
+    "message": "Kunne ikke åpne bildet. Prøv en annen JPG-, PNG-, WebP-, AVIF-, GIF- eller BMP-fil."
+  },
+  "clock": {
+    "message": "Vis klokke og dato"
+  },
+  "consentText": {
+    "message": "La FaviBoard vise og søke i bokmerkene dine i Chrome. Bokmerker slettes bare når du har bekreftet det."
+  },
+  "allow": {
+    "message": "Tillat tilgang"
+  },
+  "disconnect": {
+    "message": "Fjern tilgang til bokmerker"
+  },
+  "denied": {
+    "message": "Tilgang til bokmerker er slått av. Du kan fortsatt legge til nettsteder manuelt."
+  },
+  "empty": {
+    "message": "Ingen nettsteder er lagret som bokmerker ennå."
+  },
+  "pin": {
+    "message": "Legg til «$1» i FaviBoard"
+  },
+  "invalidUrl": {
+    "message": "Skriv inn en gyldig HTTP- eller HTTPS-adresse uten brukernavn eller passord."
+  },
+  "invalidName": {
+    "message": "Skriv inn et gruppenavn."
+  },
+  "exists": {
+    "message": "Det finnes allerede en gruppe med dette navnet."
+  },
+  "failed": {
+    "message": "Kunne ikke lagre endringene. Prøv igjen."
+  },
+  "changed": {
+    "message": "Dette elementet er endret i en annen fane. Åpne det på nytt."
+  },
+  "history": {
+    "message": "Logg"
+  },
+  "chromeHistory": {
+    "message": "Chrome-logg"
+  },
+  "searchBookmarks": {
+    "message": "Søk i bokmerker"
+  },
+  "searchHistory": {
+    "message": "Søk i loggen"
+  },
+  "historyConsent": {
+    "message": "FaviBoard leser Chrome-loggen bare mens dette panelet er åpent. Loggen lagres eller sendes aldri. Du må bekrefte før en side fjernes eller loggen tømmes."
+  },
+  "disconnectHistory": {
+    "message": "Fjern tilgang til loggen"
+  },
+  "historyDenied": {
+    "message": "Tilgang til loggen er slått av."
+  },
+  "emptyHistory": {
+    "message": "Ingen sider i loggen ennå."
+  },
+  "noMatches": {
+    "message": "Ingen treff."
+  },
+  "today": {
+    "message": "I dag"
+  },
+  "yesterday": {
+    "message": "I går"
+  },
+  "loading": {
+    "message": "Laster inn…"
+  },
+  "libraryError": {
+    "message": "Kunne ikke laste inn listen. Åpne panelet på nytt."
+  },
+  "defaultBackground": {
+    "message": "Standard"
+  },
+  "myImages": {
+    "message": "Mine bilder"
+  },
+  "myImage": {
+    "message": "Mitt bilde $1"
+  },
+  "removeMyImage": {
+    "message": "Fjern bilde $1"
+  },
+  "removeImage": {
+    "message": "Vil du fjerne dette bildet?"
+  },
+  "removeImageInfo": {
+    "message": "Grupper som bruker bildet, bytter til felles bakgrunn. Hvis bildet er felles bakgrunn, gjenopprettes det opprinnelige landskapet. Filen på datamaskinen beholdes."
+  },
+  "wallpaper_orbit": {
+    "message": "Planet med ringer"
+  },
+  "wallpaper_citadel": {
+    "message": "Slott i skyene"
+  },
+  "wallpaper_sanctuary": {
+    "message": "Portal i skogen"
+  },
+  "wallpaper_coast": {
+    "message": "Turkis bukt"
+  },
+  "wallpaper_peaks": {
+    "message": "Snødekte topper"
+  },
+  "wallpaper_dunes": {
+    "message": "Solnedgang i ørkenen"
+  },
+  "wallpaper_lanterns": {
+    "message": "Lyktenes by"
+  },
+  "wallpaper_blossoms": {
+    "message": "Kirsebærblomster"
+  },
+  "wallpaper_silk": {
+    "message": "Fiolett silke"
+  },
+  "removeBookmark": {
+    "message": "Slett bokmerket «$1»"
+  },
+  "removeVisit": {
+    "message": "Fjern «$1» fra loggen"
+  },
+  "clearHistory": {
+    "message": "Tøm loggen"
+  },
+  "confirmBookmark": {
+    "message": "Vil du slette dette bokmerket?"
+  },
+  "deleteBookmarkInfo": {
+    "message": "Bare dette bokmerket fjernes fra Chrome. Snarveiene i FaviBoard beholdes."
+  },
+  "confirmVisit": {
+    "message": "Vil du fjerne denne siden fra loggen?"
+  },
+  "deleteVisitInfo": {
+    "message": "Chrome fjerner alle besøk på nøyaktig denne adressen. Andre sider på nettstedet og bokmerkene dine beholdes."
+  },
+  "confirmHistory": {
+    "message": "Vil du tømme hele Chrome-loggen?"
+  },
+  "clearHistoryInfo": {
+    "message": "Chrome sletter hele nettleserloggen, også sider utenfor søkeresultatene. Dette kan ikke angres. Bokmerker og informasjonskapsler beholdes."
+  },
+  "deleteFailed": {
+    "message": "Chrome kunne ikke fullføre slettingen. Sjekk tillatelsene og prøv igjen."
+  },
+  "groupBackground": {
+    "message": "Gruppebakgrunn"
+  },
+  "sharedBackground": {
+    "message": "Felles bakgrunn"
+  },
+  "backgroundOverride": {
+    "message": "Denne gruppen har egen bakgrunn. Rediger gruppen og velg «Felles bakgrunn» for å bruke den felles bakgrunnen."
+  },
+  "addCurrentPage": {
+    "message": "Legg til gjeldende side i FaviBoard"
+  },
+  "addToFavorites": {
+    "message": "Legg til i Favoritter"
+  },
+  "addToGroup": {
+    "message": "Legg til i en gruppe"
+  },
+  "inFavorites": {
+    "message": "I Favoritter"
+  },
+  "addedToFavorites": {
+    "message": "Lagt til i Favoritter."
+  },
+  "addedToGroup": {
+    "message": "Lagt til i «$1»."
+  },
+  "alreadyInGroup": {
+    "message": "Allerede i «$1»"
+  },
+  "unsupportedPage": {
+    "message": "Åpne et nettsted og klikk på FaviBoard for å lagre siden. Bare HTTP- og HTTPS-adresser støttes."
+  },
+  "pageChanged": {
+    "message": "Siden er endret. Klikk på FaviBoard-ikonet igjen."
+  },
+  "pageReadError": {
+    "message": "Kunne ikke lese gjeldende side. Åpne FaviBoard på nytt og prøv igjen."
+  },
+  "language": {
+    "message": "Språk"
+  },
+  "automatic": {
+    "message": "Automatisk"
+  },
+  "createdBy": {
+    "message": "Utviklet av"
+  }
+}

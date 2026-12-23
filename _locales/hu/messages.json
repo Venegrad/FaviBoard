@@ -1,0 +1,296 @@
+{
+  "extensionName": {
+    "message": "FaviBoard – Képes könyvjelzők az új lapon"
+  },
+  "description": {
+    "message": "Gyorshívó webhelyikonokkal, csoportokkal és témákkal. A Chrome könyvjelzői és előzményei közvetlenül az új lapról elérhetők."
+  },
+  "bookmarks": {
+    "message": "Könyvjelzők"
+  },
+  "chromeBookmarks": {
+    "message": "A Chrome könyvjelzői"
+  },
+  "settingsTitle": {
+    "message": "Beállítások"
+  },
+  "groups": {
+    "message": "Csoportok"
+  },
+  "sites": {
+    "message": "Webhelyek"
+  },
+  "favorites": {
+    "message": "Kedvencek"
+  },
+  "addGroup": {
+    "message": "Új csoport"
+  },
+  "editGroup": {
+    "message": "Csoport szerkesztése"
+  },
+  "editItem": {
+    "message": "„$1” szerkesztése"
+  },
+  "addSite": {
+    "message": "Webhely hozzáadása"
+  },
+  "editSite": {
+    "message": "Webhely szerkesztése"
+  },
+  "address": {
+    "message": "Webcím"
+  },
+  "name": {
+    "message": "Név"
+  },
+  "group": {
+    "message": "Csoport"
+  },
+  "save": {
+    "message": "Mentés"
+  },
+  "add": {
+    "message": "Hozzáadás"
+  },
+  "remove": {
+    "message": "Törlés"
+  },
+  "cancel": {
+    "message": "Mégse"
+  },
+  "dismiss": {
+    "message": "Bezárás"
+  },
+  "confirmDelete": {
+    "message": "Biztosan törlöd ezt az elemet („$1”)?"
+  },
+  "deleteSite": {
+    "message": "A parancsikon eltűnik a FaviBoardról. A Chrome könyvjelzői változatlanok maradnak."
+  },
+  "deleteGroup": {
+    "message": "A csoport törlődik, a webhelyei pedig a Kedvencek közé kerülnek."
+  },
+  "theme": {
+    "message": "Téma"
+  },
+  "system": {
+    "message": "Rendszer"
+  },
+  "light": {
+    "message": "Világos"
+  },
+  "dark": {
+    "message": "Sötét"
+  },
+  "background": {
+    "message": "Az új lap háttere"
+  },
+  "chooseBackground": {
+    "message": "Saját kép feltöltése"
+  },
+  "resetBackground": {
+    "message": "Alapértelmezett háttér visszaállítása"
+  },
+  "backgroundError": {
+    "message": "Nem sikerült megnyitni a képet. Próbálj másik JPG-, PNG-, WebP-, AVIF-, GIF- vagy BMP-fájlt."
+  },
+  "clock": {
+    "message": "Óra és dátum megjelenítése"
+  },
+  "consentText": {
+    "message": "Engedélyezd a FaviBoardnak a Chrome könyvjelzőinek megjelenítését és keresését. A könyvjelzők csak jóváhagyás után törlődnek."
+  },
+  "allow": {
+    "message": "Hozzáférés engedélyezése"
+  },
+  "disconnect": {
+    "message": "Könyvjelzők elérésének letiltása"
+  },
+  "denied": {
+    "message": "A könyvjelzők elérése le van tiltva. Kézzel továbbra is hozzáadhatsz webhelyeket."
+  },
+  "empty": {
+    "message": "Még nincs webhely a könyvjelzők között."
+  },
+  "pin": {
+    "message": "„$1” hozzáadása a FaviBoardhoz"
+  },
+  "invalidUrl": {
+    "message": "Adj meg egy érvényes HTTP- vagy HTTPS-címet felhasználónév és jelszó nélkül."
+  },
+  "invalidName": {
+    "message": "Adj nevet a csoportnak."
+  },
+  "exists": {
+    "message": "Már van ilyen nevű csoport."
+  },
+  "failed": {
+    "message": "A módosítások mentése sikertelen. Próbáld újra."
+  },
+  "changed": {
+    "message": "Az elem egy másik lapon megváltozott. Nyisd meg újra."
+  },
+  "history": {
+    "message": "Előzmények"
+  },
+  "chromeHistory": {
+    "message": "A Chrome előzményei"
+  },
+  "searchBookmarks": {
+    "message": "Keresés a könyvjelzők között"
+  },
+  "searchHistory": {
+    "message": "Keresés az előzményekben"
+  },
+  "historyConsent": {
+    "message": "A FaviBoard csak a panel megnyitása alatt olvassa a Chrome előzményeit. Soha nem tárolja vagy továbbítja őket. Egy oldal eltávolításához vagy az előzmények törléséhez jóváhagyás szükséges."
+  },
+  "disconnectHistory": {
+    "message": "Előzmények elérésének letiltása"
+  },
+  "historyDenied": {
+    "message": "Az előzmények elérése le van tiltva."
+  },
+  "emptyHistory": {
+    "message": "Még nincs oldal az előzményekben."
+  },
+  "noMatches": {
+    "message": "Nincs találat."
+  },
+  "today": {
+    "message": "Ma"
+  },
+  "yesterday": {
+    "message": "Tegnap"
+  },
+  "loading": {
+    "message": "Betöltés…"
+  },
+  "libraryError": {
+    "message": "A lista betöltése sikertelen. Nyisd meg újra a panelt."
+  },
+  "defaultBackground": {
+    "message": "Alapérték"
+  },
+  "myImages": {
+    "message": "Saját képek"
+  },
+  "myImage": {
+    "message": "Saját kép – $1"
+  },
+  "removeMyImage": {
+    "message": "$1. kép eltávolítása"
+  },
+  "removeImage": {
+    "message": "Eltávolítod ezt a képet?"
+  },
+  "removeImageInfo": {
+    "message": "A képet használó csoportok a közös háttérre váltanak. Ha ez a közös háttér, visszaáll az eredeti tájkép. A fájl megmarad a számítógépeden."
+  },
+  "wallpaper_orbit": {
+    "message": "Gyűrűs bolygó"
+  },
+  "wallpaper_citadel": {
+    "message": "Kastély a felhők között"
+  },
+  "wallpaper_sanctuary": {
+    "message": "Erdei kapu"
+  },
+  "wallpaper_coast": {
+    "message": "Türkizkék öböl"
+  },
+  "wallpaper_peaks": {
+    "message": "Havas csúcsok"
+  },
+  "wallpaper_dunes": {
+    "message": "Sivatagi naplemente"
+  },
+  "wallpaper_lanterns": {
+    "message": "Lámpások városa"
+  },
+  "wallpaper_blossoms": {
+    "message": "Cseresznyevirágok"
+  },
+  "wallpaper_silk": {
+    "message": "Lila selyem"
+  },
+  "removeBookmark": {
+    "message": "„$1” könyvjelző törlése"
+  },
+  "removeVisit": {
+    "message": "„$1” eltávolítása az előzményekből"
+  },
+  "clearHistory": {
+    "message": "Előzmények törlése"
+  },
+  "confirmBookmark": {
+    "message": "Törlöd ezt a könyvjelzőt?"
+  },
+  "deleteBookmarkInfo": {
+    "message": "Csak ez a könyvjelző törlődik a Chrome-ból. A FaviBoard parancsikonjai megmaradnak."
+  },
+  "confirmVisit": {
+    "message": "Eltávolítod ezt az oldalt az előzményekből?"
+  },
+  "deleteVisitInfo": {
+    "message": "A Chrome az adott cím összes látogatását törli. A webhely többi oldala és a könyvjelzőid megmaradnak."
+  },
+  "confirmHistory": {
+    "message": "Törlöd a Chrome összes előzményét?"
+  },
+  "clearHistoryInfo": {
+    "message": "A Chrome a teljes böngészési előzményt törli, a keresési találatokon kívüli oldalakat is. Ez nem vonható vissza. A könyvjelzők és a cookie-k megmaradnak."
+  },
+  "deleteFailed": {
+    "message": "A Chrome nem tudta befejezni a törlést. Ellenőrizd az engedélyeket, és próbáld újra."
+  },
+  "groupBackground": {
+    "message": "Csoport háttere"
+  },
+  "sharedBackground": {
+    "message": "Közös háttér"
+  },
+  "backgroundOverride": {
+    "message": "A csoportnak saját háttere van. A közös háttér használatához szerkeszd a csoportot, és válaszd a „Közös háttér” lehetőséget."
+  },
+  "addCurrentPage": {
+    "message": "Aktuális oldal hozzáadása a FaviBoardhoz"
+  },
+  "addToFavorites": {
+    "message": "Hozzáadás a Kedvencekhez"
+  },
+  "addToGroup": {
+    "message": "Hozzáadás csoporthoz"
+  },
+  "inFavorites": {
+    "message": "A Kedvencek között"
+  },
+  "addedToFavorites": {
+    "message": "Hozzáadva a Kedvencekhez."
+  },
+  "addedToGroup": {
+    "message": "Hozzáadva a(z) „$1” csoporthoz."
+  },
+  "alreadyInGroup": {
+    "message": "Már a(z) „$1” csoportban van"
+  },
+  "unsupportedPage": {
+    "message": "Nyiss meg egy webhelyet, és kattints a FaviBoardra az oldal mentéséhez. Csak HTTP- és HTTPS-címek támogatottak."
+  },
+  "pageChanged": {
+    "message": "Az oldal megváltozott. Kattints újra a FaviBoard ikonjára."
+  },
+  "pageReadError": {
+    "message": "Az aktuális oldal nem olvasható. Nyisd meg újra a FaviBoardot, és próbáld újra."
+  },
+  "language": {
+    "message": "Nyelv"
+  },
+  "automatic": {
+    "message": "Automatikus"
+  },
+  "createdBy": {
+    "message": "Fejlesztő"
+  }
+}

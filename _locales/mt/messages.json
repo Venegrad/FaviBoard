@@ -1,0 +1,296 @@
+{
+  "extensionName": {
+    "message": "FaviBoard – Marki viżivi tal-paġni f’tab ġdida"
+  },
+  "description": {
+    "message": "Aċċess rapidu b’ikoni tas-siti, gruppi u temi. Iftaħ il-marki tal-paġni u l-kronoloġija ta’ Chrome direttament f’tab ġdida."
+  },
+  "bookmarks": {
+    "message": "Marki tal-paġni"
+  },
+  "chromeBookmarks": {
+    "message": "Marki tal-paġni ta’ Chrome"
+  },
+  "settingsTitle": {
+    "message": "Preferenzi"
+  },
+  "groups": {
+    "message": "Gruppi"
+  },
+  "sites": {
+    "message": "Siti"
+  },
+  "favorites": {
+    "message": "Favoriti"
+  },
+  "addGroup": {
+    "message": "Grupp ġdid"
+  },
+  "editGroup": {
+    "message": "Editja l-grupp"
+  },
+  "editItem": {
+    "message": "Editja “$1”"
+  },
+  "addSite": {
+    "message": "Żid sit"
+  },
+  "editSite": {
+    "message": "Editja s-sit"
+  },
+  "address": {
+    "message": "Indirizz tas-sit"
+  },
+  "name": {
+    "message": "Isem"
+  },
+  "group": {
+    "message": "Grupp"
+  },
+  "save": {
+    "message": "Issejvja"
+  },
+  "add": {
+    "message": "Żid"
+  },
+  "remove": {
+    "message": "Ħassar"
+  },
+  "cancel": {
+    "message": "Ikkanċella"
+  },
+  "dismiss": {
+    "message": "Agħlaq"
+  },
+  "confirmDelete": {
+    "message": "Trid tħassar “$1”?"
+  },
+  "deleteSite": {
+    "message": "Il-link se titneħħa minn FaviBoard. Il-marki tal-paġni ta’ Chrome se jibqgħu kif inhuma."
+  },
+  "deleteGroup": {
+    "message": "Il-grupp se jitħassar. Is-siti tiegħu se jitmexxew lejn il-Favoriti."
+  },
+  "theme": {
+    "message": "Tema"
+  },
+  "system": {
+    "message": "Sistema"
+  },
+  "light": {
+    "message": "Ċara"
+  },
+  "dark": {
+    "message": "Skura"
+  },
+  "background": {
+    "message": "Sfond tat-tab il-ġdida"
+  },
+  "chooseBackground": {
+    "message": "Tella’ immaġni tiegħek"
+  },
+  "resetBackground": {
+    "message": "Erġa’ ġib l-isfond prestabbilit"
+  },
+  "backgroundError": {
+    "message": "Ma setgħetx tinfetaħ l-immaġni. Ipprova fajl ieħor JPG, PNG, WebP, AVIF, GIF jew BMP."
+  },
+  "clock": {
+    "message": "Uri l-arloġġ u d-data"
+  },
+  "consentText": {
+    "message": "Ħalli lil FaviBoard juri l-marki tal-paġni ta’ Chrome u jfittex fihom. Il-marki tal-paġni jitħassru biss wara li tikkonferma."
+  },
+  "allow": {
+    "message": "Ħalli l-aċċess"
+  },
+  "disconnect": {
+    "message": "Neħħi l-aċċess għall-marki tal-paġni"
+  },
+  "denied": {
+    "message": "L-aċċess għall-marki tal-paġni huwa diżattivat. Xorta tista’ żżid siti manwalment."
+  },
+  "empty": {
+    "message": "Għadek ma mmarkajt l-ebda sit."
+  },
+  "pin": {
+    "message": "Żid “$1” ma’ FaviBoard"
+  },
+  "invalidUrl": {
+    "message": "Daħħal indirizz HTTP jew HTTPS validu mingħajr isem tal-utent jew password."
+  },
+  "invalidName": {
+    "message": "Daħħal isem għall-grupp."
+  },
+  "exists": {
+    "message": "Diġà hemm grupp b’dan l-isem."
+  },
+  "failed": {
+    "message": "Il-bidliet ma setgħux jiġu ssejvjati. Erġa’ pprova."
+  },
+  "changed": {
+    "message": "Dan l-element inbidel f’tab oħra. Erġa’ iftħu."
+  },
+  "history": {
+    "message": "Kronoloġija"
+  },
+  "chromeHistory": {
+    "message": "Kronoloġija ta’ Chrome"
+  },
+  "searchBookmarks": {
+    "message": "Fittex fil-marki tal-paġni"
+  },
+  "searchHistory": {
+    "message": "Fittex fil-kronoloġija"
+  },
+  "historyConsent": {
+    "message": "FaviBoard jaqra l-kronoloġija ta’ Chrome biss waqt li dan il-pannell ikun miftuħ. Qatt ma jaħżinha jew jibgħatha. Trid tikkonferma biex tneħħi paġna jew tħassar il-kronoloġija."
+  },
+  "disconnectHistory": {
+    "message": "Neħħi l-aċċess għall-kronoloġija"
+  },
+  "historyDenied": {
+    "message": "L-aċċess għall-kronoloġija huwa diżattivat."
+  },
+  "emptyHistory": {
+    "message": "Għad m’hemmx paġni fil-kronoloġija."
+  },
+  "noMatches": {
+    "message": "Ma nstab l-ebda riżultat."
+  },
+  "today": {
+    "message": "Illum"
+  },
+  "yesterday": {
+    "message": "Ilbieraħ"
+  },
+  "loading": {
+    "message": "Qed jitgħabba…"
+  },
+  "libraryError": {
+    "message": "Il-lista ma setgħetx titgħabba. Erġa’ iftaħ il-pannell."
+  },
+  "defaultBackground": {
+    "message": "Prestabbilit"
+  },
+  "myImages": {
+    "message": "L-immaġnijiet tiegħi"
+  },
+  "myImage": {
+    "message": "L-immaġni tiegħi $1"
+  },
+  "removeMyImage": {
+    "message": "Neħħi l-immaġni $1"
+  },
+  "removeImage": {
+    "message": "Trid tneħħi din l-immaġni?"
+  },
+  "removeImageInfo": {
+    "message": "Il-gruppi li jużaw din l-immaġni se jużaw l-isfond komuni. Jekk dan hu l-isfond komuni, jerġa’ jidher il-pajsaġġ oriġinali. Il-fajl se jibqa’ fuq il-kompjuter tiegħek."
+  },
+  "wallpaper_orbit": {
+    "message": "Pjaneta biċ-ċrieki"
+  },
+  "wallpaper_citadel": {
+    "message": "Kastell fis-sħab"
+  },
+  "wallpaper_sanctuary": {
+    "message": "Portal fil-foresta"
+  },
+  "wallpaper_coast": {
+    "message": "Daħla lewn it-turkważ"
+  },
+  "wallpaper_peaks": {
+    "message": "Qċaċet bis-silġ"
+  },
+  "wallpaper_dunes": {
+    "message": "Inżul ix-xemx fid-deżert"
+  },
+  "wallpaper_lanterns": {
+    "message": "Belt tal-fanali"
+  },
+  "wallpaper_blossoms": {
+    "message": "Fjuri taċ-ċirasa"
+  },
+  "wallpaper_silk": {
+    "message": "Ħarir vjola"
+  },
+  "removeBookmark": {
+    "message": "Ħassar il-marka tal-paġna “$1”"
+  },
+  "removeVisit": {
+    "message": "Neħħi “$1” mill-kronoloġija"
+  },
+  "clearHistory": {
+    "message": "Ħassar il-kronoloġija"
+  },
+  "confirmBookmark": {
+    "message": "Trid tħassar din il-marka tal-paġna?"
+  },
+  "deleteBookmarkInfo": {
+    "message": "Din il-marka tal-paġna biss se titneħħa minn Chrome. Il-links ta’ FaviBoard se jibqgħu f’posthom."
+  },
+  "confirmVisit": {
+    "message": "Trid tneħħi din il-paġna mill-kronoloġija?"
+  },
+  "deleteVisitInfo": {
+    "message": "Chrome se jneħħi ż-żjarat kollha f’dan l-indirizz eżatt. Il-paġni l-oħra tas-sit u l-marki tal-paġni tiegħek se jibqgħu."
+  },
+  "confirmHistory": {
+    "message": "Trid tħassar il-kronoloġija kollha ta’ Chrome?"
+  },
+  "clearHistoryInfo": {
+    "message": "Chrome se jħassar il-kronoloġija kollha tal-ibbrawżjar, inklużi l-paġni li ma jidhrux fir-riżultati tat-tfittxija. Ma tistax treġġa’ dan lura. Il-marki tal-paġni u l-cookies se jibqgħu."
+  },
+  "deleteFailed": {
+    "message": "Chrome ma setax ilesti t-tħassir. Iċċekkja l-permessi u erġa’ pprova."
+  },
+  "groupBackground": {
+    "message": "Sfond tal-grupp"
+  },
+  "sharedBackground": {
+    "message": "Sfond komuni"
+  },
+  "backgroundOverride": {
+    "message": "Dan il-grupp għandu l-isfond tiegħu. Biex tuża l-isfond komuni, editja l-grupp u agħżel “Sfond komuni”."
+  },
+  "addCurrentPage": {
+    "message": "Żid il-paġna attwali ma’ FaviBoard"
+  },
+  "addToFavorites": {
+    "message": "Żid mal-Favoriti"
+  },
+  "addToGroup": {
+    "message": "Żid ma’ grupp"
+  },
+  "inFavorites": {
+    "message": "Fil-Favoriti"
+  },
+  "addedToFavorites": {
+    "message": "Miżjuda mal-Favoriti."
+  },
+  "addedToGroup": {
+    "message": "Miżjuda ma’ “$1”."
+  },
+  "alreadyInGroup": {
+    "message": "Diġà fi “$1”"
+  },
+  "unsupportedPage": {
+    "message": "Iftaħ sit u kklikkja fuq FaviBoard biex tissejvja l-paġna. Huma appoġġjati biss indirizzi HTTP u HTTPS."
+  },
+  "pageChanged": {
+    "message": "Il-paġna nbidlet. Erġa’ kklikkja fuq l-ikona ta’ FaviBoard."
+  },
+  "pageReadError": {
+    "message": "Il-paġna attwali ma setgħetx tinqara. Erġa’ iftaħ FaviBoard u pprova mill-ġdid."
+  },
+  "language": {
+    "message": "Lingwa"
+  },
+  "automatic": {
+    "message": "Awtomatika"
+  },
+  "createdBy": {
+    "message": "Żviluppat minn"
+  }
+}

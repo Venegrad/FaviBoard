@@ -1,0 +1,296 @@
+{
+  "extensionName": {
+    "message": "FaviBoard – Vizuální záložky na nové kartě"
+  },
+  "description": {
+    "message": "Rychlý přístup k webům pomocí ikon, skupin a motivů. Otevírejte záložky a historii Chromu přímo na nové kartě."
+  },
+  "bookmarks": {
+    "message": "Záložky"
+  },
+  "chromeBookmarks": {
+    "message": "Záložky Chromu"
+  },
+  "settingsTitle": {
+    "message": "Nastavení"
+  },
+  "groups": {
+    "message": "Skupiny"
+  },
+  "sites": {
+    "message": "Weby"
+  },
+  "favorites": {
+    "message": "Oblíbené"
+  },
+  "addGroup": {
+    "message": "Nová skupina"
+  },
+  "editGroup": {
+    "message": "Upravit skupinu"
+  },
+  "editItem": {
+    "message": "Upravit „$1“"
+  },
+  "addSite": {
+    "message": "Přidat web"
+  },
+  "editSite": {
+    "message": "Upravit web"
+  },
+  "address": {
+    "message": "Adresa webu"
+  },
+  "name": {
+    "message": "Název"
+  },
+  "group": {
+    "message": "Skupina"
+  },
+  "save": {
+    "message": "Uložit"
+  },
+  "add": {
+    "message": "Přidat"
+  },
+  "remove": {
+    "message": "Smazat"
+  },
+  "cancel": {
+    "message": "Zrušit"
+  },
+  "dismiss": {
+    "message": "Zavřít"
+  },
+  "confirmDelete": {
+    "message": "Smazat „$1“?"
+  },
+  "deleteSite": {
+    "message": "Zástupce se odstraní z FaviBoardu. Záložky v Chromu zůstanou beze změny."
+  },
+  "deleteGroup": {
+    "message": "Skupina se smaže. Její weby se přesunou do Oblíbených."
+  },
+  "theme": {
+    "message": "Motiv"
+  },
+  "system": {
+    "message": "Systémový"
+  },
+  "light": {
+    "message": "Světlý"
+  },
+  "dark": {
+    "message": "Tmavý"
+  },
+  "background": {
+    "message": "Pozadí nové karty"
+  },
+  "chooseBackground": {
+    "message": "Nahrát vlastní obrázek"
+  },
+  "resetBackground": {
+    "message": "Obnovit výchozí pozadí"
+  },
+  "backgroundError": {
+    "message": "Obrázek se nepodařilo otevřít. Zkuste jiný soubor JPG, PNG, WebP, AVIF, GIF nebo BMP."
+  },
+  "clock": {
+    "message": "Zobrazit hodiny a datum"
+  },
+  "consentText": {
+    "message": "Povolte FaviBoardu zobrazovat a prohledávat záložky v Chromu. Záložky se smažou až po vašem potvrzení."
+  },
+  "allow": {
+    "message": "Povolit přístup"
+  },
+  "disconnect": {
+    "message": "Odebrat přístup k záložkám"
+  },
+  "denied": {
+    "message": "Přístup k záložkám je vypnutý. Weby můžete dál přidávat ručně."
+  },
+  "empty": {
+    "message": "V záložkách zatím nejsou žádné weby."
+  },
+  "pin": {
+    "message": "Přidat „$1“ do FaviBoardu"
+  },
+  "invalidUrl": {
+    "message": "Zadejte platnou adresu HTTP nebo HTTPS bez přihlašovacího jména a hesla."
+  },
+  "invalidName": {
+    "message": "Zadejte název skupiny."
+  },
+  "exists": {
+    "message": "Skupina s tímto názvem už existuje."
+  },
+  "failed": {
+    "message": "Změny se nepodařilo uložit. Zkuste to znovu."
+  },
+  "changed": {
+    "message": "Tato položka se změnila na jiné kartě. Otevřete ji znovu."
+  },
+  "history": {
+    "message": "Historie"
+  },
+  "chromeHistory": {
+    "message": "Historie Chromu"
+  },
+  "searchBookmarks": {
+    "message": "Hledat v záložkách"
+  },
+  "searchHistory": {
+    "message": "Hledat v historii"
+  },
+  "historyConsent": {
+    "message": "FaviBoard čte historii Chromu jen po dobu otevření tohoto panelu. Nikdy ji neukládá ani neodesílá. Odstranění stránky i vymazání historie vyžaduje vaše potvrzení."
+  },
+  "disconnectHistory": {
+    "message": "Odebrat přístup k historii"
+  },
+  "historyDenied": {
+    "message": "Přístup k historii je vypnutý."
+  },
+  "emptyHistory": {
+    "message": "Historie je zatím prázdná."
+  },
+  "noMatches": {
+    "message": "Nic nenalezeno."
+  },
+  "today": {
+    "message": "Dnes"
+  },
+  "yesterday": {
+    "message": "Včera"
+  },
+  "loading": {
+    "message": "Načítání…"
+  },
+  "libraryError": {
+    "message": "Seznam se nepodařilo načíst. Otevřete panel znovu."
+  },
+  "defaultBackground": {
+    "message": "Výchozí"
+  },
+  "myImages": {
+    "message": "Moje obrázky"
+  },
+  "myImage": {
+    "message": "Můj obrázek $1"
+  },
+  "removeMyImage": {
+    "message": "Odstranit obrázek $1"
+  },
+  "removeImage": {
+    "message": "Odstranit tento obrázek?"
+  },
+  "removeImageInfo": {
+    "message": "Skupiny s tímto obrázkem přejdou na společné pozadí. Pokud jde o společné pozadí, obnoví se původní krajina. Soubor v počítači zůstane."
+  },
+  "wallpaper_orbit": {
+    "message": "Planeta s prstenci"
+  },
+  "wallpaper_citadel": {
+    "message": "Hrad v oblacích"
+  },
+  "wallpaper_sanctuary": {
+    "message": "Lesní portál"
+  },
+  "wallpaper_coast": {
+    "message": "Tyrkysová zátoka"
+  },
+  "wallpaper_peaks": {
+    "message": "Zasněžené vrcholky"
+  },
+  "wallpaper_dunes": {
+    "message": "Západ slunce v poušti"
+  },
+  "wallpaper_lanterns": {
+    "message": "Město lampionů"
+  },
+  "wallpaper_blossoms": {
+    "message": "Třešňové květy"
+  },
+  "wallpaper_silk": {
+    "message": "Fialové hedvábí"
+  },
+  "removeBookmark": {
+    "message": "Smazat záložku „$1“"
+  },
+  "removeVisit": {
+    "message": "Odstranit „$1“ z historie"
+  },
+  "clearHistory": {
+    "message": "Vymazat historii"
+  },
+  "confirmBookmark": {
+    "message": "Smazat tuto záložku?"
+  },
+  "deleteBookmarkInfo": {
+    "message": "Z Chromu se smaže jen tato záložka. Zástupci ve FaviBoardu zůstanou zachováni."
+  },
+  "confirmVisit": {
+    "message": "Odstranit tuto stránku z historie?"
+  },
+  "deleteVisitInfo": {
+    "message": "Chrome odstraní všechny návštěvy přesně této adresy. Ostatní stránky webu i vaše záložky zůstanou zachovány."
+  },
+  "confirmHistory": {
+    "message": "Vymazat celou historii Chromu?"
+  },
+  "clearHistoryInfo": {
+    "message": "Chrome smaže historii prohlížení za celou dobu včetně stránek mimo výsledky hledání. Akci nelze vrátit zpět. Záložky a soubory cookie zůstanou zachovány."
+  },
+  "deleteFailed": {
+    "message": "Chrome nemohl dokončit mazání. Zkontrolujte oprávnění a zkuste to znovu."
+  },
+  "groupBackground": {
+    "message": "Pozadí skupiny"
+  },
+  "sharedBackground": {
+    "message": "Společné pozadí"
+  },
+  "backgroundOverride": {
+    "message": "Tato skupina má vlastní pozadí. Pokud chcete použít společné pozadí, upravte skupinu a vyberte „Společné pozadí“."
+  },
+  "addCurrentPage": {
+    "message": "Přidat aktuální stránku do FaviBoardu"
+  },
+  "addToFavorites": {
+    "message": "Přidat do Oblíbených"
+  },
+  "addToGroup": {
+    "message": "Přidat do skupiny"
+  },
+  "inFavorites": {
+    "message": "V Oblíbených"
+  },
+  "addedToFavorites": {
+    "message": "Přidáno do Oblíbených."
+  },
+  "addedToGroup": {
+    "message": "Přidáno do skupiny „$1“."
+  },
+  "alreadyInGroup": {
+    "message": "Již ve skupině „$1“"
+  },
+  "unsupportedPage": {
+    "message": "Otevřete web a kliknutím na FaviBoard stránku uložte. Podporovány jsou jen adresy HTTP a HTTPS."
+  },
+  "pageChanged": {
+    "message": "Stránka se změnila. Klikněte znovu na ikonu FaviBoardu."
+  },
+  "pageReadError": {
+    "message": "Aktuální stránku nelze přečíst. Otevřete FaviBoard znovu a akci opakujte."
+  },
+  "language": {
+    "message": "Jazyk"
+  },
+  "automatic": {
+    "message": "Automaticky"
+  },
+  "createdBy": {
+    "message": "Autor"
+  }
+}

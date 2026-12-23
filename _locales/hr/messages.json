@@ -1,0 +1,296 @@
+{
+  "extensionName": {
+    "message": "FaviBoard – Vizualne oznake na novoj kartici"
+  },
+  "description": {
+    "message": "Brzi pristup web-lokacijama uz ikone, grupe i teme. Otvorite oznake i povijest Chromea na novoj kartici."
+  },
+  "bookmarks": {
+    "message": "Oznake"
+  },
+  "chromeBookmarks": {
+    "message": "Oznake u Chromeu"
+  },
+  "settingsTitle": {
+    "message": "Postavke"
+  },
+  "groups": {
+    "message": "Grupe"
+  },
+  "sites": {
+    "message": "Web-lokacije"
+  },
+  "favorites": {
+    "message": "Favoriti"
+  },
+  "addGroup": {
+    "message": "Nova grupa"
+  },
+  "editGroup": {
+    "message": "Uredi grupu"
+  },
+  "editItem": {
+    "message": "Uredi „$1”"
+  },
+  "addSite": {
+    "message": "Dodaj web-lokaciju"
+  },
+  "editSite": {
+    "message": "Uredi web-lokaciju"
+  },
+  "address": {
+    "message": "Web-adresa"
+  },
+  "name": {
+    "message": "Naziv"
+  },
+  "group": {
+    "message": "Grupa"
+  },
+  "save": {
+    "message": "Spremi"
+  },
+  "add": {
+    "message": "Dodaj"
+  },
+  "remove": {
+    "message": "Izbriši"
+  },
+  "cancel": {
+    "message": "Odustani"
+  },
+  "dismiss": {
+    "message": "Zatvori"
+  },
+  "confirmDelete": {
+    "message": "Želite li izbrisati „$1”?"
+  },
+  "deleteSite": {
+    "message": "Prečac će se ukloniti iz FaviBoarda. Oznake u Chromeu ostat će nepromijenjene."
+  },
+  "deleteGroup": {
+    "message": "Grupa će se izbrisati, a njezine će se web-lokacije premjestiti u Favorite."
+  },
+  "theme": {
+    "message": "Tema"
+  },
+  "system": {
+    "message": "Sustav"
+  },
+  "light": {
+    "message": "Svijetla"
+  },
+  "dark": {
+    "message": "Tamna"
+  },
+  "background": {
+    "message": "Pozadina nove kartice"
+  },
+  "chooseBackground": {
+    "message": "Prenesi vlastitu sliku"
+  },
+  "resetBackground": {
+    "message": "Vrati zadanu pozadinu"
+  },
+  "backgroundError": {
+    "message": "Slika se ne može otvoriti. Isprobajte drugu datoteku formata JPG, PNG, WebP, AVIF, GIF ili BMP."
+  },
+  "clock": {
+    "message": "Prikaži sat i datum"
+  },
+  "consentText": {
+    "message": "Dopustite FaviBoardu prikaz i pretraživanje oznaka u Chromeu. Oznake se brišu samo nakon vaše potvrde."
+  },
+  "allow": {
+    "message": "Dopusti pristup"
+  },
+  "disconnect": {
+    "message": "Ukini pristup oznakama"
+  },
+  "denied": {
+    "message": "Pristup oznakama je isključen. I dalje možete ručno dodavati web-lokacije."
+  },
+  "empty": {
+    "message": "Još nema označenih web-lokacija."
+  },
+  "pin": {
+    "message": "Dodaj „$1” u FaviBoard"
+  },
+  "invalidUrl": {
+    "message": "Unesite valjanu HTTP ili HTTPS adresu bez korisničkog imena i zaporke."
+  },
+  "invalidName": {
+    "message": "Unesite naziv grupe."
+  },
+  "exists": {
+    "message": "Grupa s tim nazivom već postoji."
+  },
+  "failed": {
+    "message": "Promjene nisu spremljene. Pokušajte ponovno."
+  },
+  "changed": {
+    "message": "Stavka je promijenjena na drugoj kartici. Ponovno je otvorite."
+  },
+  "history": {
+    "message": "Povijest"
+  },
+  "chromeHistory": {
+    "message": "Povijest Chromea"
+  },
+  "searchBookmarks": {
+    "message": "Pretraži oznake"
+  },
+  "searchHistory": {
+    "message": "Pretraži povijest"
+  },
+  "historyConsent": {
+    "message": "FaviBoard čita povijest Chromea samo dok je ova ploča otvorena. Nikada je ne sprema niti šalje. Uklanjanje stranice ili brisanje povijesti zahtijeva vašu potvrdu."
+  },
+  "disconnectHistory": {
+    "message": "Ukini pristup povijesti"
+  },
+  "historyDenied": {
+    "message": "Pristup povijesti je isključen."
+  },
+  "emptyHistory": {
+    "message": "U povijesti još nema stranica."
+  },
+  "noMatches": {
+    "message": "Nema rezultata."
+  },
+  "today": {
+    "message": "Danas"
+  },
+  "yesterday": {
+    "message": "Jučer"
+  },
+  "loading": {
+    "message": "Učitavanje…"
+  },
+  "libraryError": {
+    "message": "Popis se ne može učitati. Ponovno otvorite ploču."
+  },
+  "defaultBackground": {
+    "message": "Zadano"
+  },
+  "myImages": {
+    "message": "Moje slike"
+  },
+  "myImage": {
+    "message": "Moja slika $1"
+  },
+  "removeMyImage": {
+    "message": "Ukloni sliku $1"
+  },
+  "removeImage": {
+    "message": "Želite li ukloniti ovu sliku?"
+  },
+  "removeImageInfo": {
+    "message": "Grupe koje koriste ovu sliku prijeći će na zajedničku pozadinu. Ako je to zajednička pozadina, vratit će se izvorni krajolik. Datoteka će ostati na računalu."
+  },
+  "wallpaper_orbit": {
+    "message": "Planet s prstenovima"
+  },
+  "wallpaper_citadel": {
+    "message": "Dvorac u oblacima"
+  },
+  "wallpaper_sanctuary": {
+    "message": "Šumski portal"
+  },
+  "wallpaper_coast": {
+    "message": "Tirkizna uvala"
+  },
+  "wallpaper_peaks": {
+    "message": "Snježni vrhovi"
+  },
+  "wallpaper_dunes": {
+    "message": "Zalazak sunca u pustinji"
+  },
+  "wallpaper_lanterns": {
+    "message": "Grad lampiona"
+  },
+  "wallpaper_blossoms": {
+    "message": "Trešnjini cvjetovi"
+  },
+  "wallpaper_silk": {
+    "message": "Ljubičasta svila"
+  },
+  "removeBookmark": {
+    "message": "Izbriši oznaku „$1”"
+  },
+  "removeVisit": {
+    "message": "Ukloni „$1” iz povijesti"
+  },
+  "clearHistory": {
+    "message": "Izbriši povijest"
+  },
+  "confirmBookmark": {
+    "message": "Želite li izbrisati ovu oznaku?"
+  },
+  "deleteBookmarkInfo": {
+    "message": "Iz Chromea će se ukloniti samo ova oznaka. Prečaci u FaviBoardu ostat će na mjestu."
+  },
+  "confirmVisit": {
+    "message": "Želite li ukloniti ovu stranicu iz povijesti?"
+  },
+  "deleteVisitInfo": {
+    "message": "Chrome će ukloniti sve posjete upravo toj adresi. Ostale stranice te web-lokacije i oznake ostat će sačuvane."
+  },
+  "confirmHistory": {
+    "message": "Želite li izbrisati cijelu povijest Chromea?"
+  },
+  "clearHistoryInfo": {
+    "message": "Chrome će izbrisati cijelu povijest pregledavanja, uključujući stranice izvan rezultata pretraživanja. To se ne može poništiti. Oznake i kolačići ostat će sačuvani."
+  },
+  "deleteFailed": {
+    "message": "Chrome nije uspio dovršiti brisanje. Provjerite dopuštenja i pokušajte ponovno."
+  },
+  "groupBackground": {
+    "message": "Pozadina grupe"
+  },
+  "sharedBackground": {
+    "message": "Zajednička pozadina"
+  },
+  "backgroundOverride": {
+    "message": "Ova grupa ima vlastitu pozadinu. Za zajedničku pozadinu uredite grupu i odaberite „Zajednička pozadina”."
+  },
+  "addCurrentPage": {
+    "message": "Dodaj trenutačnu stranicu u FaviBoard"
+  },
+  "addToFavorites": {
+    "message": "Dodaj u Favorite"
+  },
+  "addToGroup": {
+    "message": "Dodaj u grupu"
+  },
+  "inFavorites": {
+    "message": "U Favoritima"
+  },
+  "addedToFavorites": {
+    "message": "Dodano u Favorite."
+  },
+  "addedToGroup": {
+    "message": "Dodano u grupu „$1”."
+  },
+  "alreadyInGroup": {
+    "message": "Već je u grupi „$1”"
+  },
+  "unsupportedPage": {
+    "message": "Otvorite web-lokaciju i kliknite FaviBoard da biste spremili stranicu. Podržane su samo HTTP i HTTPS adrese."
+  },
+  "pageChanged": {
+    "message": "Stranica se promijenila. Ponovno kliknite ikonu FaviBoarda."
+  },
+  "pageReadError": {
+    "message": "Trenutačnu stranicu nije moguće pročitati. Ponovno otvorite FaviBoard i pokušajte još jednom."
+  },
+  "language": {
+    "message": "Jezik"
+  },
+  "automatic": {
+    "message": "Automatski"
+  },
+  "createdBy": {
+    "message": "Razvojni programer"
+  }
+}

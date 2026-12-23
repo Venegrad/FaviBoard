@@ -1,0 +1,296 @@
+{
+  "extensionName": {
+    "message": "FaviBoard – Marcaje vizuale în fila nouă"
+  },
+  "description": {
+    "message": "Acces rapid cu pictograme, grupuri și teme. Deschide marcajele și istoricul din Chrome direct în fila nouă."
+  },
+  "bookmarks": {
+    "message": "Marcaje"
+  },
+  "chromeBookmarks": {
+    "message": "Marcaje din Chrome"
+  },
+  "settingsTitle": {
+    "message": "Setări"
+  },
+  "groups": {
+    "message": "Grupuri"
+  },
+  "sites": {
+    "message": "Site-uri"
+  },
+  "favorites": {
+    "message": "Preferate"
+  },
+  "addGroup": {
+    "message": "Grup nou"
+  },
+  "editGroup": {
+    "message": "Editează grupul"
+  },
+  "editItem": {
+    "message": "Editează „$1”"
+  },
+  "addSite": {
+    "message": "Adaugă site"
+  },
+  "editSite": {
+    "message": "Editează site-ul"
+  },
+  "address": {
+    "message": "Adresa site-ului"
+  },
+  "name": {
+    "message": "Nume"
+  },
+  "group": {
+    "message": "Grup"
+  },
+  "save": {
+    "message": "Salvează"
+  },
+  "add": {
+    "message": "Adaugă"
+  },
+  "remove": {
+    "message": "Șterge"
+  },
+  "cancel": {
+    "message": "Anulează"
+  },
+  "dismiss": {
+    "message": "Închide"
+  },
+  "confirmDelete": {
+    "message": "Ștergi „$1”?"
+  },
+  "deleteSite": {
+    "message": "Comanda rapidă va fi eliminată din FaviBoard. Marcajele din Chrome rămân neschimbate."
+  },
+  "deleteGroup": {
+    "message": "Grupul va fi șters. Site-urile sale vor fi mutate în Preferate."
+  },
+  "theme": {
+    "message": "Temă"
+  },
+  "system": {
+    "message": "Sistem"
+  },
+  "light": {
+    "message": "Deschisă"
+  },
+  "dark": {
+    "message": "Închisă"
+  },
+  "background": {
+    "message": "Fundalul filei noi"
+  },
+  "chooseBackground": {
+    "message": "Încarcă o imagine proprie"
+  },
+  "resetBackground": {
+    "message": "Restabilește fundalul prestabilit"
+  },
+  "backgroundError": {
+    "message": "Imaginea nu a putut fi deschisă. Încearcă alt fișier JPG, PNG, WebP, AVIF, GIF sau BMP."
+  },
+  "clock": {
+    "message": "Afișează ceasul și data"
+  },
+  "consentText": {
+    "message": "Permite aplicației FaviBoard să afișeze marcajele din Chrome și să caute în ele. Marcajele sunt șterse numai după confirmarea ta."
+  },
+  "allow": {
+    "message": "Permite accesul"
+  },
+  "disconnect": {
+    "message": "Revocă accesul la marcaje"
+  },
+  "denied": {
+    "message": "Accesul la marcaje este dezactivat. Poți adăuga în continuare site-uri manual."
+  },
+  "empty": {
+    "message": "Nu ai încă site-uri în marcaje."
+  },
+  "pin": {
+    "message": "Adaugă „$1” în FaviBoard"
+  },
+  "invalidUrl": {
+    "message": "Introdu o adresă HTTP sau HTTPS validă, fără nume de utilizator sau parolă."
+  },
+  "invalidName": {
+    "message": "Introdu un nume pentru grup."
+  },
+  "exists": {
+    "message": "Există deja un grup cu acest nume."
+  },
+  "failed": {
+    "message": "Modificările nu au putut fi salvate. Încearcă din nou."
+  },
+  "changed": {
+    "message": "Acest element a fost modificat în altă filă. Deschide-l din nou."
+  },
+  "history": {
+    "message": "Istoric"
+  },
+  "chromeHistory": {
+    "message": "Istoricul din Chrome"
+  },
+  "searchBookmarks": {
+    "message": "Caută în marcaje"
+  },
+  "searchHistory": {
+    "message": "Caută în istoric"
+  },
+  "historyConsent": {
+    "message": "FaviBoard citește istoricul din Chrome doar cât timp acest panou este deschis. Nu îl stochează și nu îl trimite niciodată. Trebuie să confirmi eliminarea unei pagini sau ștergerea istoricului."
+  },
+  "disconnectHistory": {
+    "message": "Revocă accesul la istoric"
+  },
+  "historyDenied": {
+    "message": "Accesul la istoric este dezactivat."
+  },
+  "emptyHistory": {
+    "message": "Nu ai încă pagini în istoric."
+  },
+  "noMatches": {
+    "message": "Niciun rezultat."
+  },
+  "today": {
+    "message": "Azi"
+  },
+  "yesterday": {
+    "message": "Ieri"
+  },
+  "loading": {
+    "message": "Se încarcă…"
+  },
+  "libraryError": {
+    "message": "Lista nu a putut fi încărcată. Redeschide panoul."
+  },
+  "defaultBackground": {
+    "message": "Prestabilit"
+  },
+  "myImages": {
+    "message": "Imaginile mele"
+  },
+  "myImage": {
+    "message": "Imaginea mea $1"
+  },
+  "removeMyImage": {
+    "message": "Elimină imaginea $1"
+  },
+  "removeImage": {
+    "message": "Elimini această imagine?"
+  },
+  "removeImageInfo": {
+    "message": "Grupurile care folosesc această imagine vor trece la fundalul comun. Dacă acesta este fundalul comun, se va restabili peisajul inițial. Fișierul va rămâne pe computer."
+  },
+  "wallpaper_orbit": {
+    "message": "Planetă cu inele"
+  },
+  "wallpaper_citadel": {
+    "message": "Castel în nori"
+  },
+  "wallpaper_sanctuary": {
+    "message": "Portal în pădure"
+  },
+  "wallpaper_coast": {
+    "message": "Golf turcoaz"
+  },
+  "wallpaper_peaks": {
+    "message": "Vârfuri înzăpezite"
+  },
+  "wallpaper_dunes": {
+    "message": "Apus în deșert"
+  },
+  "wallpaper_lanterns": {
+    "message": "Orașul felinarelor"
+  },
+  "wallpaper_blossoms": {
+    "message": "Flori de cireș"
+  },
+  "wallpaper_silk": {
+    "message": "Mătase violetă"
+  },
+  "removeBookmark": {
+    "message": "Șterge marcajul „$1”"
+  },
+  "removeVisit": {
+    "message": "Elimină „$1” din istoric"
+  },
+  "clearHistory": {
+    "message": "Șterge istoricul"
+  },
+  "confirmBookmark": {
+    "message": "Ștergi acest marcaj?"
+  },
+  "deleteBookmarkInfo": {
+    "message": "Doar acest marcaj va fi eliminat din Chrome. Comenzile rapide din FaviBoard vor rămâne la locul lor."
+  },
+  "confirmVisit": {
+    "message": "Elimini pagina din istoric?"
+  },
+  "deleteVisitInfo": {
+    "message": "Chrome va elimina toate accesările acestei adrese exacte. Celelalte pagini ale site-ului și marcajele tale vor fi păstrate."
+  },
+  "confirmHistory": {
+    "message": "Ștergi tot istoricul din Chrome?"
+  },
+  "clearHistoryInfo": {
+    "message": "Chrome va șterge istoricul de navigare din toate perioadele, inclusiv paginile din afara rezultatelor căutării. Acțiunea este ireversibilă. Marcajele și cookie-urile vor fi păstrate."
+  },
+  "deleteFailed": {
+    "message": "Chrome nu a putut finaliza ștergerea. Verifică permisiunile și încearcă din nou."
+  },
+  "groupBackground": {
+    "message": "Fundalul grupului"
+  },
+  "sharedBackground": {
+    "message": "Fundal comun"
+  },
+  "backgroundOverride": {
+    "message": "Acest grup are propriul fundal. Pentru a folosi fundalul comun, editează grupul și selectează „Fundal comun”."
+  },
+  "addCurrentPage": {
+    "message": "Adaugă pagina curentă în FaviBoard"
+  },
+  "addToFavorites": {
+    "message": "Adaugă la Preferate"
+  },
+  "addToGroup": {
+    "message": "Adaugă într-un grup"
+  },
+  "inFavorites": {
+    "message": "În Preferate"
+  },
+  "addedToFavorites": {
+    "message": "Pagina a fost adăugată la Preferate."
+  },
+  "addedToGroup": {
+    "message": "Pagina a fost adăugată în „$1”."
+  },
+  "alreadyInGroup": {
+    "message": "Există deja în „$1”"
+  },
+  "unsupportedPage": {
+    "message": "Deschide un site și dă clic pe FaviBoard pentru a salva pagina. Sunt acceptate doar adresele HTTP și HTTPS."
+  },
+  "pageChanged": {
+    "message": "Pagina s-a schimbat. Dă clic din nou pe pictograma FaviBoard."
+  },
+  "pageReadError": {
+    "message": "Pagina curentă nu a putut fi citită. Redeschide FaviBoard și încearcă din nou."
+  },
+  "language": {
+    "message": "Limbă"
+  },
+  "automatic": {
+    "message": "Automat"
+  },
+  "createdBy": {
+    "message": "Creat de"
+  }
+}

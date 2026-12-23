@@ -1,0 +1,296 @@
+{
+  "extensionName": {
+    "message": "FaviBoard — Marcadores visuais no novo separador"
+  },
+  "description": {
+    "message": "Acesso rápido com ícones de sites, grupos e temas. Abra os marcadores e o histórico do Chrome no novo separador."
+  },
+  "bookmarks": {
+    "message": "Marcadores"
+  },
+  "chromeBookmarks": {
+    "message": "Marcadores do Chrome"
+  },
+  "settingsTitle": {
+    "message": "Definições"
+  },
+  "groups": {
+    "message": "Grupos"
+  },
+  "sites": {
+    "message": "Sites"
+  },
+  "favorites": {
+    "message": "Favoritos"
+  },
+  "addGroup": {
+    "message": "Novo grupo"
+  },
+  "editGroup": {
+    "message": "Editar grupo"
+  },
+  "editItem": {
+    "message": "Editar «$1»"
+  },
+  "addSite": {
+    "message": "Adicionar site"
+  },
+  "editSite": {
+    "message": "Editar site"
+  },
+  "address": {
+    "message": "Endereço do site"
+  },
+  "name": {
+    "message": "Nome"
+  },
+  "group": {
+    "message": "Grupo"
+  },
+  "save": {
+    "message": "Guardar"
+  },
+  "add": {
+    "message": "Adicionar"
+  },
+  "remove": {
+    "message": "Eliminar"
+  },
+  "cancel": {
+    "message": "Cancelar"
+  },
+  "dismiss": {
+    "message": "Fechar"
+  },
+  "confirmDelete": {
+    "message": "Eliminar «$1»?"
+  },
+  "deleteSite": {
+    "message": "O atalho será removido do FaviBoard. Os marcadores do Chrome manter-se-ão inalterados."
+  },
+  "deleteGroup": {
+    "message": "O grupo será eliminado. Os sites serão movidos para os Favoritos."
+  },
+  "theme": {
+    "message": "Tema"
+  },
+  "system": {
+    "message": "Sistema"
+  },
+  "light": {
+    "message": "Claro"
+  },
+  "dark": {
+    "message": "Escuro"
+  },
+  "background": {
+    "message": "Fundo do novo separador"
+  },
+  "chooseBackground": {
+    "message": "Carregar uma imagem sua"
+  },
+  "resetBackground": {
+    "message": "Repor o fundo predefinido"
+  },
+  "backgroundError": {
+    "message": "Não foi possível abrir a imagem. Tente outro ficheiro JPG, PNG, WebP, AVIF, GIF ou BMP."
+  },
+  "clock": {
+    "message": "Mostrar o relógio e a data"
+  },
+  "consentText": {
+    "message": "Permita que o FaviBoard mostre e pesquise os seus marcadores do Chrome. Só serão eliminados após a sua confirmação."
+  },
+  "allow": {
+    "message": "Permitir acesso"
+  },
+  "disconnect": {
+    "message": "Retirar acesso aos marcadores"
+  },
+  "denied": {
+    "message": "O acesso aos marcadores está desativado. Pode continuar a adicionar sites manualmente."
+  },
+  "empty": {
+    "message": "Ainda não há sites nos marcadores."
+  },
+  "pin": {
+    "message": "Adicionar «$1» ao FaviBoard"
+  },
+  "invalidUrl": {
+    "message": "Introduza um endereço HTTP ou HTTPS válido sem nome de utilizador nem palavra-passe."
+  },
+  "invalidName": {
+    "message": "Introduza um nome para o grupo."
+  },
+  "exists": {
+    "message": "Já existe um grupo com este nome."
+  },
+  "failed": {
+    "message": "Não foi possível guardar as alterações. Tente novamente."
+  },
+  "changed": {
+    "message": "Este item foi alterado noutro separador. Volte a abri-lo."
+  },
+  "history": {
+    "message": "Histórico"
+  },
+  "chromeHistory": {
+    "message": "Histórico do Chrome"
+  },
+  "searchBookmarks": {
+    "message": "Pesquisar nos marcadores"
+  },
+  "searchHistory": {
+    "message": "Pesquisar no histórico"
+  },
+  "historyConsent": {
+    "message": "O FaviBoard consulta o histórico do Chrome enquanto este painel está aberto. Nunca o guarda nem o envia. É necessário confirmar a remoção de uma página ou a limpeza do histórico."
+  },
+  "disconnectHistory": {
+    "message": "Retirar acesso ao histórico"
+  },
+  "historyDenied": {
+    "message": "O acesso ao histórico está desativado."
+  },
+  "emptyHistory": {
+    "message": "Ainda não há páginas no histórico."
+  },
+  "noMatches": {
+    "message": "Sem resultados."
+  },
+  "today": {
+    "message": "Hoje"
+  },
+  "yesterday": {
+    "message": "Ontem"
+  },
+  "loading": {
+    "message": "A carregar…"
+  },
+  "libraryError": {
+    "message": "Não foi possível carregar a lista. Volte a abrir o painel."
+  },
+  "defaultBackground": {
+    "message": "Predefinido"
+  },
+  "myImages": {
+    "message": "As minhas imagens"
+  },
+  "myImage": {
+    "message": "A minha imagem $1"
+  },
+  "removeMyImage": {
+    "message": "Remover imagem $1"
+  },
+  "removeImage": {
+    "message": "Remover esta imagem?"
+  },
+  "removeImageInfo": {
+    "message": "Os grupos que usam esta imagem passarão a usar o fundo comum. Se for o fundo comum, será reposta a paisagem inicial. O ficheiro ficará no computador."
+  },
+  "wallpaper_orbit": {
+    "message": "Planeta com anéis"
+  },
+  "wallpaper_citadel": {
+    "message": "Castelo nas nuvens"
+  },
+  "wallpaper_sanctuary": {
+    "message": "Portal da floresta"
+  },
+  "wallpaper_coast": {
+    "message": "Enseada turquesa"
+  },
+  "wallpaper_peaks": {
+    "message": "Picos nevados"
+  },
+  "wallpaper_dunes": {
+    "message": "Pôr do sol no deserto"
+  },
+  "wallpaper_lanterns": {
+    "message": "Cidade das lanternas"
+  },
+  "wallpaper_blossoms": {
+    "message": "Cerejeiras em flor"
+  },
+  "wallpaper_silk": {
+    "message": "Seda violeta"
+  },
+  "removeBookmark": {
+    "message": "Eliminar marcador «$1»"
+  },
+  "removeVisit": {
+    "message": "Remover «$1» do histórico"
+  },
+  "clearHistory": {
+    "message": "Limpar histórico"
+  },
+  "confirmBookmark": {
+    "message": "Eliminar este marcador?"
+  },
+  "deleteBookmarkInfo": {
+    "message": "Apenas este marcador será eliminado do Chrome. Os atalhos do FaviBoard serão mantidos."
+  },
+  "confirmVisit": {
+    "message": "Remover esta página do histórico?"
+  },
+  "deleteVisitInfo": {
+    "message": "O Chrome removerá todas as visitas a este endereço exato. As outras páginas do site e os marcadores serão mantidos."
+  },
+  "confirmHistory": {
+    "message": "Limpar todo o histórico do Chrome?"
+  },
+  "clearHistoryInfo": {
+    "message": "O Chrome eliminará todo o histórico de navegação, incluindo páginas fora dos resultados da pesquisa. Não é possível anular esta ação. Os marcadores e os cookies serão mantidos."
+  },
+  "deleteFailed": {
+    "message": "O Chrome não conseguiu concluir a eliminação. Verifique as permissões e tente novamente."
+  },
+  "groupBackground": {
+    "message": "Fundo do grupo"
+  },
+  "sharedBackground": {
+    "message": "Fundo comum"
+  },
+  "backgroundOverride": {
+    "message": "Este grupo tem um fundo próprio. Para usar o fundo comum, edite o grupo e selecione «Fundo comum»."
+  },
+  "addCurrentPage": {
+    "message": "Adicionar a página atual ao FaviBoard"
+  },
+  "addToFavorites": {
+    "message": "Adicionar aos Favoritos"
+  },
+  "addToGroup": {
+    "message": "Adicionar a um grupo"
+  },
+  "inFavorites": {
+    "message": "Nos Favoritos"
+  },
+  "addedToFavorites": {
+    "message": "Página adicionada aos Favoritos."
+  },
+  "addedToGroup": {
+    "message": "Página adicionada a «$1»."
+  },
+  "alreadyInGroup": {
+    "message": "Já está em «$1»"
+  },
+  "unsupportedPage": {
+    "message": "Abra um site e clique no FaviBoard para guardar a página. Apenas são aceites endereços HTTP e HTTPS."
+  },
+  "pageChanged": {
+    "message": "A página mudou. Volte a clicar no ícone do FaviBoard."
+  },
+  "pageReadError": {
+    "message": "Não foi possível ler a página atual. Volte a abrir o FaviBoard e tente novamente."
+  },
+  "language": {
+    "message": "Idioma"
+  },
+  "automatic": {
+    "message": "Automático"
+  },
+  "createdBy": {
+    "message": "Criado por"
+  }
+}

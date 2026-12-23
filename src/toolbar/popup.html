@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="color-scheme" content="light dark">
+  <title>FaviBoard</title>
+  <script src="../shared/theme.js"></script>
+  <link rel="stylesheet" href="../shared/shared.css">
+  <link rel="stylesheet" href="popup.css">
+  <script type="module" src="popup.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="star" viewBox="0 0 24 24"><path d="m12 2 3.15 6.4 7.05 1.02-5.1 4.98 1.2 7.02L12 18.1l-6.3 3.32 1.2-7.02-5.1-4.98L8.85 8.4Z"/></symbol>
+    <symbol id="folder" viewBox="0 0 24 24"><path d="M2 18V6a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2Z"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></symbol>
+  </svg>
+  <h1><img src="../assets/icons/mark.svg" width="21" height="21" alt="">FaviBoard</h1>
+  <main hidden>
+    <div id="page">
+      <div class="details">
+        <strong id="page-title" dir="auto"></strong>
+        <span id="page-url" dir="ltr"></span>
+      </div>
+    </div>
+    <button id="favorite" class="primary"></button>
+    <button id="choose-group" aria-controls="destinations" aria-expanded="false" hidden>
+      <svg aria-hidden="true"><use href="#folder"/></svg>
+      <span></span>
+      <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+    </button>
+    <div id="destinations" role="group" hidden></div>
+  </main>
+  <p id="status" role="status"></p>
+</body>
+</html>

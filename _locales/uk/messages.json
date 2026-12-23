@@ -1,0 +1,296 @@
+{
+  "extensionName": {
+    "message": "FaviBoard — Візуальні закладки на новій вкладці"
+  },
+  "description": {
+    "message": "Панель швидкого доступу з іконками сайтів, групами й темами. Відкривайте закладки та історію Chrome на новій вкладці."
+  },
+  "bookmarks": {
+    "message": "Закладки"
+  },
+  "chromeBookmarks": {
+    "message": "Закладки Chrome"
+  },
+  "settingsTitle": {
+    "message": "Налаштування"
+  },
+  "groups": {
+    "message": "Групи"
+  },
+  "sites": {
+    "message": "Сайти"
+  },
+  "favorites": {
+    "message": "Обране"
+  },
+  "addGroup": {
+    "message": "Нова група"
+  },
+  "editGroup": {
+    "message": "Змінити групу"
+  },
+  "editItem": {
+    "message": "Змінити «$1»"
+  },
+  "addSite": {
+    "message": "Додати сайт"
+  },
+  "editSite": {
+    "message": "Змінити сайт"
+  },
+  "address": {
+    "message": "Адреса сайту"
+  },
+  "name": {
+    "message": "Назва"
+  },
+  "group": {
+    "message": "Група"
+  },
+  "save": {
+    "message": "Зберегти"
+  },
+  "add": {
+    "message": "Додати"
+  },
+  "remove": {
+    "message": "Видалити"
+  },
+  "cancel": {
+    "message": "Скасувати"
+  },
+  "dismiss": {
+    "message": "Закрити"
+  },
+  "confirmDelete": {
+    "message": "Видалити «$1»?"
+  },
+  "deleteSite": {
+    "message": "Посилання зникне з панелі FaviBoard. Закладки Chrome збережуться."
+  },
+  "deleteGroup": {
+    "message": "Група зникне, а її сайти перемістяться до «Обраного»."
+  },
+  "theme": {
+    "message": "Тема"
+  },
+  "system": {
+    "message": "Системна"
+  },
+  "light": {
+    "message": "Світла"
+  },
+  "dark": {
+    "message": "Темна"
+  },
+  "background": {
+    "message": "Фон нової вкладки"
+  },
+  "chooseBackground": {
+    "message": "Завантажити своє зображення"
+  },
+  "resetBackground": {
+    "message": "Повернути стандартний фон"
+  },
+  "backgroundError": {
+    "message": "Не вдалося відкрити зображення. Виберіть інший файл JPG, PNG, WebP, AVIF, GIF або BMP."
+  },
+  "clock": {
+    "message": "Показувати годинник і дату"
+  },
+  "consentText": {
+    "message": "Дозвольте FaviBoard показувати закладки Chrome і шукати в них. Закладку можна видалити лише після вашого підтвердження."
+  },
+  "allow": {
+    "message": "Надати доступ"
+  },
+  "disconnect": {
+    "message": "Вимкнути доступ до закладок"
+  },
+  "denied": {
+    "message": "Доступ до закладок вимкнено. Сайти можна додавати вручну."
+  },
+  "empty": {
+    "message": "У закладках поки немає сайтів."
+  },
+  "pin": {
+    "message": "Додати «$1» на панель"
+  },
+  "invalidUrl": {
+    "message": "Введіть адресу сайту HTTP або HTTPS без логіна й пароля."
+  },
+  "invalidName": {
+    "message": "Введіть назву групи."
+  },
+  "exists": {
+    "message": "Група з такою назвою вже існує."
+  },
+  "failed": {
+    "message": "Не вдалося зберегти зміни. Спробуйте ще раз."
+  },
+  "changed": {
+    "message": "Дані змінилися в іншій вкладці. Відкрийте ще раз."
+  },
+  "history": {
+    "message": "Історія"
+  },
+  "chromeHistory": {
+    "message": "Історія Chrome"
+  },
+  "searchBookmarks": {
+    "message": "Пошук у закладках"
+  },
+  "searchHistory": {
+    "message": "Пошук в історії"
+  },
+  "historyConsent": {
+    "message": "FaviBoard читає історію Chrome, поки ця панель відкрита. Розширення не зберігає й не надсилає історію. Видалити сторінку або очистити історію можна лише після вашого підтвердження."
+  },
+  "disconnectHistory": {
+    "message": "Вимкнути доступ до історії"
+  },
+  "historyDenied": {
+    "message": "Доступ до історії вимкнено."
+  },
+  "emptyHistory": {
+    "message": "В історії поки немає сторінок."
+  },
+  "noMatches": {
+    "message": "Нічого не знайдено."
+  },
+  "today": {
+    "message": "Сьогодні"
+  },
+  "yesterday": {
+    "message": "Учора"
+  },
+  "loading": {
+    "message": "Завантаження…"
+  },
+  "libraryError": {
+    "message": "Не вдалося завантажити список. Відкрийте панель ще раз."
+  },
+  "defaultBackground": {
+    "message": "За замовчуванням"
+  },
+  "myImages": {
+    "message": "Мої зображення"
+  },
+  "myImage": {
+    "message": "Моє зображення $1"
+  },
+  "removeMyImage": {
+    "message": "Видалити зображення $1"
+  },
+  "removeImage": {
+    "message": "Видалити зображення?"
+  },
+  "removeImageInfo": {
+    "message": "Групи з цим зображенням повернуться до спільного фону. Якщо його вибрано і там, повернеться стандартний краєвид. Вихідний файл залишиться на комп’ютері."
+  },
+  "wallpaper_orbit": {
+    "message": "Планета з кільцями"
+  },
+  "wallpaper_citadel": {
+    "message": "Замок у хмарах"
+  },
+  "wallpaper_sanctuary": {
+    "message": "Лісовий портал"
+  },
+  "wallpaper_coast": {
+    "message": "Бірюзова затока"
+  },
+  "wallpaper_peaks": {
+    "message": "Засніжені вершини"
+  },
+  "wallpaper_dunes": {
+    "message": "Захід сонця в пустелі"
+  },
+  "wallpaper_lanterns": {
+    "message": "Місто ліхтарів"
+  },
+  "wallpaper_blossoms": {
+    "message": "Квітуча сакура"
+  },
+  "wallpaper_silk": {
+    "message": "Фіолетовий шовк"
+  },
+  "removeBookmark": {
+    "message": "Видалити закладку «$1»"
+  },
+  "removeVisit": {
+    "message": "Видалити «$1» з історії"
+  },
+  "clearHistory": {
+    "message": "Очистити історію"
+  },
+  "confirmBookmark": {
+    "message": "Видалити закладку?"
+  },
+  "deleteBookmarkInfo": {
+    "message": "З Chrome зникне лише ця закладка. Посилання на панелі FaviBoard залишаться."
+  },
+  "confirmVisit": {
+    "message": "Видалити сторінку з історії?"
+  },
+  "deleteVisitInfo": {
+    "message": "Chrome видалить усі відвідування цієї адреси. Інші сторінки сайту й закладки залишаться."
+  },
+  "confirmHistory": {
+    "message": "Очистити всю історію Chrome?"
+  },
+  "clearHistoryInfo": {
+    "message": "Chrome видалить історію перегляду за весь час, зокрема сторінки поза результатами пошуку. Цю дію не можна скасувати. Закладки й файли cookie залишаться."
+  },
+  "deleteFailed": {
+    "message": "Chrome не вдалося завершити видалення. Перевірте дозволи й спробуйте ще раз."
+  },
+  "groupBackground": {
+    "message": "Фон групи"
+  },
+  "sharedBackground": {
+    "message": "Спільний фон"
+  },
+  "backgroundOverride": {
+    "message": "Ця група має власний фон. Щоб використовувати спільний, натисніть олівець біля назви групи й виберіть «Спільний фон»."
+  },
+  "addCurrentPage": {
+    "message": "Додати поточну сторінку до FaviBoard"
+  },
+  "addToFavorites": {
+    "message": "Додати до обраного"
+  },
+  "addToGroup": {
+    "message": "Додати до групи вкладок"
+  },
+  "inFavorites": {
+    "message": "В обраному"
+  },
+  "addedToFavorites": {
+    "message": "Сторінку додано до обраного."
+  },
+  "addedToGroup": {
+    "message": "Сторінку додано до групи «$1»."
+  },
+  "alreadyInGroup": {
+    "message": "Уже в групі «$1»"
+  },
+  "unsupportedPage": {
+    "message": "Відкрийте сайт і натисніть значок FaviBoard, щоб зберегти сторінку. Підтримуються адреси HTTP і HTTPS."
+  },
+  "pageChanged": {
+    "message": "Сторінка змінилася. Натисніть значок FaviBoard ще раз."
+  },
+  "pageReadError": {
+    "message": "Не вдалося отримати адресу сторінки. Натисніть значок FaviBoard ще раз."
+  },
+  "language": {
+    "message": "Мова"
+  },
+  "automatic": {
+    "message": "Автоматично"
+  },
+  "createdBy": {
+    "message": "Розробник"
+  }
+}

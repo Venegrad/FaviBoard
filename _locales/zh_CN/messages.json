@@ -1,0 +1,296 @@
+{
+  "extensionName": {
+    "message": "FaviBoard — 新标签页可视化书签"
+  },
+  "description": {
+    "message": "通过网站图标、分组和主题打造快捷导航，直接在新标签页中打开 Chrome 书签和浏览记录。"
+  },
+  "bookmarks": {
+    "message": "书签"
+  },
+  "chromeBookmarks": {
+    "message": "Chrome 书签"
+  },
+  "settingsTitle": {
+    "message": "设置"
+  },
+  "groups": {
+    "message": "分组"
+  },
+  "sites": {
+    "message": "网站"
+  },
+  "favorites": {
+    "message": "收藏夹"
+  },
+  "addGroup": {
+    "message": "新建分组"
+  },
+  "editGroup": {
+    "message": "编辑分组"
+  },
+  "editItem": {
+    "message": "编辑“$1”"
+  },
+  "addSite": {
+    "message": "添加网站"
+  },
+  "editSite": {
+    "message": "编辑网站"
+  },
+  "address": {
+    "message": "网址"
+  },
+  "name": {
+    "message": "名称"
+  },
+  "group": {
+    "message": "分组"
+  },
+  "save": {
+    "message": "保存"
+  },
+  "add": {
+    "message": "添加"
+  },
+  "remove": {
+    "message": "删除"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "dismiss": {
+    "message": "关闭"
+  },
+  "confirmDelete": {
+    "message": "要删除“$1”吗？"
+  },
+  "deleteSite": {
+    "message": "此快捷方式将从 FaviBoard 中移除。您的 Chrome 书签不会受到影响。"
+  },
+  "deleteGroup": {
+    "message": "此分组将被删除，其中的网站将移至收藏夹。"
+  },
+  "theme": {
+    "message": "主题"
+  },
+  "system": {
+    "message": "跟随系统"
+  },
+  "light": {
+    "message": "浅色"
+  },
+  "dark": {
+    "message": "深色"
+  },
+  "background": {
+    "message": "新标签页背景"
+  },
+  "chooseBackground": {
+    "message": "上传自己的图片"
+  },
+  "resetBackground": {
+    "message": "恢复默认背景"
+  },
+  "backgroundError": {
+    "message": "无法打开此图片。请尝试其他 JPG、PNG、WebP、AVIF、GIF 或 BMP 文件。"
+  },
+  "clock": {
+    "message": "显示时钟和日期"
+  },
+  "consentText": {
+    "message": "允许 FaviBoard 显示和搜索您的 Chrome 书签。只有在您确认后才会删除书签。"
+  },
+  "allow": {
+    "message": "允许访问"
+  },
+  "disconnect": {
+    "message": "撤销书签访问权限"
+  },
+  "denied": {
+    "message": "书签访问权限已关闭。您仍可手动添加网站。"
+  },
+  "empty": {
+    "message": "您还没有为任何网站添加书签。"
+  },
+  "pin": {
+    "message": "将“$1”添加到 FaviBoard"
+  },
+  "invalidUrl": {
+    "message": "请输入有效的 HTTP 或 HTTPS 网址，不要包含用户名或密码。"
+  },
+  "invalidName": {
+    "message": "请输入分组名称。"
+  },
+  "exists": {
+    "message": "已存在同名分组。"
+  },
+  "failed": {
+    "message": "无法保存更改，请重试。"
+  },
+  "changed": {
+    "message": "此项目已在其他标签页中更改，请重新打开。"
+  },
+  "history": {
+    "message": "历史记录"
+  },
+  "chromeHistory": {
+    "message": "Chrome 历史记录"
+  },
+  "searchBookmarks": {
+    "message": "搜索书签"
+  },
+  "searchHistory": {
+    "message": "搜索历史记录"
+  },
+  "historyConsent": {
+    "message": "FaviBoard 仅在此面板打开时读取 Chrome 历史记录，绝不会保存或发送您的历史记录。从历史记录中移除网页或清空历史记录都需要您确认。"
+  },
+  "disconnectHistory": {
+    "message": "撤销历史记录访问权限"
+  },
+  "historyDenied": {
+    "message": "历史记录访问权限已关闭。"
+  },
+  "emptyHistory": {
+    "message": "暂无浏览记录。"
+  },
+  "noMatches": {
+    "message": "未找到结果。"
+  },
+  "today": {
+    "message": "今天"
+  },
+  "yesterday": {
+    "message": "昨天"
+  },
+  "loading": {
+    "message": "正在加载…"
+  },
+  "libraryError": {
+    "message": "无法加载列表，请重新打开面板。"
+  },
+  "defaultBackground": {
+    "message": "默认"
+  },
+  "myImages": {
+    "message": "我的图片"
+  },
+  "myImage": {
+    "message": "我的图片 $1"
+  },
+  "removeMyImage": {
+    "message": "移除图片 $1"
+  },
+  "removeImage": {
+    "message": "要移除此图片吗？"
+  },
+  "removeImageInfo": {
+    "message": "使用此图片的分组将改用共享背景。如果此图片是共享背景，则会恢复原始风景图。您电脑上的文件将会保留。"
+  },
+  "wallpaper_orbit": {
+    "message": "带光环的行星"
+  },
+  "wallpaper_citadel": {
+    "message": "云中城堡"
+  },
+  "wallpaper_sanctuary": {
+    "message": "森林传送门"
+  },
+  "wallpaper_coast": {
+    "message": "碧蓝海湾"
+  },
+  "wallpaper_peaks": {
+    "message": "雪峰"
+  },
+  "wallpaper_dunes": {
+    "message": "沙漠落日"
+  },
+  "wallpaper_lanterns": {
+    "message": "灯笼之城"
+  },
+  "wallpaper_blossoms": {
+    "message": "樱花"
+  },
+  "wallpaper_silk": {
+    "message": "紫色丝绸"
+  },
+  "removeBookmark": {
+    "message": "删除书签“$1”"
+  },
+  "removeVisit": {
+    "message": "从历史记录中移除“$1”"
+  },
+  "clearHistory": {
+    "message": "清空历史记录"
+  },
+  "confirmBookmark": {
+    "message": "要删除此书签吗？"
+  },
+  "deleteBookmarkInfo": {
+    "message": "只会从 Chrome 中删除此书签。您的 FaviBoard 快捷方式将会保留。"
+  },
+  "confirmVisit": {
+    "message": "要从历史记录中移除此网页吗？"
+  },
+  "deleteVisitInfo": {
+    "message": "Chrome 将移除该网址的所有访问记录。此网站的其他页面记录和您的书签将会保留。"
+  },
+  "confirmHistory": {
+    "message": "要清空 Chrome 的所有历史记录吗？"
+  },
+  "clearHistoryInfo": {
+    "message": "Chrome 将删除所有时间段的浏览记录，包括搜索结果以外的网页。此操作无法撤销。书签和 Cookie 将会保留。"
+  },
+  "deleteFailed": {
+    "message": "Chrome 无法完成删除。请检查权限后重试。"
+  },
+  "groupBackground": {
+    "message": "分组背景"
+  },
+  "sharedBackground": {
+    "message": "共享背景"
+  },
+  "backgroundOverride": {
+    "message": "此分组使用独立背景。要改用共享背景，请编辑分组并选择“共享背景”。"
+  },
+  "addCurrentPage": {
+    "message": "将当前网页添加到 FaviBoard"
+  },
+  "addToFavorites": {
+    "message": "添加到收藏夹"
+  },
+  "addToGroup": {
+    "message": "添加到分组"
+  },
+  "inFavorites": {
+    "message": "已在收藏夹中"
+  },
+  "addedToFavorites": {
+    "message": "已添加到收藏夹。"
+  },
+  "addedToGroup": {
+    "message": "已添加到“$1”。"
+  },
+  "alreadyInGroup": {
+    "message": "已在“$1”中"
+  },
+  "unsupportedPage": {
+    "message": "打开网站后，点击 FaviBoard 即可保存当前网页。仅支持 HTTP 和 HTTPS 网址。"
+  },
+  "pageChanged": {
+    "message": "网页已更改。请重新点击 FaviBoard 图标。"
+  },
+  "pageReadError": {
+    "message": "无法读取当前网页。请重新打开 FaviBoard 并重试。"
+  },
+  "language": {
+    "message": "语言"
+  },
+  "automatic": {
+    "message": "自动"
+  },
+  "createdBy": {
+    "message": "开发者"
+  }
+}

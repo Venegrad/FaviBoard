@@ -1,0 +1,296 @@
+{
+  "extensionName": {
+    "message": "FaviBoard – Kuvalliset kirjanmerkit uudella välilehdellä"
+  },
+  "description": {
+    "message": "Pikavalinnat sivustokuvakkeilla, ryhmillä ja teemoilla. Avaa Chromen kirjanmerkit ja historia suoraan uudella välilehdellä."
+  },
+  "bookmarks": {
+    "message": "Kirjanmerkit"
+  },
+  "chromeBookmarks": {
+    "message": "Chromen kirjanmerkit"
+  },
+  "settingsTitle": {
+    "message": "Asetukset"
+  },
+  "groups": {
+    "message": "Ryhmät"
+  },
+  "sites": {
+    "message": "Sivustot"
+  },
+  "favorites": {
+    "message": "Suosikit"
+  },
+  "addGroup": {
+    "message": "Uusi ryhmä"
+  },
+  "editGroup": {
+    "message": "Muokkaa ryhmää"
+  },
+  "editItem": {
+    "message": "Muokkaa kohdetta ”$1”"
+  },
+  "addSite": {
+    "message": "Lisää sivusto"
+  },
+  "editSite": {
+    "message": "Muokkaa sivustoa"
+  },
+  "address": {
+    "message": "Verkko-osoite"
+  },
+  "name": {
+    "message": "Nimi"
+  },
+  "group": {
+    "message": "Ryhmä"
+  },
+  "save": {
+    "message": "Tallenna"
+  },
+  "add": {
+    "message": "Lisää"
+  },
+  "remove": {
+    "message": "Poista"
+  },
+  "cancel": {
+    "message": "Peruuta"
+  },
+  "dismiss": {
+    "message": "Sulje"
+  },
+  "confirmDelete": {
+    "message": "Poistetaanko ”$1”?"
+  },
+  "deleteSite": {
+    "message": "Pikakuvake poistetaan FaviBoardista. Chromen kirjanmerkit säilyvät ennallaan."
+  },
+  "deleteGroup": {
+    "message": "Ryhmä poistetaan ja sen sivustot siirretään Suosikkeihin."
+  },
+  "theme": {
+    "message": "Teema"
+  },
+  "system": {
+    "message": "Järjestelmä"
+  },
+  "light": {
+    "message": "Vaalea"
+  },
+  "dark": {
+    "message": "Tumma"
+  },
+  "background": {
+    "message": "Uuden välilehden tausta"
+  },
+  "chooseBackground": {
+    "message": "Lataa oma kuva"
+  },
+  "resetBackground": {
+    "message": "Palauta oletustausta"
+  },
+  "backgroundError": {
+    "message": "Kuvaa ei voitu avata. Kokeile toista JPG-, PNG-, WebP-, AVIF-, GIF- tai BMP-tiedostoa."
+  },
+  "clock": {
+    "message": "Näytä kello ja päivämäärä"
+  },
+  "consentText": {
+    "message": "Salli FaviBoardin näyttää Chromen kirjanmerkit ja hakea niistä. Kirjanmerkkejä poistetaan vain vahvistuksesi jälkeen."
+  },
+  "allow": {
+    "message": "Salli pääsy"
+  },
+  "disconnect": {
+    "message": "Poista kirjanmerkkien käyttöoikeus"
+  },
+  "denied": {
+    "message": "Kirjanmerkkien käyttö on estetty. Voit yhä lisätä sivustoja käsin."
+  },
+  "empty": {
+    "message": "Kirjanmerkeissä ei vielä ole sivustoja."
+  },
+  "pin": {
+    "message": "Lisää ”$1” FaviBoardiin"
+  },
+  "invalidUrl": {
+    "message": "Anna kelvollinen HTTP- tai HTTPS-osoite ilman käyttäjänimeä tai salasanaa."
+  },
+  "invalidName": {
+    "message": "Anna ryhmän nimi."
+  },
+  "exists": {
+    "message": "Samanniminen ryhmä on jo olemassa."
+  },
+  "failed": {
+    "message": "Muutosten tallennus epäonnistui. Yritä uudelleen."
+  },
+  "changed": {
+    "message": "Kohdetta muutettiin toisella välilehdellä. Avaa se uudelleen."
+  },
+  "history": {
+    "message": "Historia"
+  },
+  "chromeHistory": {
+    "message": "Chromen historia"
+  },
+  "searchBookmarks": {
+    "message": "Hae kirjanmerkeistä"
+  },
+  "searchHistory": {
+    "message": "Hae historiasta"
+  },
+  "historyConsent": {
+    "message": "FaviBoard lukee Chromen historiaa vain tämän paneelin ollessa auki. Se ei koskaan tallenna tai lähetä historiaasi. Sivun poistaminen tai historian tyhjentäminen edellyttää vahvistustasi."
+  },
+  "disconnectHistory": {
+    "message": "Poista historian käyttöoikeus"
+  },
+  "historyDenied": {
+    "message": "Historian käyttö on estetty."
+  },
+  "emptyHistory": {
+    "message": "Historiassa ei ole vielä sivuja."
+  },
+  "noMatches": {
+    "message": "Ei tuloksia."
+  },
+  "today": {
+    "message": "Tänään"
+  },
+  "yesterday": {
+    "message": "Eilen"
+  },
+  "loading": {
+    "message": "Ladataan…"
+  },
+  "libraryError": {
+    "message": "Luettelon lataus epäonnistui. Avaa paneeli uudelleen."
+  },
+  "defaultBackground": {
+    "message": "Oletus"
+  },
+  "myImages": {
+    "message": "Omat kuvat"
+  },
+  "myImage": {
+    "message": "Oma kuva $1"
+  },
+  "removeMyImage": {
+    "message": "Poista kuva $1"
+  },
+  "removeImage": {
+    "message": "Poistetaanko tämä kuva?"
+  },
+  "removeImageInfo": {
+    "message": "Kuvaa käyttävät ryhmät siirtyvät yhteiseen taustaan. Jos kuva on yhteinen tausta, alkuperäinen maisema palautetaan. Tiedosto säilyy tietokoneellasi."
+  },
+  "wallpaper_orbit": {
+    "message": "Rengasplaneetta"
+  },
+  "wallpaper_citadel": {
+    "message": "Linna pilvissä"
+  },
+  "wallpaper_sanctuary": {
+    "message": "Metsäportaali"
+  },
+  "wallpaper_coast": {
+    "message": "Turkoosi poukama"
+  },
+  "wallpaper_peaks": {
+    "message": "Lumihuiput"
+  },
+  "wallpaper_dunes": {
+    "message": "Auringonlasku aavikolla"
+  },
+  "wallpaper_lanterns": {
+    "message": "Lyhtyjen kaupunki"
+  },
+  "wallpaper_blossoms": {
+    "message": "Kirsikankukat"
+  },
+  "wallpaper_silk": {
+    "message": "Violetti silkki"
+  },
+  "removeBookmark": {
+    "message": "Poista kirjanmerkki ”$1”"
+  },
+  "removeVisit": {
+    "message": "Poista ”$1” historiasta"
+  },
+  "clearHistory": {
+    "message": "Tyhjennä historia"
+  },
+  "confirmBookmark": {
+    "message": "Poistetaanko tämä kirjanmerkki?"
+  },
+  "deleteBookmarkInfo": {
+    "message": "Vain tämä kirjanmerkki poistetaan Chromesta. FaviBoardin pikakuvakkeet säilyvät."
+  },
+  "confirmVisit": {
+    "message": "Poistetaanko sivu historiasta?"
+  },
+  "deleteVisitInfo": {
+    "message": "Chrome poistaa kaikki käynnit juuri tässä osoitteessa. Sivuston muut sivut ja kirjanmerkkisi säilyvät."
+  },
+  "confirmHistory": {
+    "message": "Tyhjennetäänkö koko Chromen historia?"
+  },
+  "clearHistoryInfo": {
+    "message": "Chrome poistaa koko selaushistorian, myös hakutulosten ulkopuoliset sivut. Toimintoa ei voi kumota. Kirjanmerkit ja evästeet säilyvät."
+  },
+  "deleteFailed": {
+    "message": "Chrome ei voinut viimeistellä poistoa. Tarkista käyttöoikeudet ja yritä uudelleen."
+  },
+  "groupBackground": {
+    "message": "Ryhmän tausta"
+  },
+  "sharedBackground": {
+    "message": "Yhteinen tausta"
+  },
+  "backgroundOverride": {
+    "message": "Ryhmällä on oma tausta. Jos haluat käyttää yhteistä taustaa, muokkaa ryhmää ja valitse ”Yhteinen tausta”."
+  },
+  "addCurrentPage": {
+    "message": "Lisää nykyinen sivu FaviBoardiin"
+  },
+  "addToFavorites": {
+    "message": "Lisää Suosikkeihin"
+  },
+  "addToGroup": {
+    "message": "Lisää ryhmään"
+  },
+  "inFavorites": {
+    "message": "Suosikeissa"
+  },
+  "addedToFavorites": {
+    "message": "Lisätty Suosikkeihin."
+  },
+  "addedToGroup": {
+    "message": "Lisätty ryhmään ”$1”."
+  },
+  "alreadyInGroup": {
+    "message": "Jo ryhmässä ”$1”"
+  },
+  "unsupportedPage": {
+    "message": "Avaa sivusto ja tallenna sivu klikkaamalla FaviBoardia. Vain HTTP- ja HTTPS-osoitteita tuetaan."
+  },
+  "pageChanged": {
+    "message": "Sivu on muuttunut. Klikkaa FaviBoard-kuvaketta uudelleen."
+  },
+  "pageReadError": {
+    "message": "Nykyistä sivua ei voitu lukea. Avaa FaviBoard uudelleen ja yritä vielä kerran."
+  },
+  "language": {
+    "message": "Kieli"
+  },
+  "automatic": {
+    "message": "Automaattinen"
+  },
+  "createdBy": {
+    "message": "Kehittäjä"
+  }
+}

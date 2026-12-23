@@ -1,0 +1,296 @@
+{
+  "extensionName": {
+    "message": "FaviBoard — Wizualne zakładki na nowej karcie"
+  },
+  "description": {
+    "message": "Szybki dostęp do stron z ikonami, grupami i motywami. Otwieraj zakładki i historię Chrome na nowej karcie."
+  },
+  "bookmarks": {
+    "message": "Zakładki"
+  },
+  "chromeBookmarks": {
+    "message": "Zakładki Chrome"
+  },
+  "settingsTitle": {
+    "message": "Ustawienia"
+  },
+  "groups": {
+    "message": "Grupy"
+  },
+  "sites": {
+    "message": "Witryny"
+  },
+  "favorites": {
+    "message": "Ulubione"
+  },
+  "addGroup": {
+    "message": "Nowa grupa"
+  },
+  "editGroup": {
+    "message": "Edytuj grupę"
+  },
+  "editItem": {
+    "message": "Edytuj „$1”"
+  },
+  "addSite": {
+    "message": "Dodaj witrynę"
+  },
+  "editSite": {
+    "message": "Edytuj witrynę"
+  },
+  "address": {
+    "message": "Adres witryny"
+  },
+  "name": {
+    "message": "Nazwa"
+  },
+  "group": {
+    "message": "Grupa"
+  },
+  "save": {
+    "message": "Zapisz"
+  },
+  "add": {
+    "message": "Dodaj"
+  },
+  "remove": {
+    "message": "Usuń"
+  },
+  "cancel": {
+    "message": "Anuluj"
+  },
+  "dismiss": {
+    "message": "Zamknij"
+  },
+  "confirmDelete": {
+    "message": "Usunąć „$1”?"
+  },
+  "deleteSite": {
+    "message": "Skrót zostanie usunięty z FaviBoard. Zakładki Chrome pozostaną bez zmian."
+  },
+  "deleteGroup": {
+    "message": "Grupa zostanie usunięta, a jej witryny trafią do Ulubionych."
+  },
+  "theme": {
+    "message": "Motyw"
+  },
+  "system": {
+    "message": "Systemowy"
+  },
+  "light": {
+    "message": "Jasny"
+  },
+  "dark": {
+    "message": "Ciemny"
+  },
+  "background": {
+    "message": "Tło nowej karty"
+  },
+  "chooseBackground": {
+    "message": "Prześlij własny obraz"
+  },
+  "resetBackground": {
+    "message": "Przywróć domyślne tło"
+  },
+  "backgroundError": {
+    "message": "Nie można otworzyć obrazu. Wybierz inny plik JPG, PNG, WebP, AVIF, GIF lub BMP."
+  },
+  "clock": {
+    "message": "Pokaż zegar i datę"
+  },
+  "consentText": {
+    "message": "Zezwól FaviBoard na wyświetlanie i przeszukiwanie zakładek Chrome. Zakładki są usuwane dopiero po potwierdzeniu."
+  },
+  "allow": {
+    "message": "Zezwól na dostęp"
+  },
+  "disconnect": {
+    "message": "Cofnij dostęp do zakładek"
+  },
+  "denied": {
+    "message": "Dostęp do zakładek jest wyłączony. Nadal możesz dodawać witryny ręcznie."
+  },
+  "empty": {
+    "message": "Nie masz jeszcze zakładek do witryn."
+  },
+  "pin": {
+    "message": "Dodaj „$1” do FaviBoard"
+  },
+  "invalidUrl": {
+    "message": "Wpisz prawidłowy adres HTTP lub HTTPS bez loginu i hasła."
+  },
+  "invalidName": {
+    "message": "Wpisz nazwę grupy."
+  },
+  "exists": {
+    "message": "Grupa o tej nazwie już istnieje."
+  },
+  "failed": {
+    "message": "Nie udało się zapisać zmian. Spróbuj ponownie."
+  },
+  "changed": {
+    "message": "Ten element zmieniono na innej karcie. Otwórz go ponownie."
+  },
+  "history": {
+    "message": "Historia"
+  },
+  "chromeHistory": {
+    "message": "Historia Chrome"
+  },
+  "searchBookmarks": {
+    "message": "Szukaj w zakładkach"
+  },
+  "searchHistory": {
+    "message": "Szukaj w historii"
+  },
+  "historyConsent": {
+    "message": "FaviBoard odczytuje historię Chrome tylko wtedy, gdy ten panel jest otwarty. Nigdy jej nie zapisuje ani nie przesyła. Usunięcie strony lub wyczyszczenie historii wymaga potwierdzenia."
+  },
+  "disconnectHistory": {
+    "message": "Cofnij dostęp do historii"
+  },
+  "historyDenied": {
+    "message": "Dostęp do historii jest wyłączony."
+  },
+  "emptyHistory": {
+    "message": "W historii nie ma jeszcze stron."
+  },
+  "noMatches": {
+    "message": "Brak wyników."
+  },
+  "today": {
+    "message": "Dzisiaj"
+  },
+  "yesterday": {
+    "message": "Wczoraj"
+  },
+  "loading": {
+    "message": "Wczytywanie…"
+  },
+  "libraryError": {
+    "message": "Nie udało się wczytać listy. Otwórz panel ponownie."
+  },
+  "defaultBackground": {
+    "message": "Domyślne"
+  },
+  "myImages": {
+    "message": "Moje obrazy"
+  },
+  "myImage": {
+    "message": "Mój obraz $1"
+  },
+  "removeMyImage": {
+    "message": "Usuń obraz $1"
+  },
+  "removeImage": {
+    "message": "Usunąć ten obraz?"
+  },
+  "removeImageInfo": {
+    "message": "Grupy korzystające z tego obrazu przejdą na wspólne tło. Jeśli to wspólne tło, zostanie przywrócony pierwotny krajobraz. Plik pozostanie na komputerze."
+  },
+  "wallpaper_orbit": {
+    "message": "Planeta z pierścieniami"
+  },
+  "wallpaper_citadel": {
+    "message": "Zamek w chmurach"
+  },
+  "wallpaper_sanctuary": {
+    "message": "Leśny portal"
+  },
+  "wallpaper_coast": {
+    "message": "Turkusowa zatoka"
+  },
+  "wallpaper_peaks": {
+    "message": "Ośnieżone szczyty"
+  },
+  "wallpaper_dunes": {
+    "message": "Zachód słońca na pustyni"
+  },
+  "wallpaper_lanterns": {
+    "message": "Miasto lampionów"
+  },
+  "wallpaper_blossoms": {
+    "message": "Kwiaty wiśni"
+  },
+  "wallpaper_silk": {
+    "message": "Fioletowy jedwab"
+  },
+  "removeBookmark": {
+    "message": "Usuń zakładkę „$1”"
+  },
+  "removeVisit": {
+    "message": "Usuń „$1” z historii"
+  },
+  "clearHistory": {
+    "message": "Wyczyść historię"
+  },
+  "confirmBookmark": {
+    "message": "Usunąć tę zakładkę?"
+  },
+  "deleteBookmarkInfo": {
+    "message": "Z Chrome zniknie tylko ta zakładka. Skróty w FaviBoard pozostaną na miejscu."
+  },
+  "confirmVisit": {
+    "message": "Usunąć tę stronę z historii?"
+  },
+  "deleteVisitInfo": {
+    "message": "Chrome usunie wszystkie wizyty pod tym konkretnym adresem. Pozostałe strony witryny i zakładki zostaną zachowane."
+  },
+  "confirmHistory": {
+    "message": "Wyczyścić całą historię Chrome?"
+  },
+  "clearHistoryInfo": {
+    "message": "Chrome usunie całą historię przeglądania, także strony spoza wyników wyszukiwania. Tej czynności nie można cofnąć. Zakładki i pliki cookie pozostaną."
+  },
+  "deleteFailed": {
+    "message": "Chrome nie mógł dokończyć usuwania. Sprawdź uprawnienia i spróbuj ponownie."
+  },
+  "groupBackground": {
+    "message": "Tło grupy"
+  },
+  "sharedBackground": {
+    "message": "Wspólne tło"
+  },
+  "backgroundOverride": {
+    "message": "Ta grupa ma własne tło. Aby użyć wspólnego tła, edytuj grupę i wybierz „Wspólne tło”."
+  },
+  "addCurrentPage": {
+    "message": "Dodaj bieżącą stronę do FaviBoard"
+  },
+  "addToFavorites": {
+    "message": "Dodaj do Ulubionych"
+  },
+  "addToGroup": {
+    "message": "Dodaj do grupy"
+  },
+  "inFavorites": {
+    "message": "W Ulubionych"
+  },
+  "addedToFavorites": {
+    "message": "Dodano do Ulubionych."
+  },
+  "addedToGroup": {
+    "message": "Dodano do „$1”."
+  },
+  "alreadyInGroup": {
+    "message": "Już w grupie „$1”"
+  },
+  "unsupportedPage": {
+    "message": "Otwórz witrynę i kliknij FaviBoard, aby zapisać stronę. Obsługiwane są tylko adresy HTTP i HTTPS."
+  },
+  "pageChanged": {
+    "message": "Strona się zmieniła. Kliknij ponownie ikonę FaviBoard."
+  },
+  "pageReadError": {
+    "message": "Nie można odczytać bieżącej strony. Otwórz ponownie FaviBoard i spróbuj jeszcze raz."
+  },
+  "language": {
+    "message": "Język"
+  },
+  "automatic": {
+    "message": "Automatycznie"
+  },
+  "createdBy": {
+    "message": "Autor"
+  }
+}

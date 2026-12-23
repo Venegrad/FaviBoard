@@ -1,0 +1,296 @@
+{
+  "extensionName": {
+    "message": "FaviBoard – Visuelle Lesezeichen für neue Tabs"
+  },
+  "description": {
+    "message": "Schnellwahl mit Website-Symbolen, Gruppen und Designs. Öffne Chrome-Lesezeichen und den Verlauf direkt im neuen Tab."
+  },
+  "bookmarks": {
+    "message": "Lesezeichen"
+  },
+  "chromeBookmarks": {
+    "message": "Chrome-Lesezeichen"
+  },
+  "settingsTitle": {
+    "message": "Einstellungen"
+  },
+  "groups": {
+    "message": "Gruppen"
+  },
+  "sites": {
+    "message": "Websites"
+  },
+  "favorites": {
+    "message": "Favoriten"
+  },
+  "addGroup": {
+    "message": "Neue Gruppe"
+  },
+  "editGroup": {
+    "message": "Gruppe bearbeiten"
+  },
+  "editItem": {
+    "message": "„$1“ bearbeiten"
+  },
+  "addSite": {
+    "message": "Website hinzufügen"
+  },
+  "editSite": {
+    "message": "Website bearbeiten"
+  },
+  "address": {
+    "message": "Webadresse"
+  },
+  "name": {
+    "message": "Name"
+  },
+  "group": {
+    "message": "Gruppe"
+  },
+  "save": {
+    "message": "Speichern"
+  },
+  "add": {
+    "message": "Hinzufügen"
+  },
+  "remove": {
+    "message": "Löschen"
+  },
+  "cancel": {
+    "message": "Abbrechen"
+  },
+  "dismiss": {
+    "message": "Schließen"
+  },
+  "confirmDelete": {
+    "message": "„$1“ löschen?"
+  },
+  "deleteSite": {
+    "message": "Die Verknüpfung wird aus FaviBoard entfernt. Deine Chrome-Lesezeichen bleiben erhalten."
+  },
+  "deleteGroup": {
+    "message": "Die Gruppe wird gelöscht. Ihre Websites werden in die Favoriten verschoben."
+  },
+  "theme": {
+    "message": "Design"
+  },
+  "system": {
+    "message": "System"
+  },
+  "light": {
+    "message": "Hell"
+  },
+  "dark": {
+    "message": "Dunkel"
+  },
+  "background": {
+    "message": "Hintergrund für neue Tabs"
+  },
+  "chooseBackground": {
+    "message": "Eigenes Bild hochladen"
+  },
+  "resetBackground": {
+    "message": "Standardhintergrund wiederherstellen"
+  },
+  "backgroundError": {
+    "message": "Das Bild konnte nicht geöffnet werden. Wähle eine andere JPG-, PNG-, WebP-, AVIF-, GIF- oder BMP-Datei."
+  },
+  "clock": {
+    "message": "Uhrzeit und Datum anzeigen"
+  },
+  "consentText": {
+    "message": "Erlaube FaviBoard, deine Chrome-Lesezeichen anzuzeigen und zu durchsuchen. Lesezeichen werden nur nach deiner Bestätigung gelöscht."
+  },
+  "allow": {
+    "message": "Zugriff erlauben"
+  },
+  "disconnect": {
+    "message": "Zugriff auf Lesezeichen entziehen"
+  },
+  "denied": {
+    "message": "Der Zugriff auf Lesezeichen ist deaktiviert. Du kannst Websites weiterhin manuell hinzufügen."
+  },
+  "empty": {
+    "message": "Noch keine Websites als Lesezeichen gespeichert."
+  },
+  "pin": {
+    "message": "„$1“ zu FaviBoard hinzufügen"
+  },
+  "invalidUrl": {
+    "message": "Gib eine gültige HTTP- oder HTTPS-Adresse ohne Benutzername und Passwort ein."
+  },
+  "invalidName": {
+    "message": "Gib einen Gruppennamen ein."
+  },
+  "exists": {
+    "message": "Eine Gruppe mit diesem Namen existiert bereits."
+  },
+  "failed": {
+    "message": "Änderungen konnten nicht gespeichert werden. Versuche es erneut."
+  },
+  "changed": {
+    "message": "Dieser Eintrag wurde in einem anderen Tab geändert. Öffne ihn erneut."
+  },
+  "history": {
+    "message": "Verlauf"
+  },
+  "chromeHistory": {
+    "message": "Chrome-Verlauf"
+  },
+  "searchBookmarks": {
+    "message": "Lesezeichen durchsuchen"
+  },
+  "searchHistory": {
+    "message": "Verlauf durchsuchen"
+  },
+  "historyConsent": {
+    "message": "FaviBoard liest den Chrome-Verlauf nur, solange dieser Bereich geöffnet ist. Dein Verlauf wird weder gespeichert noch übertragen. Das Entfernen einer Seite und das Löschen des Verlaufs erfordern deine Bestätigung."
+  },
+  "disconnectHistory": {
+    "message": "Zugriff auf den Verlauf entziehen"
+  },
+  "historyDenied": {
+    "message": "Der Zugriff auf den Verlauf ist deaktiviert."
+  },
+  "emptyHistory": {
+    "message": "Noch keine Seiten im Verlauf."
+  },
+  "noMatches": {
+    "message": "Keine Treffer."
+  },
+  "today": {
+    "message": "Heute"
+  },
+  "yesterday": {
+    "message": "Gestern"
+  },
+  "loading": {
+    "message": "Wird geladen…"
+  },
+  "libraryError": {
+    "message": "Die Liste konnte nicht geladen werden. Öffne den Bereich erneut."
+  },
+  "defaultBackground": {
+    "message": "Standard"
+  },
+  "myImages": {
+    "message": "Meine Bilder"
+  },
+  "myImage": {
+    "message": "Mein Bild $1"
+  },
+  "removeMyImage": {
+    "message": "Bild $1 entfernen"
+  },
+  "removeImage": {
+    "message": "Dieses Bild entfernen?"
+  },
+  "removeImageInfo": {
+    "message": "Gruppen mit diesem Bild wechseln zum gemeinsamen Hintergrund. Ist es der gemeinsame Hintergrund, wird die ursprüngliche Landschaft wiederhergestellt. Die Datei auf deinem Computer bleibt erhalten."
+  },
+  "wallpaper_orbit": {
+    "message": "Planet mit Ringen"
+  },
+  "wallpaper_citadel": {
+    "message": "Schloss in den Wolken"
+  },
+  "wallpaper_sanctuary": {
+    "message": "Waldportal"
+  },
+  "wallpaper_coast": {
+    "message": "Türkisblaue Bucht"
+  },
+  "wallpaper_peaks": {
+    "message": "Schneegipfel"
+  },
+  "wallpaper_dunes": {
+    "message": "Sonnenuntergang in der Wüste"
+  },
+  "wallpaper_lanterns": {
+    "message": "Stadt der Laternen"
+  },
+  "wallpaper_blossoms": {
+    "message": "Kirschblüten"
+  },
+  "wallpaper_silk": {
+    "message": "Violette Seide"
+  },
+  "removeBookmark": {
+    "message": "Lesezeichen „$1“ löschen"
+  },
+  "removeVisit": {
+    "message": "„$1“ aus dem Verlauf entfernen"
+  },
+  "clearHistory": {
+    "message": "Verlauf löschen"
+  },
+  "confirmBookmark": {
+    "message": "Dieses Lesezeichen löschen?"
+  },
+  "deleteBookmarkInfo": {
+    "message": "Nur dieses Lesezeichen wird aus Chrome entfernt. Deine FaviBoard-Verknüpfungen bleiben erhalten."
+  },
+  "confirmVisit": {
+    "message": "Diese Seite aus dem Verlauf entfernen?"
+  },
+  "deleteVisitInfo": {
+    "message": "Chrome entfernt alle Aufrufe genau dieser Adresse. Andere Seiten dieser Website und deine Lesezeichen bleiben erhalten."
+  },
+  "confirmHistory": {
+    "message": "Gesamten Chrome-Verlauf löschen?"
+  },
+  "clearHistoryInfo": {
+    "message": "Chrome löscht den gesamten Browserverlauf, auch Seiten außerhalb der Suchergebnisse. Dies lässt sich nicht rückgängig machen. Lesezeichen und Cookies bleiben erhalten."
+  },
+  "deleteFailed": {
+    "message": "Chrome konnte den Eintrag nicht löschen. Prüfe die Berechtigungen und versuche es erneut."
+  },
+  "groupBackground": {
+    "message": "Gruppenhintergrund"
+  },
+  "sharedBackground": {
+    "message": "Gemeinsamer Hintergrund"
+  },
+  "backgroundOverride": {
+    "message": "Diese Gruppe hat einen eigenen Hintergrund. Bearbeite die Gruppe und wähle „Gemeinsamer Hintergrund“, um ihn zu verwenden."
+  },
+  "addCurrentPage": {
+    "message": "Aktuelle Seite zu FaviBoard hinzufügen"
+  },
+  "addToFavorites": {
+    "message": "Zu Favoriten hinzufügen"
+  },
+  "addToGroup": {
+    "message": "Zu einer Gruppe hinzufügen"
+  },
+  "inFavorites": {
+    "message": "In Favoriten"
+  },
+  "addedToFavorites": {
+    "message": "Zu Favoriten hinzugefügt."
+  },
+  "addedToGroup": {
+    "message": "Zu „$1“ hinzugefügt."
+  },
+  "alreadyInGroup": {
+    "message": "Bereits in „$1“"
+  },
+  "unsupportedPage": {
+    "message": "Öffne eine Website und klicke auf FaviBoard, um die Seite zu speichern. Nur HTTP- und HTTPS-Adressen werden unterstützt."
+  },
+  "pageChanged": {
+    "message": "Die Seite hat sich geändert. Klicke erneut auf das FaviBoard-Symbol."
+  },
+  "pageReadError": {
+    "message": "Die aktuelle Seite konnte nicht gelesen werden. Öffne FaviBoard erneut und versuche es noch einmal."
+  },
+  "language": {
+    "message": "Sprache"
+  },
+  "automatic": {
+    "message": "Automatisch"
+  },
+  "createdBy": {
+    "message": "Entwickelt von"
+  }
+}

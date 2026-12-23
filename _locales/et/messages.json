@@ -1,0 +1,296 @@
+{
+  "extensionName": {
+    "message": "FaviBoard – Visuaalsed järjehoidjad uuel vahelehel"
+  },
+  "description": {
+    "message": "Kiirvalik veebisaitide ikoonide, rühmade ja kujundustega. Ava Chrome’i järjehoidjad ja ajalugu otse uuel vahelehel."
+  },
+  "bookmarks": {
+    "message": "Järjehoidjad"
+  },
+  "chromeBookmarks": {
+    "message": "Chrome’i järjehoidjad"
+  },
+  "settingsTitle": {
+    "message": "Seaded"
+  },
+  "groups": {
+    "message": "Rühmad"
+  },
+  "sites": {
+    "message": "Veebisaidid"
+  },
+  "favorites": {
+    "message": "Lemmikud"
+  },
+  "addGroup": {
+    "message": "Uus rühm"
+  },
+  "editGroup": {
+    "message": "Muuda rühma"
+  },
+  "editItem": {
+    "message": "Muuda üksust „$1“"
+  },
+  "addSite": {
+    "message": "Lisa veebisait"
+  },
+  "editSite": {
+    "message": "Muuda veebisaiti"
+  },
+  "address": {
+    "message": "Veebiaadress"
+  },
+  "name": {
+    "message": "Nimi"
+  },
+  "group": {
+    "message": "Rühm"
+  },
+  "save": {
+    "message": "Salvesta"
+  },
+  "add": {
+    "message": "Lisa"
+  },
+  "remove": {
+    "message": "Kustuta"
+  },
+  "cancel": {
+    "message": "Loobu"
+  },
+  "dismiss": {
+    "message": "Sulge"
+  },
+  "confirmDelete": {
+    "message": "Kas kustutada „$1“?"
+  },
+  "deleteSite": {
+    "message": "Otsetee eemaldatakse FaviBoardist. Chrome’i järjehoidjad jäävad muutmata."
+  },
+  "deleteGroup": {
+    "message": "Rühm kustutatakse ja selle veebisaidid teisaldatakse lemmikute hulka."
+  },
+  "theme": {
+    "message": "Kujundus"
+  },
+  "system": {
+    "message": "Süsteem"
+  },
+  "light": {
+    "message": "Hele"
+  },
+  "dark": {
+    "message": "Tume"
+  },
+  "background": {
+    "message": "Uue vahelehe taust"
+  },
+  "chooseBackground": {
+    "message": "Laadi oma pilt üles"
+  },
+  "resetBackground": {
+    "message": "Taasta vaiketaust"
+  },
+  "backgroundError": {
+    "message": "Pilti ei saanud avada. Proovi mõnda muud JPG-, PNG-, WebP-, AVIF-, GIF- või BMP-faili."
+  },
+  "clock": {
+    "message": "Kuva kell ja kuupäev"
+  },
+  "consentText": {
+    "message": "Luba FaviBoardil kuvada Chrome’i järjehoidjaid ja neist otsida. Järjehoidjad kustutatakse ainult sinu kinnitusel."
+  },
+  "allow": {
+    "message": "Luba juurdepääs"
+  },
+  "disconnect": {
+    "message": "Tühista juurdepääs järjehoidjatele"
+  },
+  "denied": {
+    "message": "Juurdepääs järjehoidjatele on välja lülitatud. Veebisaite saad ikka käsitsi lisada."
+  },
+  "empty": {
+    "message": "Järjehoidjates pole veel veebisaite."
+  },
+  "pin": {
+    "message": "Lisa „$1“ FaviBoardi"
+  },
+  "invalidUrl": {
+    "message": "Sisesta kehtiv HTTP- või HTTPS-aadress ilma kasutajanime ja paroolita."
+  },
+  "invalidName": {
+    "message": "Sisesta rühma nimi."
+  },
+  "exists": {
+    "message": "Selle nimega rühm on juba olemas."
+  },
+  "failed": {
+    "message": "Muudatusi ei saanud salvestada. Proovi uuesti."
+  },
+  "changed": {
+    "message": "Üksust muudeti teisel vahelehel. Ava see uuesti."
+  },
+  "history": {
+    "message": "Ajalugu"
+  },
+  "chromeHistory": {
+    "message": "Chrome’i ajalugu"
+  },
+  "searchBookmarks": {
+    "message": "Otsi järjehoidjatest"
+  },
+  "searchHistory": {
+    "message": "Otsi ajaloost"
+  },
+  "historyConsent": {
+    "message": "FaviBoard loeb Chrome’i ajalugu ainult siis, kui see paneel on avatud. Ajalugu ei salvestata ega saadeta kunagi. Lehe eemaldamine ja ajaloo tühjendamine nõuavad kinnitust."
+  },
+  "disconnectHistory": {
+    "message": "Tühista juurdepääs ajaloole"
+  },
+  "historyDenied": {
+    "message": "Juurdepääs ajaloole on välja lülitatud."
+  },
+  "emptyHistory": {
+    "message": "Ajaloos pole veel lehti."
+  },
+  "noMatches": {
+    "message": "Tulemusi ei leitud."
+  },
+  "today": {
+    "message": "Täna"
+  },
+  "yesterday": {
+    "message": "Eile"
+  },
+  "loading": {
+    "message": "Laadimine…"
+  },
+  "libraryError": {
+    "message": "Loendit ei saanud laadida. Ava paneel uuesti."
+  },
+  "defaultBackground": {
+    "message": "Vaikimisi"
+  },
+  "myImages": {
+    "message": "Minu pildid"
+  },
+  "myImage": {
+    "message": "Minu pilt $1"
+  },
+  "removeMyImage": {
+    "message": "Eemalda pilt $1"
+  },
+  "removeImage": {
+    "message": "Kas eemaldada see pilt?"
+  },
+  "removeImageInfo": {
+    "message": "Seda pilti kasutavad rühmad lähevad üle ühisele taustale. Kui see on ühine taust, taastatakse algne maastik. Fail jääb arvutisse alles."
+  },
+  "wallpaper_orbit": {
+    "message": "Rõngastega planeet"
+  },
+  "wallpaper_citadel": {
+    "message": "Loss pilvedes"
+  },
+  "wallpaper_sanctuary": {
+    "message": "Metsaportaal"
+  },
+  "wallpaper_coast": {
+    "message": "Türkiissinine laht"
+  },
+  "wallpaper_peaks": {
+    "message": "Lumised mäetipud"
+  },
+  "wallpaper_dunes": {
+    "message": "Päikeseloojang kõrbes"
+  },
+  "wallpaper_lanterns": {
+    "message": "Laternate linn"
+  },
+  "wallpaper_blossoms": {
+    "message": "Kirsiõied"
+  },
+  "wallpaper_silk": {
+    "message": "Violetne siid"
+  },
+  "removeBookmark": {
+    "message": "Kustuta järjehoidja „$1“"
+  },
+  "removeVisit": {
+    "message": "Eemalda „$1“ ajaloost"
+  },
+  "clearHistory": {
+    "message": "Kustuta ajalugu"
+  },
+  "confirmBookmark": {
+    "message": "Kas kustutada see järjehoidja?"
+  },
+  "deleteBookmarkInfo": {
+    "message": "Chrome’ist eemaldatakse ainult see järjehoidja. FaviBoardi otseteed jäävad alles."
+  },
+  "confirmVisit": {
+    "message": "Kas eemaldada see leht ajaloost?"
+  },
+  "deleteVisitInfo": {
+    "message": "Chrome eemaldab kõik täpselt selle aadressi külastused. Saidi muud lehed ja järjehoidjad jäävad alles."
+  },
+  "confirmHistory": {
+    "message": "Kas kustutada kogu Chrome’i ajalugu?"
+  },
+  "clearHistoryInfo": {
+    "message": "Chrome kustutab kogu sirvimisajaloo, ka otsingutulemustest välja jäänud lehed. Seda ei saa tagasi võtta. Järjehoidjad ja küpsised jäävad alles."
+  },
+  "deleteFailed": {
+    "message": "Chrome ei saanud kustutamist lõpule viia. Kontrolli lubasid ja proovi uuesti."
+  },
+  "groupBackground": {
+    "message": "Rühma taust"
+  },
+  "sharedBackground": {
+    "message": "Ühine taust"
+  },
+  "backgroundOverride": {
+    "message": "Sellel rühmal on oma taust. Ühise tausta kasutamiseks muuda rühma ja vali „Ühine taust“."
+  },
+  "addCurrentPage": {
+    "message": "Lisa praegune leht FaviBoardi"
+  },
+  "addToFavorites": {
+    "message": "Lisa lemmikutesse"
+  },
+  "addToGroup": {
+    "message": "Lisa rühma"
+  },
+  "inFavorites": {
+    "message": "Lemmikutes"
+  },
+  "addedToFavorites": {
+    "message": "Lisatud lemmikutesse."
+  },
+  "addedToGroup": {
+    "message": "Lisatud rühma „$1“."
+  },
+  "alreadyInGroup": {
+    "message": "Juba rühmas „$1“"
+  },
+  "unsupportedPage": {
+    "message": "Ava veebisait ja klõpsa lehe salvestamiseks FaviBoardi ikoonil. Toetatud on ainult HTTP- ja HTTPS-aadressid."
+  },
+  "pageChanged": {
+    "message": "Leht on muutunud. Klõpsa uuesti FaviBoardi ikoonil."
+  },
+  "pageReadError": {
+    "message": "Praegust lehte ei saanud lugeda. Ava FaviBoard uuesti ja proovi veel kord."
+  },
+  "language": {
+    "message": "Keel"
+  },
+  "automatic": {
+    "message": "Automaatne"
+  },
+  "createdBy": {
+    "message": "Arendaja"
+  }
+}

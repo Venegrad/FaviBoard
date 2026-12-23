@@ -1,0 +1,296 @@
+{
+  "extensionName": {
+    "message": "FaviBoard – Vaizdinės žymės naujame skirtuke"
+  },
+  "description": {
+    "message": "Greitoji prieiga su svetainių piktogramomis, grupėmis ir temomis. Atverkite „Chrome“ žymes ir istoriją naujame skirtuke."
+  },
+  "bookmarks": {
+    "message": "Žymės"
+  },
+  "chromeBookmarks": {
+    "message": "„Chrome“ žymės"
+  },
+  "settingsTitle": {
+    "message": "Nustatymai"
+  },
+  "groups": {
+    "message": "Grupės"
+  },
+  "sites": {
+    "message": "Svetainės"
+  },
+  "favorites": {
+    "message": "Mėgstamiausios"
+  },
+  "addGroup": {
+    "message": "Nauja grupė"
+  },
+  "editGroup": {
+    "message": "Redaguoti grupę"
+  },
+  "editItem": {
+    "message": "Redaguoti „$1“"
+  },
+  "addSite": {
+    "message": "Pridėti svetainę"
+  },
+  "editSite": {
+    "message": "Redaguoti svetainę"
+  },
+  "address": {
+    "message": "Svetainės adresas"
+  },
+  "name": {
+    "message": "Pavadinimas"
+  },
+  "group": {
+    "message": "Grupė"
+  },
+  "save": {
+    "message": "Išsaugoti"
+  },
+  "add": {
+    "message": "Pridėti"
+  },
+  "remove": {
+    "message": "Ištrinti"
+  },
+  "cancel": {
+    "message": "Atšaukti"
+  },
+  "dismiss": {
+    "message": "Užverti"
+  },
+  "confirmDelete": {
+    "message": "Ištrinti „$1“?"
+  },
+  "deleteSite": {
+    "message": "Nuoroda bus pašalinta iš „FaviBoard“. „Chrome“ žymės liks nepakitusios."
+  },
+  "deleteGroup": {
+    "message": "Grupė bus ištrinta. Jos svetainės bus perkeltos į grupę „Mėgstamiausios“."
+  },
+  "theme": {
+    "message": "Tema"
+  },
+  "system": {
+    "message": "Sistemos"
+  },
+  "light": {
+    "message": "Šviesi"
+  },
+  "dark": {
+    "message": "Tamsi"
+  },
+  "background": {
+    "message": "Naujo skirtuko fonas"
+  },
+  "chooseBackground": {
+    "message": "Įkelti savo vaizdą"
+  },
+  "resetBackground": {
+    "message": "Atkurti numatytąjį foną"
+  },
+  "backgroundError": {
+    "message": "Nepavyko atverti vaizdo. Išbandykite kitą JPG, PNG, WebP, AVIF, GIF arba BMP failą."
+  },
+  "clock": {
+    "message": "Rodyti laikrodį ir datą"
+  },
+  "consentText": {
+    "message": "Leiskite „FaviBoard“ rodyti „Chrome“ žymes ir ieškoti jose. Žymės ištrinamos tik jums patvirtinus."
+  },
+  "allow": {
+    "message": "Leisti prieigą"
+  },
+  "disconnect": {
+    "message": "Atšaukti prieigą prie žymių"
+  },
+  "denied": {
+    "message": "Prieiga prie žymių išjungta. Svetaines vis tiek galite pridėti rankiniu būdu."
+  },
+  "empty": {
+    "message": "Žymėse dar nėra svetainių."
+  },
+  "pin": {
+    "message": "Pridėti „$1“ prie „FaviBoard“"
+  },
+  "invalidUrl": {
+    "message": "Įveskite tinkamą HTTP arba HTTPS adresą be naudotojo vardo ir slaptažodžio."
+  },
+  "invalidName": {
+    "message": "Įveskite grupės pavadinimą."
+  },
+  "exists": {
+    "message": "Grupė tokiu pavadinimu jau yra."
+  },
+  "failed": {
+    "message": "Nepavyko išsaugoti pakeitimų. Bandykite dar kartą."
+  },
+  "changed": {
+    "message": "Šis elementas pakeistas kitame skirtuke. Atverkite jį iš naujo."
+  },
+  "history": {
+    "message": "Istorija"
+  },
+  "chromeHistory": {
+    "message": "„Chrome“ istorija"
+  },
+  "searchBookmarks": {
+    "message": "Ieškoti žymėse"
+  },
+  "searchHistory": {
+    "message": "Ieškoti istorijoje"
+  },
+  "historyConsent": {
+    "message": "„FaviBoard“ skaito „Chrome“ istoriją tik tada, kai atvertas šis skydelis. Istorija niekada nesaugoma ir nesiunčiama. Puslapio pašalinimą ir istorijos išvalymą reikia patvirtinti."
+  },
+  "disconnectHistory": {
+    "message": "Atšaukti prieigą prie istorijos"
+  },
+  "historyDenied": {
+    "message": "Prieiga prie istorijos išjungta."
+  },
+  "emptyHistory": {
+    "message": "Istorijoje dar nėra puslapių."
+  },
+  "noMatches": {
+    "message": "Rezultatų nerasta."
+  },
+  "today": {
+    "message": "Šiandien"
+  },
+  "yesterday": {
+    "message": "Vakar"
+  },
+  "loading": {
+    "message": "Įkeliama…"
+  },
+  "libraryError": {
+    "message": "Nepavyko įkelti sąrašo. Iš naujo atverkite skydelį."
+  },
+  "defaultBackground": {
+    "message": "Numatytasis"
+  },
+  "myImages": {
+    "message": "Mano vaizdai"
+  },
+  "myImage": {
+    "message": "Mano vaizdas $1"
+  },
+  "removeMyImage": {
+    "message": "Pašalinti vaizdą $1"
+  },
+  "removeImage": {
+    "message": "Pašalinti šį vaizdą?"
+  },
+  "removeImageInfo": {
+    "message": "Grupės su šiuo vaizdu naudos bendrą foną. Jei tai bendras fonas, bus atkurtas pradinis peizažas. Failas liks kompiuteryje."
+  },
+  "wallpaper_orbit": {
+    "message": "Žieduota planeta"
+  },
+  "wallpaper_citadel": {
+    "message": "Pilis debesyse"
+  },
+  "wallpaper_sanctuary": {
+    "message": "Miško portalas"
+  },
+  "wallpaper_coast": {
+    "message": "Žydra įlanka"
+  },
+  "wallpaper_peaks": {
+    "message": "Snieguotos viršūnės"
+  },
+  "wallpaper_dunes": {
+    "message": "Saulėlydis dykumoje"
+  },
+  "wallpaper_lanterns": {
+    "message": "Žibintų miestas"
+  },
+  "wallpaper_blossoms": {
+    "message": "Vyšnių žiedai"
+  },
+  "wallpaper_silk": {
+    "message": "Violetinis šilkas"
+  },
+  "removeBookmark": {
+    "message": "Ištrinti žymę „$1“"
+  },
+  "removeVisit": {
+    "message": "Pašalinti „$1“ iš istorijos"
+  },
+  "clearHistory": {
+    "message": "Išvalyti istoriją"
+  },
+  "confirmBookmark": {
+    "message": "Ištrinti šią žymę?"
+  },
+  "deleteBookmarkInfo": {
+    "message": "Iš „Chrome“ bus ištrinta tik ši žymė. „FaviBoard“ nuorodos liks savo vietose."
+  },
+  "confirmVisit": {
+    "message": "Pašalinti šį puslapį iš istorijos?"
+  },
+  "deleteVisitInfo": {
+    "message": "„Chrome“ pašalins visus apsilankymus būtent šiuo adresu. Kiti svetainės puslapiai ir žymės išliks."
+  },
+  "confirmHistory": {
+    "message": "Išvalyti visą „Chrome“ istoriją?"
+  },
+  "clearHistoryInfo": {
+    "message": "„Chrome“ ištrins viso laikotarpio naršymo istoriją, įskaitant puslapius, kurių nėra paieškos rezultatuose. Šio veiksmo anuliuoti negalima. Žymės ir slapukai išliks."
+  },
+  "deleteFailed": {
+    "message": "„Chrome“ nepavyko baigti trinti. Patikrinkite leidimus ir bandykite dar kartą."
+  },
+  "groupBackground": {
+    "message": "Grupės fonas"
+  },
+  "sharedBackground": {
+    "message": "Bendras fonas"
+  },
+  "backgroundOverride": {
+    "message": "Ši grupė turi savo foną. Jei norite bendro fono, redaguokite grupę ir pasirinkite „Bendras fonas“."
+  },
+  "addCurrentPage": {
+    "message": "Pridėti dabartinį puslapį prie „FaviBoard“"
+  },
+  "addToFavorites": {
+    "message": "Pridėti prie mėgstamiausių"
+  },
+  "addToGroup": {
+    "message": "Pridėti prie grupės"
+  },
+  "inFavorites": {
+    "message": "Tarp mėgstamiausių"
+  },
+  "addedToFavorites": {
+    "message": "Pridėta prie mėgstamiausių."
+  },
+  "addedToGroup": {
+    "message": "Pridėta prie grupės „$1“."
+  },
+  "alreadyInGroup": {
+    "message": "Jau yra grupėje „$1“"
+  },
+  "unsupportedPage": {
+    "message": "Atverkite svetainę ir spustelėkite „FaviBoard“, kad išsaugotumėte puslapį. Palaikomi tik HTTP ir HTTPS adresai."
+  },
+  "pageChanged": {
+    "message": "Puslapis pasikeitė. Dar kartą spustelėkite „FaviBoard“ piktogramą."
+  },
+  "pageReadError": {
+    "message": "Nepavyko perskaityti dabartinio puslapio. Iš naujo atverkite „FaviBoard“ ir bandykite dar kartą."
+  },
+  "language": {
+    "message": "Kalba"
+  },
+  "automatic": {
+    "message": "Automatiškai"
+  },
+  "createdBy": {
+    "message": "Kūrėjas"
+  }
+}

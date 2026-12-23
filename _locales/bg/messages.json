@@ -1,0 +1,296 @@
+{
+  "extensionName": {
+    "message": "FaviBoard — Визуални отметки в новия раздел"
+  },
+  "description": {
+    "message": "Бърз достъп с икони на сайтове, групи и теми. Отваряйте отметките и историята на Chrome направо в новия раздел."
+  },
+  "bookmarks": {
+    "message": "Отметки"
+  },
+  "chromeBookmarks": {
+    "message": "Отметки в Chrome"
+  },
+  "settingsTitle": {
+    "message": "Настройки"
+  },
+  "groups": {
+    "message": "Групи"
+  },
+  "sites": {
+    "message": "Сайтове"
+  },
+  "favorites": {
+    "message": "Любими"
+  },
+  "addGroup": {
+    "message": "Нова група"
+  },
+  "editGroup": {
+    "message": "Редактиране на група"
+  },
+  "editItem": {
+    "message": "Редактиране на „$1“"
+  },
+  "addSite": {
+    "message": "Добавяне на сайт"
+  },
+  "editSite": {
+    "message": "Редактиране на сайт"
+  },
+  "address": {
+    "message": "Адрес на сайта"
+  },
+  "name": {
+    "message": "Име"
+  },
+  "group": {
+    "message": "Група"
+  },
+  "save": {
+    "message": "Запазване"
+  },
+  "add": {
+    "message": "Добавяне"
+  },
+  "remove": {
+    "message": "Изтриване"
+  },
+  "cancel": {
+    "message": "Отказ"
+  },
+  "dismiss": {
+    "message": "Затваряне"
+  },
+  "confirmDelete": {
+    "message": "Да се изтрие ли „$1“?"
+  },
+  "deleteSite": {
+    "message": "Прекият път ще бъде премахнат от FaviBoard. Отметките в Chrome ще останат непроменени."
+  },
+  "deleteGroup": {
+    "message": "Групата ще бъде изтрита. Сайтовете в нея ще се преместят в „Любими“."
+  },
+  "theme": {
+    "message": "Тема"
+  },
+  "system": {
+    "message": "Системна"
+  },
+  "light": {
+    "message": "Светла"
+  },
+  "dark": {
+    "message": "Тъмна"
+  },
+  "background": {
+    "message": "Фон на новия раздел"
+  },
+  "chooseBackground": {
+    "message": "Качване на собствено изображение"
+  },
+  "resetBackground": {
+    "message": "Възстановяване на стандартния фон"
+  },
+  "backgroundError": {
+    "message": "Изображението не може да се отвори. Опитайте с друг файл JPG, PNG, WebP, AVIF, GIF или BMP."
+  },
+  "clock": {
+    "message": "Показване на час и дата"
+  },
+  "consentText": {
+    "message": "Разрешете на FaviBoard да показва отметките ви в Chrome и да търси в тях. Отметките се изтриват само след ваше потвърждение."
+  },
+  "allow": {
+    "message": "Разрешаване на достъп"
+  },
+  "disconnect": {
+    "message": "Отнемане на достъпа до отметките"
+  },
+  "denied": {
+    "message": "Достъпът до отметките е изключен. Все още можете да добавяте сайтове ръчно."
+  },
+  "empty": {
+    "message": "Все още няма сайтове в отметките."
+  },
+  "pin": {
+    "message": "Добавяне на „$1“ във FaviBoard"
+  },
+  "invalidUrl": {
+    "message": "Въведете валиден HTTP или HTTPS адрес без потребителско име и парола."
+  },
+  "invalidName": {
+    "message": "Въведете име на групата."
+  },
+  "exists": {
+    "message": "Вече има група с това име."
+  },
+  "failed": {
+    "message": "Промените не бяха запазени. Опитайте отново."
+  },
+  "changed": {
+    "message": "Този елемент е променен в друг раздел. Отворете го отново."
+  },
+  "history": {
+    "message": "История"
+  },
+  "chromeHistory": {
+    "message": "История в Chrome"
+  },
+  "searchBookmarks": {
+    "message": "Търсене в отметките"
+  },
+  "searchHistory": {
+    "message": "Търсене в историята"
+  },
+  "historyConsent": {
+    "message": "FaviBoard чете историята ви в Chrome само докато този панел е отворен. Никога не я съхранява или изпраща. Премахването на страница или изчистването на историята изисква потвърждение."
+  },
+  "disconnectHistory": {
+    "message": "Отнемане на достъпа до историята"
+  },
+  "historyDenied": {
+    "message": "Достъпът до историята е изключен."
+  },
+  "emptyHistory": {
+    "message": "Все още няма страници в историята."
+  },
+  "noMatches": {
+    "message": "Няма резултати."
+  },
+  "today": {
+    "message": "Днес"
+  },
+  "yesterday": {
+    "message": "Вчера"
+  },
+  "loading": {
+    "message": "Зареждане…"
+  },
+  "libraryError": {
+    "message": "Списъкът не може да се зареди. Отворете панела отново."
+  },
+  "defaultBackground": {
+    "message": "Стандартен"
+  },
+  "myImages": {
+    "message": "Моите изображения"
+  },
+  "myImage": {
+    "message": "Мое изображение $1"
+  },
+  "removeMyImage": {
+    "message": "Премахване на изображение $1"
+  },
+  "removeImage": {
+    "message": "Да се премахне ли изображението?"
+  },
+  "removeImageInfo": {
+    "message": "Групите с това изображение ще използват общия фон. Ако това е общият фон, ще се възстанови първоначалният пейзаж. Файлът на компютъра ви ще остане."
+  },
+  "wallpaper_orbit": {
+    "message": "Планета с пръстени"
+  },
+  "wallpaper_citadel": {
+    "message": "Замък в облаците"
+  },
+  "wallpaper_sanctuary": {
+    "message": "Горски портал"
+  },
+  "wallpaper_coast": {
+    "message": "Тюркоазен залив"
+  },
+  "wallpaper_peaks": {
+    "message": "Снежни върхове"
+  },
+  "wallpaper_dunes": {
+    "message": "Залез в пустинята"
+  },
+  "wallpaper_lanterns": {
+    "message": "Град на фенерите"
+  },
+  "wallpaper_blossoms": {
+    "message": "Черешов цвят"
+  },
+  "wallpaper_silk": {
+    "message": "Виолетова коприна"
+  },
+  "removeBookmark": {
+    "message": "Изтриване на отметката „$1“"
+  },
+  "removeVisit": {
+    "message": "Премахване на „$1“ от историята"
+  },
+  "clearHistory": {
+    "message": "Изчистване на историята"
+  },
+  "confirmBookmark": {
+    "message": "Да се изтрие ли тази отметка?"
+  },
+  "deleteBookmarkInfo": {
+    "message": "От Chrome ще се изтрие само тази отметка. Преките пътища във FaviBoard ще останат."
+  },
+  "confirmVisit": {
+    "message": "Да се премахне ли тази страница от историята?"
+  },
+  "deleteVisitInfo": {
+    "message": "Chrome ще премахне всички посещения на точно този адрес. Останалите страници от сайта и отметките ви ще се запазят."
+  },
+  "confirmHistory": {
+    "message": "Да се изчисти ли цялата история в Chrome?"
+  },
+  "clearHistoryInfo": {
+    "message": "Chrome ще изтрие историята на сърфиране за целия период, включително страниците извън резултатите от търсенето. Действието е необратимо. Отметките и бисквитките ще се запазят."
+  },
+  "deleteFailed": {
+    "message": "Chrome не успя да завърши изтриването. Проверете разрешенията и опитайте отново."
+  },
+  "groupBackground": {
+    "message": "Фон на групата"
+  },
+  "sharedBackground": {
+    "message": "Общ фон"
+  },
+  "backgroundOverride": {
+    "message": "Тази група има собствен фон. За да използвате общия, редактирайте групата и изберете „Общ фон“."
+  },
+  "addCurrentPage": {
+    "message": "Добавяне на текущата страница във FaviBoard"
+  },
+  "addToFavorites": {
+    "message": "Добавяне в „Любими“"
+  },
+  "addToGroup": {
+    "message": "Добавяне в група"
+  },
+  "inFavorites": {
+    "message": "В „Любими“"
+  },
+  "addedToFavorites": {
+    "message": "Добавено в „Любими“."
+  },
+  "addedToGroup": {
+    "message": "Добавено в „$1“."
+  },
+  "alreadyInGroup": {
+    "message": "Вече е в „$1“"
+  },
+  "unsupportedPage": {
+    "message": "Отворете сайт и кликнете върху FaviBoard, за да запазите страницата. Поддържат се само HTTP и HTTPS адреси."
+  },
+  "pageChanged": {
+    "message": "Страницата се промени. Кликнете отново върху иконата на FaviBoard."
+  },
+  "pageReadError": {
+    "message": "Текущата страница не може да се прочете. Отворете FaviBoard отново и опитайте пак."
+  },
+  "language": {
+    "message": "Език"
+  },
+  "automatic": {
+    "message": "Автоматично"
+  },
+  "createdBy": {
+    "message": "Програмист"
+  }
+}

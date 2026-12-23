@@ -1,0 +1,296 @@
+{
+  "extensionName": {
+    "message": "FaviBoard – Visuella bokmärken på nya flikar"
+  },
+  "description": {
+    "message": "Snabbval med webbplatsikoner, grupper och teman. Öppna bokmärken och historik från Chrome direkt på en ny flik."
+  },
+  "bookmarks": {
+    "message": "Bokmärken"
+  },
+  "chromeBookmarks": {
+    "message": "Bokmärken i Chrome"
+  },
+  "settingsTitle": {
+    "message": "Inställningar"
+  },
+  "groups": {
+    "message": "Grupper"
+  },
+  "sites": {
+    "message": "Webbplatser"
+  },
+  "favorites": {
+    "message": "Favoriter"
+  },
+  "addGroup": {
+    "message": "Ny grupp"
+  },
+  "editGroup": {
+    "message": "Redigera grupp"
+  },
+  "editItem": {
+    "message": "Redigera ”$1”"
+  },
+  "addSite": {
+    "message": "Lägg till webbplats"
+  },
+  "editSite": {
+    "message": "Redigera webbplats"
+  },
+  "address": {
+    "message": "Webbadress"
+  },
+  "name": {
+    "message": "Namn"
+  },
+  "group": {
+    "message": "Grupp"
+  },
+  "save": {
+    "message": "Spara"
+  },
+  "add": {
+    "message": "Lägg till"
+  },
+  "remove": {
+    "message": "Radera"
+  },
+  "cancel": {
+    "message": "Avbryt"
+  },
+  "dismiss": {
+    "message": "Stäng"
+  },
+  "confirmDelete": {
+    "message": "Vill du radera ”$1”?"
+  },
+  "deleteSite": {
+    "message": "Genvägen tas bort från FaviBoard. Dina bokmärken i Chrome påverkas inte."
+  },
+  "deleteGroup": {
+    "message": "Gruppen raderas och webbplatserna flyttas till Favoriter."
+  },
+  "theme": {
+    "message": "Tema"
+  },
+  "system": {
+    "message": "System"
+  },
+  "light": {
+    "message": "Ljust"
+  },
+  "dark": {
+    "message": "Mörkt"
+  },
+  "background": {
+    "message": "Bakgrund för nya flikar"
+  },
+  "chooseBackground": {
+    "message": "Ladda upp en egen bild"
+  },
+  "resetBackground": {
+    "message": "Återställ standardbakgrunden"
+  },
+  "backgroundError": {
+    "message": "Det gick inte att öppna bilden. Prova en annan JPG-, PNG-, WebP-, AVIF-, GIF- eller BMP-fil."
+  },
+  "clock": {
+    "message": "Visa klocka och datum"
+  },
+  "consentText": {
+    "message": "Låt FaviBoard visa och söka bland dina bokmärken i Chrome. Bokmärken raderas först när du bekräftar det."
+  },
+  "allow": {
+    "message": "Tillåt åtkomst"
+  },
+  "disconnect": {
+    "message": "Ta bort åtkomst till bokmärken"
+  },
+  "denied": {
+    "message": "Åtkomst till bokmärken är avstängd. Du kan fortfarande lägga till webbplatser manuellt."
+  },
+  "empty": {
+    "message": "Inga webbplatser har sparats som bokmärken än."
+  },
+  "pin": {
+    "message": "Lägg till ”$1” i FaviBoard"
+  },
+  "invalidUrl": {
+    "message": "Ange en giltig HTTP- eller HTTPS-adress utan användarnamn eller lösenord."
+  },
+  "invalidName": {
+    "message": "Ange ett gruppnamn."
+  },
+  "exists": {
+    "message": "Det finns redan en grupp med det namnet."
+  },
+  "failed": {
+    "message": "Det gick inte att spara ändringarna. Försök igen."
+  },
+  "changed": {
+    "message": "Objektet har ändrats på en annan flik. Öppna det igen."
+  },
+  "history": {
+    "message": "Historik"
+  },
+  "chromeHistory": {
+    "message": "Historik i Chrome"
+  },
+  "searchBookmarks": {
+    "message": "Sök bland bokmärken"
+  },
+  "searchHistory": {
+    "message": "Sök i historiken"
+  },
+  "historyConsent": {
+    "message": "FaviBoard läser bara historiken i Chrome när panelen är öppen. Historiken sparas eller skickas aldrig. Du måste bekräfta innan en sida tas bort eller historiken rensas."
+  },
+  "disconnectHistory": {
+    "message": "Ta bort åtkomst till historiken"
+  },
+  "historyDenied": {
+    "message": "Åtkomst till historiken är avstängd."
+  },
+  "emptyHistory": {
+    "message": "Inga sidor i historiken än."
+  },
+  "noMatches": {
+    "message": "Inga träffar."
+  },
+  "today": {
+    "message": "I dag"
+  },
+  "yesterday": {
+    "message": "I går"
+  },
+  "loading": {
+    "message": "Läser in…"
+  },
+  "libraryError": {
+    "message": "Det gick inte att läsa in listan. Öppna panelen igen."
+  },
+  "defaultBackground": {
+    "message": "Standard"
+  },
+  "myImages": {
+    "message": "Mina bilder"
+  },
+  "myImage": {
+    "message": "Min bild $1"
+  },
+  "removeMyImage": {
+    "message": "Ta bort bild $1"
+  },
+  "removeImage": {
+    "message": "Vill du ta bort bilden?"
+  },
+  "removeImageInfo": {
+    "message": "Grupper med bilden byter till den gemensamma bakgrunden. Om bilden är den gemensamma bakgrunden återställs det ursprungliga landskapet. Filen finns kvar på datorn."
+  },
+  "wallpaper_orbit": {
+    "message": "Planet med ringar"
+  },
+  "wallpaper_citadel": {
+    "message": "Slott bland molnen"
+  },
+  "wallpaper_sanctuary": {
+    "message": "Portal i skogen"
+  },
+  "wallpaper_coast": {
+    "message": "Turkos vik"
+  },
+  "wallpaper_peaks": {
+    "message": "Snötäckta toppar"
+  },
+  "wallpaper_dunes": {
+    "message": "Solnedgång i öknen"
+  },
+  "wallpaper_lanterns": {
+    "message": "Lyktornas stad"
+  },
+  "wallpaper_blossoms": {
+    "message": "Körsbärsblommor"
+  },
+  "wallpaper_silk": {
+    "message": "Violett siden"
+  },
+  "removeBookmark": {
+    "message": "Radera bokmärket ”$1”"
+  },
+  "removeVisit": {
+    "message": "Ta bort ”$1” från historiken"
+  },
+  "clearHistory": {
+    "message": "Rensa historiken"
+  },
+  "confirmBookmark": {
+    "message": "Vill du radera bokmärket?"
+  },
+  "deleteBookmarkInfo": {
+    "message": "Bara det här bokmärket tas bort från Chrome. Dina genvägar i FaviBoard finns kvar."
+  },
+  "confirmVisit": {
+    "message": "Vill du ta bort sidan från historiken?"
+  },
+  "deleteVisitInfo": {
+    "message": "Chrome tar bort alla besök på exakt den här adressen. Andra sidor på webbplatsen och dina bokmärken finns kvar."
+  },
+  "confirmHistory": {
+    "message": "Vill du rensa all historik i Chrome?"
+  },
+  "clearHistoryInfo": {
+    "message": "Chrome raderar hela webbhistoriken, även sidor utanför sökresultaten. Det går inte att ångra. Bokmärken och cookies finns kvar."
+  },
+  "deleteFailed": {
+    "message": "Chrome kunde inte slutföra raderingen. Kontrollera behörigheterna och försök igen."
+  },
+  "groupBackground": {
+    "message": "Gruppbakgrund"
+  },
+  "sharedBackground": {
+    "message": "Gemensam bakgrund"
+  },
+  "backgroundOverride": {
+    "message": "Gruppen har en egen bakgrund. Redigera gruppen och välj ”Gemensam bakgrund” om du vill använda den gemensamma bakgrunden."
+  },
+  "addCurrentPage": {
+    "message": "Lägg till aktuell sida i FaviBoard"
+  },
+  "addToFavorites": {
+    "message": "Lägg till i Favoriter"
+  },
+  "addToGroup": {
+    "message": "Lägg till i en grupp"
+  },
+  "inFavorites": {
+    "message": "I Favoriter"
+  },
+  "addedToFavorites": {
+    "message": "Tillagd i Favoriter."
+  },
+  "addedToGroup": {
+    "message": "Tillagd i ”$1”."
+  },
+  "alreadyInGroup": {
+    "message": "Finns redan i ”$1”"
+  },
+  "unsupportedPage": {
+    "message": "Öppna en webbplats och klicka på FaviBoard för att spara sidan. Endast HTTP- och HTTPS-adresser stöds."
+  },
+  "pageChanged": {
+    "message": "Sidan har ändrats. Klicka på FaviBoard-ikonen igen."
+  },
+  "pageReadError": {
+    "message": "Det gick inte att läsa den aktuella sidan. Öppna FaviBoard igen och försök på nytt."
+  },
+  "language": {
+    "message": "Språk"
+  },
+  "automatic": {
+    "message": "Automatiskt"
+  },
+  "createdBy": {
+    "message": "Utvecklat av"
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "extensionName": {
+    "message": "FaviBoard — Vizuālās grāmatzīmes jaunā cilnē"
+  },
+  "description": {
+    "message": "Ātrā piekļuve ar vietņu ikonām, grupām un motīviem. Atveriet Chrome grāmatzīmes un vēsturi tieši jaunā cilnē."
+  },
+  "bookmarks": {
+    "message": "Grāmatzīmes"
+  },
+  "chromeBookmarks": {
+    "message": "Chrome grāmatzīmes"
+  },
+  "settingsTitle": {
+    "message": "Iestatījumi"
+  },
+  "groups": {
+    "message": "Grupas"
+  },
+  "sites": {
+    "message": "Vietnes"
+  },
+  "favorites": {
+    "message": "Izlase"
+  },
+  "addGroup": {
+    "message": "Jauna grupa"
+  },
+  "editGroup": {
+    "message": "Rediģēt grupu"
+  },
+  "editItem": {
+    "message": "Rediģēt “$1”"
+  },
+  "addSite": {
+    "message": "Pievienot vietni"
+  },
+  "editSite": {
+    "message": "Rediģēt vietni"
+  },
+  "address": {
+    "message": "Vietnes adrese"
+  },
+  "name": {
+    "message": "Nosaukums"
+  },
+  "group": {
+    "message": "Grupa"
+  },
+  "save": {
+    "message": "Saglabāt"
+  },
+  "add": {
+    "message": "Pievienot"
+  },
+  "remove": {
+    "message": "Dzēst"
+  },
+  "cancel": {
+    "message": "Atcelt"
+  },
+  "dismiss": {
+    "message": "Aizvērt"
+  },
+  "confirmDelete": {
+    "message": "Vai dzēst “$1”?"
+  },
+  "deleteSite": {
+    "message": "Saīsne tiks noņemta no FaviBoard. Chrome grāmatzīmes paliks nemainīgas."
+  },
+  "deleteGroup": {
+    "message": "Grupa tiks dzēsta. Tās vietnes tiks pārvietotas uz izlasi."
+  },
+  "theme": {
+    "message": "Motīvs"
+  },
+  "system": {
+    "message": "Sistēmas"
+  },
+  "light": {
+    "message": "Gaišs"
+  },
+  "dark": {
+    "message": "Tumšs"
+  },
+  "background": {
+    "message": "Jaunas cilnes fons"
+  },
+  "chooseBackground": {
+    "message": "Augšupielādēt savu attēlu"
+  },
+  "resetBackground": {
+    "message": "Atjaunot noklusējuma fonu"
+  },
+  "backgroundError": {
+    "message": "Neizdevās atvērt attēlu. Izmēģiniet citu JPG, PNG, WebP, AVIF, GIF vai BMP failu."
+  },
+  "clock": {
+    "message": "Rādīt pulksteni un datumu"
+  },
+  "consentText": {
+    "message": "Ļaujiet FaviBoard rādīt Chrome grāmatzīmes un meklēt tajās. Grāmatzīmes tiek dzēstas tikai pēc jūsu apstiprinājuma."
+  },
+  "allow": {
+    "message": "Atļaut piekļuvi"
+  },
+  "disconnect": {
+    "message": "Atsaukt piekļuvi grāmatzīmēm"
+  },
+  "denied": {
+    "message": "Piekļuve grāmatzīmēm ir izslēgta. Vietnes joprojām var pievienot manuāli."
+  },
+  "empty": {
+    "message": "Grāmatzīmēs vēl nav nevienas vietnes."
+  },
+  "pin": {
+    "message": "Pievienot “$1” panelim FaviBoard"
+  },
+  "invalidUrl": {
+    "message": "Ievadiet derīgu HTTP vai HTTPS adresi bez lietotājvārda un paroles."
+  },
+  "invalidName": {
+    "message": "Ievadiet grupas nosaukumu."
+  },
+  "exists": {
+    "message": "Grupa ar šādu nosaukumu jau pastāv."
+  },
+  "failed": {
+    "message": "Neizdevās saglabāt izmaiņas. Mēģiniet vēlreiz."
+  },
+  "changed": {
+    "message": "Šis vienums ir mainīts citā cilnē. Atveriet to vēlreiz."
+  },
+  "history": {
+    "message": "Vēsture"
+  },
+  "chromeHistory": {
+    "message": "Chrome vēsture"
+  },
+  "searchBookmarks": {
+    "message": "Meklēt grāmatzīmēs"
+  },
+  "searchHistory": {
+    "message": "Meklēt vēsturē"
+  },
+  "historyConsent": {
+    "message": "FaviBoard lasa Chrome vēsturi tikai tad, kad šis panelis ir atvērts. Vēsture nekad netiek saglabāta vai nosūtīta. Lapas noņemšana un vēstures notīrīšana ir jāapstiprina."
+  },
+  "disconnectHistory": {
+    "message": "Atsaukt piekļuvi vēsturei"
+  },
+  "historyDenied": {
+    "message": "Piekļuve vēsturei ir izslēgta."
+  },
+  "emptyHistory": {
+    "message": "Vēsturē vēl nav nevienas lapas."
+  },
+  "noMatches": {
+    "message": "Nav rezultātu."
+  },
+  "today": {
+    "message": "Šodien"
+  },
+  "yesterday": {
+    "message": "Vakar"
+  },
+  "loading": {
+    "message": "Notiek ielāde…"
+  },
+  "libraryError": {
+    "message": "Neizdevās ielādēt sarakstu. Vēlreiz atveriet paneli."
+  },
+  "defaultBackground": {
+    "message": "Noklusējuma"
+  },
+  "myImages": {
+    "message": "Mani attēli"
+  },
+  "myImage": {
+    "message": "Mans attēls $1"
+  },
+  "removeMyImage": {
+    "message": "Noņemt attēlu $1"
+  },
+  "removeImage": {
+    "message": "Vai noņemt šo attēlu?"
+  },
+  "removeImageInfo": {
+    "message": "Grupām ar šo attēlu tiks izmantots kopīgais fons. Ja attēls ir kopīgais fons, tiks atjaunota sākotnējā ainava. Fails paliks datorā."
+  },
+  "wallpaper_orbit": {
+    "message": "Planēta ar gredzeniem"
+  },
+  "wallpaper_citadel": {
+    "message": "Pils mākoņos"
+  },
+  "wallpaper_sanctuary": {
+    "message": "Meža portāls"
+  },
+  "wallpaper_coast": {
+    "message": "Tirkīzzils līcis"
+  },
+  "wallpaper_peaks": {
+    "message": "Sniegotas virsotnes"
+  },
+  "wallpaper_dunes": {
+    "message": "Saulriets tuksnesī"
+  },
+  "wallpaper_lanterns": {
+    "message": "Laternu pilsēta"
+  },
+  "wallpaper_blossoms": {
+    "message": "Ķiršu ziedi"
+  },
+  "wallpaper_silk": {
+    "message": "Violets zīds"
+  },
+  "removeBookmark": {
+    "message": "Dzēst grāmatzīmi “$1”"
+  },
+  "removeVisit": {
+    "message": "Noņemt “$1” no vēstures"
+  },
+  "clearHistory": {
+    "message": "Notīrīt vēsturi"
+  },
+  "confirmBookmark": {
+    "message": "Vai dzēst šo grāmatzīmi?"
+  },
+  "deleteBookmarkInfo": {
+    "message": "No pārlūka Chrome tiks dzēsta tikai šī grāmatzīme. FaviBoard saīsnes tiks saglabātas."
+  },
+  "confirmVisit": {
+    "message": "Vai noņemt šo lapu no vēstures?"
+  },
+  "deleteVisitInfo": {
+    "message": "Chrome noņems visus tieši šīs adreses apmeklējumus. Pārējās vietnes lapas un grāmatzīmes tiks saglabātas."
+  },
+  "confirmHistory": {
+    "message": "Vai notīrīt visu Chrome vēsturi?"
+  },
+  "clearHistoryInfo": {
+    "message": "Chrome dzēsīs visu pārlūkošanas vēsturi, arī lapas ārpus meklēšanas rezultātiem. Šo darbību nevar atsaukt. Grāmatzīmes un sīkfaili tiks saglabāti."
+  },
+  "deleteFailed": {
+    "message": "Chrome neizdevās pabeigt dzēšanu. Pārbaudiet atļaujas un mēģiniet vēlreiz."
+  },
+  "groupBackground": {
+    "message": "Grupas fons"
+  },
+  "sharedBackground": {
+    "message": "Kopīgais fons"
+  },
+  "backgroundOverride": {
+    "message": "Šai grupai ir savs fons. Lai izmantotu kopīgo fonu, rediģējiet grupu un atlasiet “Kopīgais fons”."
+  },
+  "addCurrentPage": {
+    "message": "Pievienot pašreizējo lapu panelim FaviBoard"
+  },
+  "addToFavorites": {
+    "message": "Pievienot izlasei"
+  },
+  "addToGroup": {
+    "message": "Pievienot grupai"
+  },
+  "inFavorites": {
+    "message": "Izlasē"
+  },
+  "addedToFavorites": {
+    "message": "Pievienots izlasei."
+  },
+  "addedToGroup": {
+    "message": "Pievienots grupai “$1”."
+  },
+  "alreadyInGroup": {
+    "message": "Jau ir grupā “$1”"
+  },
+  "unsupportedPage": {
+    "message": "Atveriet vietni un noklikšķiniet uz FaviBoard, lai saglabātu lapu. Tiek atbalstītas tikai HTTP un HTTPS adreses."
+  },
+  "pageChanged": {
+    "message": "Lapa ir mainījusies. Vēlreiz noklikšķiniet uz FaviBoard ikonas."
+  },
+  "pageReadError": {
+    "message": "Neizdevās nolasīt pašreizējo lapu. Vēlreiz atveriet FaviBoard un mēģiniet vēlreiz."
+  },
+  "language": {
+    "message": "Valoda"
+  },
+  "automatic": {
+    "message": "Automātiski"
+  },
+  "createdBy": {
+    "message": "Izstrādātājs"
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "extensionName": {
+    "message": "FaviBoard — Visual Bookmarks for Your New Tab"
+  },
+  "description": {
+    "message": "A speed dial with site icons, groups and themes. Open Chrome bookmarks and browsing history right on your new tab."
+  },
+  "bookmarks": {
+    "message": "Bookmarks"
+  },
+  "chromeBookmarks": {
+    "message": "Chrome bookmarks"
+  },
+  "settingsTitle": {
+    "message": "Settings"
+  },
+  "groups": {
+    "message": "Groups"
+  },
+  "sites": {
+    "message": "Sites"
+  },
+  "favorites": {
+    "message": "Favorites"
+  },
+  "addGroup": {
+    "message": "New group"
+  },
+  "editGroup": {
+    "message": "Edit group"
+  },
+  "editItem": {
+    "message": "Edit $1"
+  },
+  "addSite": {
+    "message": "Add site"
+  },
+  "editSite": {
+    "message": "Edit site"
+  },
+  "address": {
+    "message": "Website address"
+  },
+  "name": {
+    "message": "Name"
+  },
+  "group": {
+    "message": "Group"
+  },
+  "save": {
+    "message": "Save"
+  },
+  "add": {
+    "message": "Add"
+  },
+  "remove": {
+    "message": "Delete"
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "dismiss": {
+    "message": "Close"
+  },
+  "confirmDelete": {
+    "message": "Delete “$1”?"
+  },
+  "deleteSite": {
+    "message": "The shortcut will be removed from FaviBoard. Your Chrome bookmarks will stay unchanged."
+  },
+  "deleteGroup": {
+    "message": "The group will disappear. Its sites will move to Favorites."
+  },
+  "theme": {
+    "message": "Theme"
+  },
+  "system": {
+    "message": "System"
+  },
+  "light": {
+    "message": "Light"
+  },
+  "dark": {
+    "message": "Dark"
+  },
+  "background": {
+    "message": "New tab background"
+  },
+  "chooseBackground": {
+    "message": "Upload your own image"
+  },
+  "resetBackground": {
+    "message": "Restore default background"
+  },
+  "backgroundError": {
+    "message": "Could not open this image. Try a different JPG, PNG, WebP, AVIF, GIF or BMP file."
+  },
+  "clock": {
+    "message": "Show clock and date"
+  },
+  "consentText": {
+    "message": "Allow FaviBoard to show and search your Chrome bookmarks. Bookmarks are only deleted after you confirm."
+  },
+  "allow": {
+    "message": "Allow access"
+  },
+  "disconnect": {
+    "message": "Remove bookmark access"
+  },
+  "denied": {
+    "message": "Bookmark access is off. You can still add sites manually."
+  },
+  "empty": {
+    "message": "No website bookmarks yet."
+  },
+  "pin": {
+    "message": "Add $1 to FaviBoard"
+  },
+  "invalidUrl": {
+    "message": "Enter a valid HTTP or HTTPS website address without a login or password."
+  },
+  "invalidName": {
+    "message": "Enter a group name."
+  },
+  "exists": {
+    "message": "A group with this name already exists."
+  },
+  "failed": {
+    "message": "Could not save changes. Please try again."
+  },
+  "changed": {
+    "message": "This item has changed in another tab. Open it again."
+  },
+  "history": {
+    "message": "History"
+  },
+  "chromeHistory": {
+    "message": "Chrome history"
+  },
+  "searchBookmarks": {
+    "message": "Search bookmarks"
+  },
+  "searchHistory": {
+    "message": "Search history"
+  },
+  "historyConsent": {
+    "message": "FaviBoard reads Chrome history while this panel is open. It never stores or sends your history. Deleting a page or clearing history requires your confirmation."
+  },
+  "disconnectHistory": {
+    "message": "Remove history access"
+  },
+  "historyDenied": {
+    "message": "History access is off."
+  },
+  "emptyHistory": {
+    "message": "No pages in your history yet."
+  },
+  "noMatches": {
+    "message": "No results found."
+  },
+  "today": {
+    "message": "Today"
+  },
+  "yesterday": {
+    "message": "Yesterday"
+  },
+  "loading": {
+    "message": "Loading…"
+  },
+  "libraryError": {
+    "message": "Could not load the list. Please reopen the panel."
+  },
+  "defaultBackground": {
+    "message": "Default"
+  },
+  "myImages": {
+    "message": "My images"
+  },
+  "myImage": {
+    "message": "My image $1"
+  },
+  "removeMyImage": {
+    "message": "Remove image $1"
+  },
+  "removeImage": {
+    "message": "Remove this image?"
+  },
+  "removeImageInfo": {
+    "message": "Groups using this picture will switch to the shared background. If it is the shared background, it will reset to the original landscape. The file on your computer will stay."
+  },
+  "wallpaper_orbit": {
+    "message": "Ringed planet"
+  },
+  "wallpaper_citadel": {
+    "message": "Castle in the clouds"
+  },
+  "wallpaper_sanctuary": {
+    "message": "Forest portal"
+  },
+  "wallpaper_coast": {
+    "message": "Turquoise cove"
+  },
+  "wallpaper_peaks": {
+    "message": "Snowy peaks"
+  },
+  "wallpaper_dunes": {
+    "message": "Desert sunset"
+  },
+  "wallpaper_lanterns": {
+    "message": "City of lanterns"
+  },
+  "wallpaper_blossoms": {
+    "message": "Cherry blossoms"
+  },
+  "wallpaper_silk": {
+    "message": "Violet silk"
+  },
+  "removeBookmark": {
+    "message": "Delete bookmark “$1”"
+  },
+  "removeVisit": {
+    "message": "Remove “$1” from history"
+  },
+  "clearHistory": {
+    "message": "Clear history"
+  },
+  "confirmBookmark": {
+    "message": "Delete this bookmark?"
+  },
+  "deleteBookmarkInfo": {
+    "message": "Only this bookmark will be removed from Chrome. Your FaviBoard shortcuts will stay in place."
+  },
+  "confirmVisit": {
+    "message": "Remove this page from history?"
+  },
+  "deleteVisitInfo": {
+    "message": "Chrome will remove all visits to this exact address. Other pages on this site and your bookmarks will stay."
+  },
+  "confirmHistory": {
+    "message": "Clear all Chrome history?"
+  },
+  "clearHistoryInfo": {
+    "message": "Chrome will delete your browsing history for all time, including pages outside the search results. This cannot be undone. Bookmarks and cookies will stay."
+  },
+  "deleteFailed": {
+    "message": "Chrome could not complete the deletion. Check your permissions and try again."
+  },
+  "groupBackground": {
+    "message": "Group background"
+  },
+  "sharedBackground": {
+    "message": "Shared background"
+  },
+  "backgroundOverride": {
+    "message": "This group has its own background. To use the shared one, edit the group and select “Shared background”."
+  },
+  "addCurrentPage": {
+    "message": "Add current page to FaviBoard"
+  },
+  "addToFavorites": {
+    "message": "Add to Favorites"
+  },
+  "addToGroup": {
+    "message": "Add to a group"
+  },
+  "inFavorites": {
+    "message": "In Favorites"
+  },
+  "addedToFavorites": {
+    "message": "Added to Favorites."
+  },
+  "addedToGroup": {
+    "message": "Added to “$1”."
+  },
+  "alreadyInGroup": {
+    "message": "Already in “$1”"
+  },
+  "unsupportedPage": {
+    "message": "Open a website and click FaviBoard to save the page. Only HTTP and HTTPS addresses are supported."
+  },
+  "pageChanged": {
+    "message": "The page changed. Click the FaviBoard icon again."
+  },
+  "pageReadError": {
+    "message": "Could not read the current page. Reopen FaviBoard and try again."
+  },
+  "language": {
+    "message": "Language"
+  },
+  "automatic": {
+    "message": "Automatic"
+  },
+  "createdBy": {
+    "message": "Created by"
+  }
+}
