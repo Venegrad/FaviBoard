@@ -3,8 +3,9 @@ const examples = new Map([
   ['mail.google.com', 'gmail'],
   ['www.youtube.com', 'youtube'],
   ['github.com', 'github'],
-  ['web.telegram.org', 'telegram'],
-  ['open.spotify.com', 'spotify']
+  ['noaiblogs.com', 'noaiblogs'],
+  ['open.spotify.com', 'spotify'],
+  ['web.telegram.org', 'telegram'] // Also cover boards saved with the earlier defaults.
 ]);
 
 let placeholder;

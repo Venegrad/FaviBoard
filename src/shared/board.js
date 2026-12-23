@@ -6,7 +6,7 @@ export const initialBoard = {
     ['Gmail', 'https://mail.google.com/'],
     ['YouTube', 'https://www.youtube.com/'],
     ['GitHub', 'https://github.com/'],
-    ['Telegram', 'https://web.telegram.org/'],
+    ['No AI Blogs', 'https://noaiblogs.com/'],
     ['Spotify', 'https://open.spotify.com/']
   ].map(([title, url]) => ({ id: title, title, url, group: HOME }))
 };

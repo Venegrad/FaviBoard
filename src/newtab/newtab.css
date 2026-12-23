@@ -149,7 +149,7 @@ input[type=text]:focus, .select-trigger:is(:focus-visible, [aria-expanded=true])
 footer { gap: 5px; justify-content: flex-end; margin-top: 24px; flex-wrap: wrap }
 .danger { color: var(--danger) }
 #remove { margin-right: auto }
-.primary.danger { background: #b02637 }
+.primary.danger { background: #b02637; color: white }
 .primary.danger:hover { background: #98182b }
 fieldset { margin: 0; padding: 0; border: none; min-width: 0 }
 #themes { margin: 10px 0 20px; display: flex; gap: 4px; background: var(--wash); padding: 4px; border-radius: 13px }
