@@ -99,7 +99,7 @@
     "message": "Prikaži uro in datum"
   },
   "consentText": {
-    "message": "Dovolite FaviBoardu prikaz zaznamkov v Chromu in iskanje po njih. Zaznamki se izbrišejo le po vaši potrditvi."
+    "message": "Dovolite FaviBoardu, da prikazuje, išče in ureja zaznamke v Chromu. Brisanje zaznamkov in map morate potrditi."
   },
   "allow": {
     "message": "Dovoli dostop"
@@ -292,5 +292,47 @@
   },
   "createdBy": {
     "message": "Razvijalec"
+  },
+  "newFolder": {
+    "message": "Nova mapa"
+  },
+  "parentFolder": {
+    "message": "Ustvari v mapi"
+  },
+  "newSubfolder": {
+    "message": "Nova mapa v mapi »$1«"
+  },
+  "removeFolder": {
+    "message": "Izbriši mapo »$1«"
+  },
+  "confirmFolder": {
+    "message": "Želite izbrisati to mapo?"
+  },
+  "deleteFolderInfo": {
+    "message": "Chrome bo izbrisal mapo z vsemi zaznamki in podmapami. Bližnjice v FaviBoardu bodo ostale."
+  },
+  "myLinks": {
+    "message": "Moje povezave"
+  },
+  "transferInfo": {
+    "message": "Z uvozom in izvozom lahko svoje skupine povezav prenašate med napravami."
+  },
+  "exportLinks": {
+    "message": "Izvozi"
+  },
+  "importLinks": {
+    "message": "Uvozi"
+  },
+  "exportFailed": {
+    "message": "Datoteke JSON ni bilo mogoče ustvariti."
+  },
+  "invalidFile": {
+    "message": "Izberite veljavno datoteko JSON, izvoženo iz FaviBoarda."
+  },
+  "imported": {
+    "message": "Uvoz je končan."
+  },
+  "folders": {
+    "message": "Mape"
   }
 }

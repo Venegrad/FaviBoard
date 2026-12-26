@@ -99,7 +99,7 @@
     "message": "Prikaži sat i datum"
   },
   "consentText": {
-    "message": "Dopustite FaviBoardu prikaz i pretraživanje oznaka u Chromeu. Oznake se brišu samo nakon vaše potvrde."
+    "message": "Dopustite FaviBoardu prikaz, pretraživanje i organiziranje oznaka u Chromeu. Brisanje oznaka i mapa zahtijeva vašu potvrdu."
   },
   "allow": {
     "message": "Dopusti pristup"
@@ -292,5 +292,47 @@
   },
   "createdBy": {
     "message": "Razvojni programer"
+  },
+  "newFolder": {
+    "message": "Nova mapa"
+  },
+  "parentFolder": {
+    "message": "Izradi u mapi"
+  },
+  "newSubfolder": {
+    "message": "Nova mapa u mapi „$1”"
+  },
+  "removeFolder": {
+    "message": "Izbriši mapu „$1”"
+  },
+  "confirmFolder": {
+    "message": "Izbrisati ovu mapu?"
+  },
+  "deleteFolderInfo": {
+    "message": "Chrome će izbrisati ovu mapu sa svim oznakama i podmapama. Vaši prečaci na FaviBoardu ostat će sačuvani."
+  },
+  "myLinks": {
+    "message": "Moje poveznice"
+  },
+  "transferInfo": {
+    "message": "Upotrijebite uvoz i izvoz za prijenos svojih grupa poveznica između uređaja."
+  },
+  "exportLinks": {
+    "message": "Izvezi"
+  },
+  "importLinks": {
+    "message": "Uvezi"
+  },
+  "exportFailed": {
+    "message": "Nije moguće izraditi JSON datoteku."
+  },
+  "invalidFile": {
+    "message": "Odaberite valjanu JSON datoteku izvezenu iz FaviBoarda."
+  },
+  "imported": {
+    "message": "Uvoz je dovršen."
+  },
+  "folders": {
+    "message": "Mape"
   }
 }

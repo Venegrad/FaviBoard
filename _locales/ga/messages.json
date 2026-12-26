@@ -99,7 +99,7 @@
     "message": "Taispeáin an clog agus an dáta"
   },
   "consentText": {
-    "message": "Lig do FaviBoard do leabharmharcanna Chrome a thaispeáint agus a chuardach. Ní scriosfar iad gan do dheimhniú."
+    "message": "Lig do FaviBoard do leabharmharcanna Chrome a thaispeáint, a chuardach agus a eagrú. Ní mór duit scriosadh leabharmharcanna agus fillteán a dheimhniú."
   },
   "allow": {
     "message": "Ceadaigh rochtain"
@@ -292,5 +292,47 @@
   },
   "createdBy": {
     "message": "Cruthaithe ag"
+  },
+  "newFolder": {
+    "message": "Fillteán nua"
+  },
+  "parentFolder": {
+    "message": "Cruthaigh in"
+  },
+  "newSubfolder": {
+    "message": "Fillteán nua in “$1”"
+  },
+  "removeFolder": {
+    "message": "Scrios an fillteán “$1”"
+  },
+  "confirmFolder": {
+    "message": "An bhfuil fonn ort an fillteán seo a scriosadh?"
+  },
+  "deleteFolderInfo": {
+    "message": "Scriosfaidh Chrome an fillteán seo agus gach leabharmharc agus fofhillteán ann. Coinneofar d’aicearraí in FaviBoard."
+  },
+  "myLinks": {
+    "message": "Mo naisc"
+  },
+  "transferInfo": {
+    "message": "Úsáid na roghanna iompórtála agus easpórtála chun do ghrúpaí nasc a aistriú idir gléasanna."
+  },
+  "exportLinks": {
+    "message": "Easpórtáil"
+  },
+  "importLinks": {
+    "message": "Iompórtáil"
+  },
+  "exportFailed": {
+    "message": "Níorbh fhéidir an comhad JSON a chruthú."
+  },
+  "invalidFile": {
+    "message": "Roghnaigh comhad bailí JSON a easpórtáladh ó FaviBoard."
+  },
+  "imported": {
+    "message": "Iompórtáil críochnaithe."
+  },
+  "folders": {
+    "message": "Fillteáin"
   }
 }

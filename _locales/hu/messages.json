@@ -99,7 +99,7 @@
     "message": "Óra és dátum megjelenítése"
   },
   "consentText": {
-    "message": "Engedélyezd a FaviBoardnak a Chrome könyvjelzőinek megjelenítését és keresését. A könyvjelzők csak jóváhagyás után törlődnek."
+    "message": "Engedélyezd a FaviBoard számára a Chrome könyvjelzőinek megjelenítését, keresését és rendszerezését. A könyvjelzők és mappák törlését meg kell erősítened."
   },
   "allow": {
     "message": "Hozzáférés engedélyezése"
@@ -292,5 +292,47 @@
   },
   "createdBy": {
     "message": "Fejlesztő"
+  },
+  "newFolder": {
+    "message": "Új mappa"
+  },
+  "parentFolder": {
+    "message": "Létrehozás helye"
+  },
+  "newSubfolder": {
+    "message": "Új mappa a(z) „$1” mappában"
+  },
+  "removeFolder": {
+    "message": "A(z) „$1” mappa törlése"
+  },
+  "confirmFolder": {
+    "message": "Törlöd ezt a mappát?"
+  },
+  "deleteFolderInfo": {
+    "message": "A Chrome törli a mappát az összes benne lévő könyvjelzővel és almappával együtt. A FaviBoard parancsikonjai megmaradnak."
+  },
+  "myLinks": {
+    "message": "Saját hivatkozások"
+  },
+  "transferInfo": {
+    "message": "Az importálás és az exportálás segítségével átviheted a hivatkozáscsoportjaidat egyik eszközről a másikra."
+  },
+  "exportLinks": {
+    "message": "Exportálás"
+  },
+  "importLinks": {
+    "message": "Importálás"
+  },
+  "exportFailed": {
+    "message": "Nem sikerült létrehozni a JSON-fájlt."
+  },
+  "invalidFile": {
+    "message": "Válassz egy érvényes, a FaviBoardból exportált JSON-fájlt."
+  },
+  "imported": {
+    "message": "Az importálás befejeződött."
+  },
+  "folders": {
+    "message": "Mappák"
   }
 }

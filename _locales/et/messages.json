@@ -99,7 +99,7 @@
     "message": "Kuva kell ja kuupäev"
   },
   "consentText": {
-    "message": "Luba FaviBoardil kuvada Chrome’i järjehoidjaid ja neist otsida. Järjehoidjad kustutatakse ainult sinu kinnitusel."
+    "message": "Luba FaviBoardil Chrome’i järjehoidjaid kuvada, otsida ja korrastada. Järjehoidjate ja kaustade kustutamiseks on vaja sinu kinnitust."
   },
   "allow": {
     "message": "Luba juurdepääs"
@@ -292,5 +292,47 @@
   },
   "createdBy": {
     "message": "Arendaja"
+  },
+  "newFolder": {
+    "message": "Uus kaust"
+  },
+  "parentFolder": {
+    "message": "Loo kaustas"
+  },
+  "newSubfolder": {
+    "message": "Uus kaust kaustas „$1“"
+  },
+  "removeFolder": {
+    "message": "Kustuta kaust „$1“"
+  },
+  "confirmFolder": {
+    "message": "Kas kustutada see kaust?"
+  },
+  "deleteFolderInfo": {
+    "message": "Chrome kustutab kausta koos kõigi selles olevate järjehoidjate ja alamkaustadega. FaviBoardi otseteed jäävad alles."
+  },
+  "myLinks": {
+    "message": "Minu lingid"
+  },
+  "transferInfo": {
+    "message": "Kasuta importi ja eksporti, et teisaldada oma lingirühmi ühest seadmest teise."
+  },
+  "exportLinks": {
+    "message": "Ekspordi"
+  },
+  "importLinks": {
+    "message": "Impordi"
+  },
+  "exportFailed": {
+    "message": "JSON-faili ei saanud luua."
+  },
+  "invalidFile": {
+    "message": "Vali FaviBoardist eksporditud kehtiv JSON-fail."
+  },
+  "imported": {
+    "message": "Import on lõpetatud."
+  },
+  "folders": {
+    "message": "Kaustad"
   }
 }

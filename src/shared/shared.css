@@ -4,7 +4,7 @@
   --muted: light-dark(#425979, #c1cce9);
   --accent: light-dark(#3355bc, #b5c5ff);
   --paper: light-dark(#fff, #202a41);
-  --glass: light-dark(#ffffff80, #2434589e);
+  --glass: light-dark(#ffffffe0, #1c2b47eb);
   --line: light-dark(#ffffffa6, #d7e4ff36);
   --border: light-dark(#cbd6e5, #505d78);
   --wash: light-dark(#1931580d, #dee8ff14);
@@ -27,9 +27,13 @@ button {
   border: none; background: none; padding: 0 14px; min-height: 38px; border-radius: 12px;
   font-size: 14px; font-weight: 520; transition: background .16s, box-shadow .16s;
 }
-button:hover, summary:hover, .library-row:hover { background: var(--wash) }
+button:is(:hover, :focus-visible), summary:is(:hover, :focus-visible),
+.library-row:is(:hover, :has(:focus-visible)) { background: var(--wash) }
 button:disabled { opacity: .6 }
-:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px }
+/* Keyboard focus uses the hover treatment. Keep native indicators in high contrast. */
+@media (forced-colors: none) {
+  :focus { outline: none }
+}
 button svg, .library-search svg, .consent-icon svg, summary svg, #developer svg {
   flex: none; width: 19px; height: 19px; fill: none; stroke: currentColor;
   stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round;
@@ -37,7 +41,7 @@ button svg, .library-search svg, .consent-icon svg, summary svg, #developer svg 
 .symbols { position: absolute; width: 0; height: 0 }
 .square { width: 38px; padding: 0 }
 .primary { background: #3455bb; color: white }
-.primary:hover { background: #254396 }
+.primary:is(:hover, :focus-visible) { background: #254396 }
 .site-icon, .add svg { width: 37px; height: 37px; display: grid; place-items: center }
 .site-icon img { width: 100%; height: 100%; object-fit: contain }
 /* Match the effective theme, including OS changes while in System mode. */

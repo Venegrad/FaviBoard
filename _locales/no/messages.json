@@ -99,7 +99,7 @@
     "message": "Vis klokke og dato"
   },
   "consentText": {
-    "message": "La FaviBoard vise og søke i bokmerkene dine i Chrome. Bokmerker slettes bare når du har bekreftet det."
+    "message": "La FaviBoard vise, søke i og organisere Chrome-bokmerkene dine. Du må bekrefte sletting av bokmerker og mapper."
   },
   "allow": {
     "message": "Tillat tilgang"
@@ -292,5 +292,47 @@
   },
   "createdBy": {
     "message": "Utviklet av"
+  },
+  "newFolder": {
+    "message": "Ny mappe"
+  },
+  "parentFolder": {
+    "message": "Opprett i"
+  },
+  "newSubfolder": {
+    "message": "Ny mappe i «$1»"
+  },
+  "removeFolder": {
+    "message": "Slett mappen «$1»"
+  },
+  "confirmFolder": {
+    "message": "Vil du slette denne mappen?"
+  },
+  "deleteFolderInfo": {
+    "message": "Chrome sletter mappen og alle bokmerker og undermapper i den. Snarveiene i FaviBoard beholdes."
+  },
+  "myLinks": {
+    "message": "Mine lenker"
+  },
+  "transferInfo": {
+    "message": "Bruk import og eksport for å overføre lenkegruppene dine mellom enheter."
+  },
+  "exportLinks": {
+    "message": "Eksporter"
+  },
+  "importLinks": {
+    "message": "Importer"
+  },
+  "exportFailed": {
+    "message": "Kunne ikke opprette JSON-filen."
+  },
+  "invalidFile": {
+    "message": "Velg en gyldig JSON-fil som er eksportert fra FaviBoard."
+  },
+  "imported": {
+    "message": "Importen er fullført."
+  },
+  "folders": {
+    "message": "Mapper"
   }
 }

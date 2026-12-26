@@ -5,6 +5,7 @@ import { applyLanguage, browserLanguage, initializeLanguage, languages, saveLang
 import { setupBackground } from './wallpapers.js';
 import { $, t, element, button, notice, parseAddress } from '../shared/common.js';
 import { setupLibrary } from './library.js';
+import { setupTransfer } from './transfer.js';
 import { siteIcon, refreshIcons } from '../shared/favicons.js';
 
 let board, active, editing, dragging;
@@ -348,6 +349,7 @@ const backgrounds = setupBackground(id => changeBoard(next => {
   for (const group of next.groups) if (group.background === id) delete group.background;
   return true;
 }));
+setupTransfer(backgrounds);
 $('#show-settings').onclick = () => {
   if (languageSelect.value !== language) updateLanguageSelect();
   $('#preferences').showModal();

@@ -99,7 +99,7 @@
     "message": "Mostrar o relógio e a data"
   },
   "consentText": {
-    "message": "Permita que o FaviBoard mostre e pesquise os seus marcadores do Chrome. Só serão eliminados após a sua confirmação."
+    "message": "Permita que o FaviBoard apresente, pesquise e organize os marcadores do Chrome. A eliminação de marcadores e pastas requer a sua confirmação."
   },
   "allow": {
     "message": "Permitir acesso"
@@ -292,5 +292,47 @@
   },
   "createdBy": {
     "message": "Criado por"
+  },
+  "newFolder": {
+    "message": "Nova pasta"
+  },
+  "parentFolder": {
+    "message": "Criar em"
+  },
+  "newSubfolder": {
+    "message": "Nova pasta em «$1»"
+  },
+  "removeFolder": {
+    "message": "Eliminar a pasta «$1»"
+  },
+  "confirmFolder": {
+    "message": "Eliminar esta pasta?"
+  },
+  "deleteFolderInfo": {
+    "message": "O Chrome eliminará esta pasta com todos os marcadores e subpastas que contém. Os atalhos do FaviBoard serão mantidos."
+  },
+  "myLinks": {
+    "message": "As minhas ligações"
+  },
+  "transferInfo": {
+    "message": "Utilize as funções de importação e exportação para transferir os seus grupos de ligações entre dispositivos."
+  },
+  "exportLinks": {
+    "message": "Exportar"
+  },
+  "importLinks": {
+    "message": "Importar"
+  },
+  "exportFailed": {
+    "message": "Não foi possível criar o ficheiro JSON."
+  },
+  "invalidFile": {
+    "message": "Escolha um ficheiro JSON válido exportado do FaviBoard."
+  },
+  "imported": {
+    "message": "Importação concluída."
+  },
+  "folders": {
+    "message": "Pastas"
   }
 }

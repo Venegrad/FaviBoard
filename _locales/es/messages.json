@@ -99,7 +99,7 @@
     "message": "Mostrar el reloj y la fecha"
   },
   "consentText": {
-    "message": "Permite que FaviBoard muestre tus marcadores de Chrome y busque en ellos. Solo se eliminarán si lo confirmas."
+    "message": "Permite que FaviBoard muestre, busque y organice tus marcadores de Chrome. Debes confirmar la eliminación de marcadores y carpetas."
   },
   "allow": {
     "message": "Permitir acceso"
@@ -292,5 +292,47 @@
   },
   "createdBy": {
     "message": "Creado por"
+  },
+  "newFolder": {
+    "message": "Nueva carpeta"
+  },
+  "parentFolder": {
+    "message": "Crear en"
+  },
+  "newSubfolder": {
+    "message": "Nueva carpeta en «$1»"
+  },
+  "removeFolder": {
+    "message": "Eliminar la carpeta «$1»"
+  },
+  "confirmFolder": {
+    "message": "¿Eliminar esta carpeta?"
+  },
+  "deleteFolderInfo": {
+    "message": "Chrome eliminará esta carpeta con todos sus marcadores y subcarpetas. Tus accesos directos de FaviBoard se conservarán."
+  },
+  "myLinks": {
+    "message": "Mis enlaces"
+  },
+  "transferInfo": {
+    "message": "Usa las opciones de importación y exportación para transferir tus grupos de enlaces entre dispositivos."
+  },
+  "exportLinks": {
+    "message": "Exportar"
+  },
+  "importLinks": {
+    "message": "Importar"
+  },
+  "exportFailed": {
+    "message": "No se pudo crear el archivo JSON."
+  },
+  "invalidFile": {
+    "message": "Elige un archivo JSON válido exportado desde FaviBoard."
+  },
+  "imported": {
+    "message": "Importación completada."
+  },
+  "folders": {
+    "message": "Carpetas"
   }
 }

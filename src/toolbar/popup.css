@@ -11,7 +11,7 @@ h1 { font-size: 17px; letter-spacing: -.45px; font-weight: 660 }
 button { width: 100%; min-height: 42px; justify-content: start; gap: 10px; padding: 0 13px }
 button:disabled { cursor: default }
 #choose-group { margin-top: 8px; background: var(--wash); border: 1px solid var(--border); padding: 0 12px }
-#choose-group:hover, #choose-group[aria-expanded=true] { border-color: var(--accent); color: var(--accent) }
+#choose-group:is(:hover, :focus-visible, [aria-expanded=true]) { background: color-mix(in srgb, var(--accent) 12%, var(--paper)); color: var(--accent) }
 .chevron { margin-left: auto; width: 16px; height: 16px }
 [aria-expanded=true] .chevron { transform: rotate(180deg) }
 #destinations {
@@ -19,7 +19,6 @@ button:disabled { cursor: default }
   scrollbar-width: thin; scrollbar-color: var(--border) transparent;
 }
 #destinations button { border-radius: 9px; min-height: 37px }
-#destinations button:focus-visible { outline-offset: -2px; outline-width: 2px }
 #destinations button svg { color: var(--accent); width: 17px; height: 17px }
 button.saved { opacity: 1; color: light-dark(#146745, #8fe5bd); background: light-dark(#e6f6ee, #173e37) }
 #destinations button.saved svg { color: inherit }

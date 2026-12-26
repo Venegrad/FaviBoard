@@ -99,7 +99,7 @@
     "message": "Uri l-arloġġ u d-data"
   },
   "consentText": {
-    "message": "Ħalli lil FaviBoard juri l-marki tal-paġni ta’ Chrome u jfittex fihom. Il-marki tal-paġni jitħassru biss wara li tikkonferma."
+    "message": "Ħalli lil FaviBoard juri, ifittex u jorganizza l-marki tal-paġni ta’ Chrome. Trid tikkonferma t-tħassir tal-marki tal-paġni u tal-fowlders."
   },
   "allow": {
     "message": "Ħalli l-aċċess"
@@ -292,5 +292,47 @@
   },
   "createdBy": {
     "message": "Żviluppat minn"
+  },
+  "newFolder": {
+    "message": "Fowlder ġdid"
+  },
+  "parentFolder": {
+    "message": "Oħloq fi"
+  },
+  "newSubfolder": {
+    "message": "Fowlder ġdid fi “$1”"
+  },
+  "removeFolder": {
+    "message": "Ħassar il-fowlder “$1”"
+  },
+  "confirmFolder": {
+    "message": "Tħassar dan il-fowlder?"
+  },
+  "deleteFolderInfo": {
+    "message": "Chrome se jħassar dan il-fowlder flimkien mal-marki tal-paġni u s-sottofowlders kollha fih. Il-links ta’ FaviBoard se jibqgħu f’posthom."
+  },
+  "myLinks": {
+    "message": "Il-links tiegħi"
+  },
+  "transferInfo": {
+    "message": "Uża l-importazzjoni u l-esportazzjoni biex tittrasferixxi l-gruppi ta’ links tiegħek bejn it-tagħmir tiegħek."
+  },
+  "exportLinks": {
+    "message": "Esporta"
+  },
+  "importLinks": {
+    "message": "Importa"
+  },
+  "exportFailed": {
+    "message": "Ma setax jinħoloq il-fajl JSON."
+  },
+  "invalidFile": {
+    "message": "Agħżel fajl JSON validu esportat minn FaviBoard."
+  },
+  "imported": {
+    "message": "L-importazzjoni tlestiet."
+  },
+  "folders": {
+    "message": "Fowlders"
   }
 }

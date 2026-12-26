@@ -99,7 +99,7 @@
     "message": "Afișează ceasul și data"
   },
   "consentText": {
-    "message": "Permite aplicației FaviBoard să afișeze marcajele din Chrome și să caute în ele. Marcajele sunt șterse numai după confirmarea ta."
+    "message": "Permite aplicației FaviBoard să afișeze, să caute și să organizeze marcajele Chrome. Ștergerea marcajelor și a dosarelor necesită confirmarea ta."
   },
   "allow": {
     "message": "Permite accesul"
@@ -292,5 +292,47 @@
   },
   "createdBy": {
     "message": "Creat de"
+  },
+  "newFolder": {
+    "message": "Dosar nou"
+  },
+  "parentFolder": {
+    "message": "Creează în"
+  },
+  "newSubfolder": {
+    "message": "Dosar nou în „$1”"
+  },
+  "removeFolder": {
+    "message": "Șterge dosarul „$1”"
+  },
+  "confirmFolder": {
+    "message": "Ștergi acest dosar?"
+  },
+  "deleteFolderInfo": {
+    "message": "Chrome va șterge dosarul împreună cu toate marcajele și subdosarele din el. Comenzile rapide din FaviBoard vor rămâne la locul lor."
+  },
+  "myLinks": {
+    "message": "Linkurile mele"
+  },
+  "transferInfo": {
+    "message": "Folosește funcțiile de import și export pentru a transfera grupurile tale de linkuri între dispozitive."
+  },
+  "exportLinks": {
+    "message": "Exportă"
+  },
+  "importLinks": {
+    "message": "Importă"
+  },
+  "exportFailed": {
+    "message": "Nu s-a putut crea fișierul JSON."
+  },
+  "invalidFile": {
+    "message": "Alege un fișier JSON valid exportat din FaviBoard."
+  },
+  "imported": {
+    "message": "Import finalizat."
+  },
+  "folders": {
+    "message": "Dosare"
   }
 }

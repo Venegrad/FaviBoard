@@ -99,7 +99,7 @@
     "message": "Visa klocka och datum"
   },
   "consentText": {
-    "message": "Låt FaviBoard visa och söka bland dina bokmärken i Chrome. Bokmärken raderas först när du bekräftar det."
+    "message": "Tillåt FaviBoard att visa, söka bland och ordna dina bokmärken i Chrome. Du måste bekräfta när du raderar bokmärken och mappar."
   },
   "allow": {
     "message": "Tillåt åtkomst"
@@ -292,5 +292,47 @@
   },
   "createdBy": {
     "message": "Utvecklat av"
+  },
+  "newFolder": {
+    "message": "Ny mapp"
+  },
+  "parentFolder": {
+    "message": "Skapa i"
+  },
+  "newSubfolder": {
+    "message": "Ny mapp i ”$1”"
+  },
+  "removeFolder": {
+    "message": "Radera mappen ”$1”"
+  },
+  "confirmFolder": {
+    "message": "Vill du radera den här mappen?"
+  },
+  "deleteFolderInfo": {
+    "message": "Chrome raderar mappen med alla bokmärken och undermappar i den. Dina genvägar i FaviBoard finns kvar."
+  },
+  "myLinks": {
+    "message": "Mina länkar"
+  },
+  "transferInfo": {
+    "message": "Använd import och export för att överföra dina länkgrupper mellan enheter."
+  },
+  "exportLinks": {
+    "message": "Exportera"
+  },
+  "importLinks": {
+    "message": "Importera"
+  },
+  "exportFailed": {
+    "message": "Det gick inte att skapa JSON-filen."
+  },
+  "invalidFile": {
+    "message": "Välj en giltig JSON-fil som exporterats från FaviBoard."
+  },
+  "imported": {
+    "message": "Importen är klar."
+  },
+  "folders": {
+    "message": "Mappar"
   }
 }

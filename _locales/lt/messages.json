@@ -99,7 +99,7 @@
     "message": "Rodyti laikrodį ir datą"
   },
   "consentText": {
-    "message": "Leiskite „FaviBoard“ rodyti „Chrome“ žymes ir ieškoti jose. Žymės ištrinamos tik jums patvirtinus."
+    "message": "Leiskite „FaviBoard“ rodyti ir tvarkyti „Chrome“ žymes bei atlikti jų paiešką. Norint ištrinti žymes ar aplankus, reikės jūsų patvirtinimo."
   },
   "allow": {
     "message": "Leisti prieigą"
@@ -292,5 +292,47 @@
   },
   "createdBy": {
     "message": "Kūrėjas"
+  },
+  "newFolder": {
+    "message": "Naujas aplankas"
+  },
+  "parentFolder": {
+    "message": "Kurti aplanke"
+  },
+  "newSubfolder": {
+    "message": "Naujas aplankas aplanke „$1“"
+  },
+  "removeFolder": {
+    "message": "Ištrinti aplanką „$1“"
+  },
+  "confirmFolder": {
+    "message": "Ištrinti šį aplanką?"
+  },
+  "deleteFolderInfo": {
+    "message": "„Chrome“ ištrins aplanką su visomis jame esančiomis žymėmis ir poaplankiais. „FaviBoard“ nuorodos išliks."
+  },
+  "myLinks": {
+    "message": "Mano nuorodos"
+  },
+  "transferInfo": {
+    "message": "Naudokite importavimo ir eksportavimo funkcijas, kad perkeltumėte savo nuorodų grupes iš vieno įrenginio į kitą."
+  },
+  "exportLinks": {
+    "message": "Eksportuoti"
+  },
+  "importLinks": {
+    "message": "Importuoti"
+  },
+  "exportFailed": {
+    "message": "Nepavyko sukurti JSON failo."
+  },
+  "invalidFile": {
+    "message": "Pasirinkite tinkamą iš „FaviBoard“ eksportuotą JSON failą."
+  },
+  "imported": {
+    "message": "Importavimas baigtas."
+  },
+  "folders": {
+    "message": "Aplankai"
   }
 }

@@ -99,7 +99,7 @@
     "message": "時計と日付を表示"
   },
   "consentText": {
-    "message": "FaviBoard に Chrome のブックマークの表示と検索を許可します。ブックマークは確認後にのみ削除されます。"
+    "message": "Chrome のブックマークの表示、検索、整理を FaviBoard に許可してください。ブックマークやフォルダの削除には確認が必要です。"
   },
   "allow": {
     "message": "アクセスを許可"
@@ -292,5 +292,47 @@
   },
   "createdBy": {
     "message": "開発元"
+  },
+  "newFolder": {
+    "message": "新しいフォルダ"
+  },
+  "parentFolder": {
+    "message": "作成先"
+  },
+  "newSubfolder": {
+    "message": "「$1」にフォルダを作成"
+  },
+  "removeFolder": {
+    "message": "フォルダ「$1」を削除"
+  },
+  "confirmFolder": {
+    "message": "このフォルダを削除しますか？"
+  },
+  "deleteFolderInfo": {
+    "message": "このフォルダと中にあるすべてのブックマークとサブフォルダが Chrome から削除されます。FaviBoard のショートカットは残ります。"
+  },
+  "myLinks": {
+    "message": "マイリンク"
+  },
+  "transferInfo": {
+    "message": "インポートとエクスポートを使って、リンクのグループをデバイス間で移行できます。"
+  },
+  "exportLinks": {
+    "message": "エクスポート"
+  },
+  "importLinks": {
+    "message": "インポート"
+  },
+  "exportFailed": {
+    "message": "JSON ファイルを作成できませんでした。"
+  },
+  "invalidFile": {
+    "message": "FaviBoard からエクスポートした有効な JSON ファイルを選択してください。"
+  },
+  "imported": {
+    "message": "インポートが完了しました。"
+  },
+  "folders": {
+    "message": "フォルダ"
   }
 }

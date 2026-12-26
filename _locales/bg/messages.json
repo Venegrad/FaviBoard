@@ -99,7 +99,7 @@
     "message": "Показване на час и дата"
   },
   "consentText": {
-    "message": "Разрешете на FaviBoard да показва отметките ви в Chrome и да търси в тях. Отметките се изтриват само след ваше потвърждение."
+    "message": "Разрешете на FaviBoard да показва, търси и организира отметките ви в Chrome. Изтриването на отметки и папки изисква потвърждение."
   },
   "allow": {
     "message": "Разрешаване на достъп"
@@ -292,5 +292,47 @@
   },
   "createdBy": {
     "message": "Програмист"
+  },
+  "newFolder": {
+    "message": "Нова папка"
+  },
+  "parentFolder": {
+    "message": "Създаване в"
+  },
+  "newSubfolder": {
+    "message": "Нова папка в „$1“"
+  },
+  "removeFolder": {
+    "message": "Изтриване на папката „$1“"
+  },
+  "confirmFolder": {
+    "message": "Изтриване на папката?"
+  },
+  "deleteFolderInfo": {
+    "message": "Chrome ще изтрие папката заедно с всички отметки и подпапки в нея. Преките пътища във FaviBoard ще се запазят."
+  },
+  "myLinks": {
+    "message": "Моите връзки"
+  },
+  "transferInfo": {
+    "message": "Използвайте импортирането и експортирането, за да прехвърляте групите си с връзки между устройства."
+  },
+  "exportLinks": {
+    "message": "Експортиране"
+  },
+  "importLinks": {
+    "message": "Импортиране"
+  },
+  "exportFailed": {
+    "message": "Неуспешно създаване на JSON файла."
+  },
+  "invalidFile": {
+    "message": "Изберете валиден JSON файл, експортиран от FaviBoard."
+  },
+  "imported": {
+    "message": "Импортирането завърши."
+  },
+  "folders": {
+    "message": "Папки"
   }
 }

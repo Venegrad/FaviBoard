@@ -12,8 +12,10 @@ export const initialBoard = {
 };
 
 // New tabs and the toolbar popup share this lock and always edit a fresh copy.
+export const withBoardLock = operation => navigator.locks.request('faviboard', operation);
+
 export function writeBoard(update, destination) {
-  return navigator.locks.request('faviboard', async () => {
+  return withBoardLock(async () => {
     const { board } = await storage.get({ board: initialBoard });
     if (!update(board)) return null;
     const changes = { board };

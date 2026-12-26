@@ -99,7 +99,7 @@
     "message": "Rādīt pulksteni un datumu"
   },
   "consentText": {
-    "message": "Ļaujiet FaviBoard rādīt Chrome grāmatzīmes un meklēt tajās. Grāmatzīmes tiek dzēstas tikai pēc jūsu apstiprinājuma."
+    "message": "Ļaujiet FaviBoard rādīt, meklēt un kārtot Chrome grāmatzīmes. Grāmatzīmju un mapju dzēšanai nepieciešams jūsu apstiprinājums."
   },
   "allow": {
     "message": "Atļaut piekļuvi"
@@ -292,5 +292,47 @@
   },
   "createdBy": {
     "message": "Izstrādātājs"
+  },
+  "newFolder": {
+    "message": "Jauna mape"
+  },
+  "parentFolder": {
+    "message": "Izveidot mapē"
+  },
+  "newSubfolder": {
+    "message": "Jauna mape mapē “$1”"
+  },
+  "removeFolder": {
+    "message": "Dzēst mapi “$1”"
+  },
+  "confirmFolder": {
+    "message": "Vai dzēst šo mapi?"
+  },
+  "deleteFolderInfo": {
+    "message": "Chrome dzēsīs mapi un visas tajā esošās grāmatzīmes un apakšmapes. FaviBoard saīsnes tiks saglabātas."
+  },
+  "myLinks": {
+    "message": "Manas saites"
+  },
+  "transferInfo": {
+    "message": "Izmantojiet importēšanu un eksportēšanu, lai pārvietotu savas saišu grupas no vienas ierīces uz citu."
+  },
+  "exportLinks": {
+    "message": "Eksportēt"
+  },
+  "importLinks": {
+    "message": "Importēt"
+  },
+  "exportFailed": {
+    "message": "Neizdevās izveidot JSON failu."
+  },
+  "invalidFile": {
+    "message": "Izvēlieties derīgu no FaviBoard eksportētu JSON failu."
+  },
+  "imported": {
+    "message": "Importēšana pabeigta."
+  },
+  "folders": {
+    "message": "Mapes"
   }
 }

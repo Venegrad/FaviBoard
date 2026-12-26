@@ -1,30 +1,11 @@
 html { overscroll-behavior-y: none }
 #backdrop { position: fixed; inset: 0; z-index: -1 }
-.landscape {
-  overflow: hidden; pointer-events: none;
-  background:
-    radial-gradient(ellipse 75% 45% at 26% 78%, light-dark(#ffdda3, #d489955e), transparent 78%),
-    linear-gradient(light-dark(#b8d7fb, #0a1433), light-dark(#e4edfc, #243a6b) 44%,
-    light-dark(#f9e7e4, #595985) 65%, light-dark(#ffcfb4, #ac7796) 79%);
-}
-.sun {
-  position: absolute; top: 68%; left: 24%; width: clamp(48px, 7.5vmin, 104px); aspect-ratio: 1;
-  transform: translate(-50%, -50%); border-radius: 50%; background: light-dark(#fffdea, #eff5ff);
-  box-shadow: 0 0 40px 10px light-dark(#fff7c5bf, #e8eaff35), 0 0 130px 45px light-dark(#ffcd895e, #d3ddff11);
-}
-.landscape::after { content: ''; position: absolute; inset: 0; background: url(../assets/wallpapers/landscape.svg) bottom / 100% 52% no-repeat }
 /* Keep the picture itself unchanged below the clock and navigation. */
 .background-photo { display: block; width: 100%; height: 100%; object-fit: cover }
-.custom-background #backdrop::after {
+#backdrop:not(:empty)::after {
   content: ''; position: absolute; inset: 0;
   background: linear-gradient(to bottom, light-dark(#f1f6ffad, #091526a6), light-dark(#f1f6ff8a, #09152687) 33%, transparent 69%);
 }
-.custom-background nav button { color: var(--ink) }
-.custom-background .new-group, .custom-background .group:not(:has([aria-pressed=true])),
-.custom-background .glass, .custom-background .add { background: light-dark(#ffffffe0, #1c2b47eb) }
-.custom-background .glass:hover, .custom-background .new-group:hover, .custom-background .add:hover { background: light-dark(#fff, #344974) }
-.custom-background .group:has([aria-pressed=true]) { background: light-dark(#fff, #40567f); box-shadow: 0 0 0 2px var(--accent) }
-.custom-background #date { color: var(--ink) }
 header, .tools, h1, nav, #group-list, .group, footer, .library-row, .library-row a, .toggle {
   display: flex; align-items: center;
 }
@@ -32,22 +13,27 @@ header { justify-content: space-between; padding: 24px 32px; gap: 12px }
 h1 { gap: 10px; font-size: 20px; font-weight: 690; letter-spacing: -.65px }
 .tools { gap: 10px }
 .glass { background: var(--glass); border: 1px solid var(--line); border-radius: 13px }
-.glass:hover, .group:has([aria-pressed=true]) { background: light-dark(#ffffffd1, #41557d) }
+.glass:is(:hover, :focus-visible) { background: light-dark(#fff, #344974) }
 main { width: min(806px, 100% - 40px); margin: max(0px, 24vh - 134px) auto 0; padding-bottom: 60px }
 #time { text-align: center; margin-bottom: clamp(18px, 20vh - 112px, 75px) }
 #time time { font-size: clamp(68px, 10.6vh, 116px); font-weight: 470; line-height: 1.05; font-variant-numeric: tabular-nums; letter-spacing: -.045em; padding-right: .045em }
-#date { margin-top: 8px; font-size: 17px; font-weight: 480; color: var(--muted); letter-spacing: .05px }
+#date { margin-top: 8px; font-size: 17px; font-weight: 480; letter-spacing: .05px }
 #date::first-letter { text-transform: uppercase }
 #time[hidden] + nav { margin-top: max(32px, 26vh - 86px) }
 nav, #group-list { flex-wrap: wrap; justify-content: center; gap: 6px; min-width: 0 }
 nav { margin-bottom: clamp(14px, 7vh - 32px, 24px) }
-nav button { color: var(--muted); border-radius: 20px; min-height: 35px; max-width: 100%; gap: 7px }
+nav button { border-radius: 20px; min-height: 35px; max-width: 100%; gap: 7px }
 nav svg { width: 16px; height: 16px }
+.group, .new-group { background: var(--glass) }
 .group { border-radius: 24px; min-width: 0; max-width: min(240px, 100%) }
 .group button:first-child { min-width: 0 }
-.group:has([aria-pressed=true]) { box-shadow: 0 1px 5px #0b17450c }
-.group:has([aria-pressed=true]) button { color: var(--ink) }
-.group > button[aria-pressed=true]:hover { background: transparent }
+.group:has([aria-pressed=true]) { background: light-dark(#c3d6ff, #435e90) }
+.group > [aria-pressed=false]:is(:hover, :focus-visible),
+.new-group:is(:hover, :focus-visible) { background: light-dark(#e0eaff, #324972) }
+.group > [aria-pressed=true]:hover { background: transparent }
+.group > [aria-pressed=true]:focus-visible, .group .square:is(:hover, :focus-visible) {
+  background: color-mix(in srgb, var(--accent) 22%, transparent);
+}
 .group:has(.square) button:first-child { padding-right: 6px }
 .group .square { flex: none; width: 32px; min-height: 30px; margin-right: 3px }
 .group .square svg { width: 14px; height: 14px }
@@ -83,12 +69,9 @@ nav svg { width: 16px; height: 16px }
   .add span:not(.compact) { display: none }
   .add .compact { display: inline }
 }
-@media (max-aspect-ratio: 1/1) {
-  #backdrop.landscape::after { background-size: 110vh 52%; background-position: 24% bottom }
-}
 /* Keep the row measurement and drag target stationary as both controls lift. */
-.tile:hover > *, .card:focus-visible, .card:focus-visible + .edit, .add:hover { transform: translateY(-3px) }
-.tile:hover .card, .card:focus-visible, .add:hover {
+.tile:is(:hover, :has(> :focus-visible)) > *, .add:is(:hover, :focus-visible) { transform: translateY(-3px) }
+.tile:is(:hover, :has(> :focus-visible)) .card, .add:is(:hover, :focus-visible) {
   background: light-dark(white, #344974); box-shadow: 0 9px 22px #10264416;
 }
 .tile .edit {
@@ -96,7 +79,7 @@ nav svg { width: 16px; height: 16px }
   opacity: 0; transition: transform var(--lift-time), opacity .22s ease-out, background .15s;
 }
 .edit svg { width: 14px; height: 14px }
-.tile:hover .edit, .tile:focus-within .edit { opacity: 1 }
+.tile:is(:hover, :has(> :focus-visible)) .edit { opacity: 1 }
 @media (hover: none) { .tile .edit { opacity: 1 } }
 .moving { opacity: .5 }
 [data-drop=group] { outline: 2px solid var(--accent) }
@@ -117,9 +100,9 @@ label, legend { display: block; font-size: 14px; font-weight: 530 }
 label + label, #group-field { margin-top: 15px }
 input[type=text], .select-trigger { width: 100%; padding: 10px 12px; margin-top: 6px; font-size: 15px; font-weight: 400; border: 1px solid var(--border); border-radius: 11px; background: var(--paper) }
 input[type=text] { display: block }
-input[type=text]:focus, .select-trigger:is(:focus-visible, [aria-expanded=true]) { outline: 2px solid var(--accent); outline-offset: 0 }
+input[type=text]:is(:hover, :focus), .select-trigger:is(:hover, :focus-visible, [aria-expanded=true]),
+.library-search input:is(:hover, :focus) { background: color-mix(in srgb, var(--accent) 9%, var(--paper)) }
 .select-trigger { display: flex; justify-content: space-between; line-height: 1.4; text-align: start }
-.select-trigger:hover { border-color: var(--accent) }
 .select-trigger span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
 .select-trigger svg { width: 18px; height: 18px; color: var(--muted); transition: transform .16s }
 .select-trigger[aria-expanded=true] svg { transform: rotate(180deg); color: var(--accent) }
@@ -150,20 +133,20 @@ footer { gap: 5px; justify-content: flex-end; margin-top: 24px; flex-wrap: wrap 
 .danger { color: var(--danger) }
 #remove { margin-right: auto }
 .primary.danger { background: #b02637; color: white }
-.primary.danger:hover { background: #98182b }
+.primary.danger:is(:hover, :focus-visible) { background: #98182b }
 fieldset { margin: 0; padding: 0; border: none; min-width: 0 }
 #themes { margin: 10px 0 20px; display: flex; gap: 4px; background: var(--wash); padding: 4px; border-radius: 13px }
 #themes label { position: relative; flex: 1; display: grid; place-items: center; min-width: 0; overflow-wrap: anywhere; text-align: center; margin: 0; padding: 8px 0; cursor: pointer; border-radius: 10px }
 #themes input { position: absolute; opacity: 0 }
 #themes label:has(:checked) { background: var(--paper); box-shadow: 0 2px 6px #0114351a }
-#themes label:has(:focus-visible) { outline: 2px solid var(--accent) }
+#themes label:is(:hover, :has(:focus-visible)), .toggle:is(:hover, :has(:focus-visible)) { color: var(--accent) }
 .toggle { justify-content: space-between; cursor: pointer; gap: 12px }
 #clock {
   appearance: none; flex: none; display: grid; place-items: center;
   width: 18px; height: 18px; margin: 3px; padding: 0;
   border: 1.5px solid var(--muted); border-radius: 5px; background: transparent;
 }
-.toggle:hover #clock, #clock:checked { border-color: var(--accent) }
+.toggle:is(:hover, :has(:focus-visible)) #clock, #clock:checked { border-color: var(--accent) }
 #clock:checked { background: var(--accent); color: var(--paper) }
 #clock:checked::after {
   content: ''; width: 9px; height: 4px;
@@ -177,7 +160,7 @@ fieldset { margin: 0; padding: 0; border: none; min-width: 0 }
 .background-field { margin-bottom: 20px }
 .background-heading { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: -4px }
 .background-heading, .library-switch, .disconnect { min-width: 0; overflow-wrap: anywhere }
-.background-field h3 { margin: 0; font-size: 14px; font-weight: 530 }
+.background-field h3, #transfer h3 { margin: 0; font-size: 14px; font-weight: 530 }
 #reset-background, #inherit-background { min-height: 30px; color: var(--accent); font-size: 13px; padding: 0 6px; gap: 5px; margin-right: -6px }
 #reset-background:disabled { color: var(--muted); cursor: default; background: none }
 #reset-background svg, #inherit-background svg { width: 16px; height: 16px }
@@ -189,7 +172,8 @@ fieldset { margin: 0; padding: 0; border: none; min-width: 0 }
 }
 #inherit-background { padding: 0 10px; margin: 0; border: 1px solid var(--border); border-radius: 9px }
 #inherit-background[aria-pressed=false] svg { display: none }
-#inherit-background[aria-pressed=true] { background: var(--wash); border-color: var(--accent) }
+#inherit-background[aria-pressed=true] { background: var(--wash) }
+#inherit-background:is(:hover, :focus-visible) { background: color-mix(in srgb, var(--accent) 15%, var(--paper)) }
 #background-override { font-size: 13px; margin: 6px 0 12px }
 #name:disabled { background: var(--wash); color: var(--muted) }
 .wallpapers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 9px }
@@ -198,9 +182,7 @@ fieldset { margin: 0; padding: 0; border: none; min-width: 0 }
   background: var(--wash); border-radius: 10px; box-shadow: 0 1px 3px #09152613;
 }
 .wallpaper img { width: 100%; height: 100%; display: block; object-fit: cover }
-.wallpaper:hover { box-shadow: 0 0 0 2px var(--paper), 0 0 0 3px var(--border) }
-.wallpaper[aria-pressed=true] { box-shadow: 0 0 0 2px var(--paper), 0 0 0 4px var(--accent) }
-.wallpaper:focus-visible { outline-offset: 2px }
+.wallpaper:is(:hover, :focus-visible) { filter: brightness(1.16); transform: translateY(-2px) }
 .wallpaper > svg {
   display: none; position: absolute; bottom: 5px; left: 5px; padding: 3px; width: 21px; height: 21px;
   stroke-width: 3; border-radius: 50%; color: white; background: #3355bc; box-shadow: 0 0 0 1.5px white;
@@ -212,27 +194,36 @@ fieldset { margin: 0; padding: 0; border: none; min-width: 0 }
   position: absolute; top: 4px; right: 4px; width: 23px; min-height: 23px; border-radius: 50%;
   background: #0a1533b8; color: white;
 }
-.uploaded-wallpaper .square:hover { background: #b02637 }
+.uploaded-wallpaper .square:is(:hover, :focus-visible) { background: #b02637 }
 .uploaded-wallpaper .square svg { width: 15px; height: 15px; stroke-width: 2.2 }
 #remove-background img { display: block; width: 100%; height: 136px; object-fit: contain; margin-bottom: 14px; border-radius: 12px; background: var(--wash) }
 #remove-background p { font-size: 14px }
 .upload, .disconnect { width: 100%; line-height: 1.3; padding: 9px 10px }
 .upload { margin-top: 15px; min-height: 42px; color: var(--accent); background: var(--wash); border: 1px solid var(--border) }
-.upload:hover { background: color-mix(in srgb, var(--accent) 12%, var(--paper)); border-color: var(--accent) }
+.upload:is(:hover, :focus-visible) { background: color-mix(in srgb, var(--accent) 12%, var(--paper)) }
 .image-error { color: var(--danger); font-size: 13px; margin-top: 8px }
+#transfer { border-top: 1px solid var(--border); margin-top: 20px; padding-top: 16px }
+#transfer p { font-size: 13px; margin-top: 6px; overflow-wrap: anywhere }
+#transfer div { display: flex; gap: 10px; margin-top: 12px }
+#transfer button, #new-folder { color: var(--accent); background: var(--wash) }
+#transfer button { flex: 1; padding: 8px; min-width: 0; overflow-wrap: anywhere }
+#transfer button:is(:hover, :focus-visible), #new-folder:is(:hover, :focus-visible) {
+  background: color-mix(in srgb, var(--accent) 13%, var(--paper));
+}
+#transfer-status.error { color: var(--danger) }
 #developer {
   display: flex; align-items: center; justify-content: center; gap: 5px; padding: 16px 0 2px;
   margin-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px;
 }
 #developer strong { color: var(--accent); font-weight: 600 }
-#developer:hover strong { text-decoration: underline }
+#developer:is(:hover, :focus-visible) strong { text-decoration: underline }
 #developer svg { width: 14px; height: 14px }
 .disconnect {
   color: var(--danger); min-height: 44px; margin-top: 21px;
   background: light-dark(#fff1f2, #502938); border: 1px solid light-dark(#f5bcc2, #924657);
 }
 .disconnect:not([hidden]) + .disconnect { margin-top: 10px }
-.disconnect:hover { background: light-dark(#ffe1e5, #6d3042); border-color: var(--danger) }
+.disconnect:is(:hover, :focus-visible) { background: light-dark(#ffe1e5, #6d3042) }
 @media (max-width: 395px) {
   #reset-background { font-size: 12px }
   .wallpaper { aspect-ratio: 3 / 2 }
@@ -260,15 +251,14 @@ fieldset { margin: 0; padding: 0; border: none; min-width: 0 }
 .library-switch button { min-width: 0; flex: 1 1 auto; padding: 0 8px; color: var(--muted); border-radius: 11px }
 @media (max-width: 395px) { .library-switch svg { display: none } }
 .library-switch [aria-pressed=true] { color: var(--accent); background: var(--paper); box-shadow: 0 1px 5px #0114351a }
-.library-switch button:focus-visible { outline-width: 2px; outline-offset: -2px }
+.library-switch button:is(:hover, :focus-visible) { background: color-mix(in srgb, var(--accent) 14%, var(--paper)) }
 .library-search { display: flex; align-items: center; margin: 0 20px 14px; position: relative }
 .library-search svg { position: absolute; left: 12px; color: var(--muted); pointer-events: none }
 .library-search input {
   width: 100%; padding: 10px 12px 10px 39px; border: 1px solid var(--border); border-radius: 12px;
-  background: var(--paper); font-weight: 400; outline-offset: 0; accent-color: var(--accent);
+  background: var(--paper); font-weight: 400; accent-color: var(--accent);
 }
 .library-search input::placeholder { color: var(--muted) }
-.library-search input:focus { outline: 2px solid var(--accent); border-color: transparent }
 #library-content {
   flex: 1; border-top: 1px solid var(--wash); overflow-y: auto; overscroll-behavior: contain;
   padding: 0 12px 20px; scrollbar-width: thin; scrollbar-color: var(--border) transparent;
@@ -288,31 +278,45 @@ fieldset { margin: 0; padding: 0; border: none; min-width: 0 }
   background: var(--paper); font-size: 14px; font-weight: 620; color: var(--muted);
 }
 summary {
-  display: flex; align-items: center; gap: 9px; padding: 11px; border-radius: 10px;
+  display: flex; align-items: center; min-height: 42px; padding-left: 8px; border-radius: 10px;
   font-weight: 560; overflow-wrap: anywhere; list-style: none;
 }
-summary svg { color: var(--accent) }
-summary::after {
+summary > svg { color: var(--accent); margin-right: 9px }
+summary > span { flex: 1; min-width: 0; margin-right: 4px }
+summary::before {
   content: ''; flex: none; width: 7px; height: 7px; border: solid var(--muted);
-  border-width: 0 1.6px 1.6px 0; transform: rotate(-45deg); margin: 0 9px 0 auto;
+  border-width: 0 1.6px 1.6px 0; transform: rotate(-45deg); margin-right: 12px;
 }
-details[open] > summary::after { transform: rotate(45deg) }
-details > :is(details, .library-row) { margin-left: 14px }
+details[open] > summary::before { transform: rotate(45deg) translateY(-2px) }
+summary button { flex: none }
+[data-bookmark] { position: relative; margin-inline-start: var(--indent); user-select: none }
+[data-bookmark] img { -webkit-user-drag: none }
+.bookmark-moving { opacity: .48 }
+summary[data-bookmark-drop=inside] {
+  background: color-mix(in srgb, var(--accent) 17%, var(--paper)); outline: 2px solid var(--accent); outline-offset: -2px;
+}
+[data-bookmark-drop=before]::after, .library-row[data-bookmark-drop=after]::after,
+details:has(> summary[data-bookmark-drop=after])::after {
+  content: ''; display: block; height: 0; border-top: 3px solid var(--accent); border-radius: 3px; pointer-events: none;
+}
+[data-bookmark-drop=before]::after, .library-row[data-bookmark-drop=after]::after { position: absolute; inset: -1.5px 0 auto }
+.library-row[data-bookmark-drop=after]::after { top: auto; bottom: -1.5px }
+details:has(> summary[data-bookmark-drop=after])::after { margin: -1.5px 0 -1.5px var(--indent) }
 .library-row { border-radius: 10px }
 .library-row a { padding: 8px 5px 8px 11px; gap: 11px; min-width: 0; flex: 1; min-height: 42px; border-radius: 9px }
 .library-row :is(img, button, time) { flex: none }
-.library-row button { color: var(--muted) }
-.library-row button:hover { color: var(--accent) }
-.library-row .remove-row:hover, .library-row .remove-row:focus-visible { color: var(--danger); background: color-mix(in srgb, var(--danger) 10%, transparent) }
+:is(.library-row, summary) button { color: var(--muted) }
+:is(.library-row, summary) button:is(:hover, :focus-visible) { color: var(--accent) }
+:is(.library-row, summary) .remove-row:is(:hover, :focus-visible) { color: var(--danger); background: color-mix(in srgb, var(--danger) 10%, transparent) }
 .library-footer { padding: 13px 20px 16px; border-top: 1px solid var(--wash) }
-#clear-history { width: 100%; border: 1px solid var(--border); min-height: 41px }
-#clear-history:hover { border-color: var(--danger) }
+.library-footer button { width: 100%; border: 1px solid var(--border); min-height: 41px }
+#clear-history:is(:hover, :focus-visible) { background: color-mix(in srgb, var(--danger) 10%, transparent) }
 #library-confirm h2 { margin-bottom: 15px }
 #library-target {
   margin: 0 0 14px; background: var(--wash); padding: 12px 14px; border-radius: 12px;
   overflow-wrap: anywhere; max-height: 26vh; overflow-y: auto;
 }
-#library-target span { display: block; margin-top: 4px; color: var(--muted); font-size: 13px }
+#library-target span:not(:empty) { display: block; margin-top: 4px; color: var(--muted); font-size: 13px }
 #library-target strong { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden }
 .row-text { min-width: 0; flex: 1; font-size: 14px; font-weight: 500 }
 .row-text > * { display: block }

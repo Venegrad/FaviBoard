@@ -99,7 +99,7 @@
     "message": "Mostra ora e data"
   },
   "consentText": {
-    "message": "Consenti a FaviBoard di mostrare i preferiti di Chrome e di cercare al loro interno. Verranno eliminati solo dopo la tua conferma."
+    "message": "Consenti a FaviBoard di mostrare, cercare e organizzare i preferiti di Chrome. L’eliminazione di preferiti e cartelle richiede la tua conferma."
   },
   "allow": {
     "message": "Consenti accesso"
@@ -292,5 +292,47 @@
   },
   "createdBy": {
     "message": "Sviluppato da"
+  },
+  "newFolder": {
+    "message": "Nuova cartella"
+  },
+  "parentFolder": {
+    "message": "Crea in"
+  },
+  "newSubfolder": {
+    "message": "Nuova cartella in «$1»"
+  },
+  "removeFolder": {
+    "message": "Elimina la cartella «$1»"
+  },
+  "confirmFolder": {
+    "message": "Eliminare questa cartella?"
+  },
+  "deleteFolderInfo": {
+    "message": "Chrome eliminerà la cartella con tutti i preferiti e le sottocartelle al suo interno. I collegamenti di FaviBoard resteranno invariati."
+  },
+  "myLinks": {
+    "message": "I miei link"
+  },
+  "transferInfo": {
+    "message": "Usa le funzioni di importazione ed esportazione per trasferire i tuoi gruppi di link da un dispositivo all’altro."
+  },
+  "exportLinks": {
+    "message": "Esporta"
+  },
+  "importLinks": {
+    "message": "Importa"
+  },
+  "exportFailed": {
+    "message": "Impossibile creare il file JSON."
+  },
+  "invalidFile": {
+    "message": "Scegli un file JSON valido esportato da FaviBoard."
+  },
+  "imported": {
+    "message": "Importazione completata."
+  },
+  "folders": {
+    "message": "Cartelle"
   }
 }

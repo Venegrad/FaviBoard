@@ -99,7 +99,7 @@
     "message": "Показувати годинник і дату"
   },
   "consentText": {
-    "message": "Дозвольте FaviBoard показувати закладки Chrome і шукати в них. Закладку можна видалити лише після вашого підтвердження."
+    "message": "Дозвольте FaviBoard показувати, шукати й упорядковувати закладки Chrome. Видалення закладок і папок потребує вашого підтвердження."
   },
   "allow": {
     "message": "Надати доступ"
@@ -292,5 +292,47 @@
   },
   "createdBy": {
     "message": "Розробник"
+  },
+  "newFolder": {
+    "message": "Нова папка"
+  },
+  "parentFolder": {
+    "message": "Створити в папці"
+  },
+  "newSubfolder": {
+    "message": "Створити папку в «$1»"
+  },
+  "removeFolder": {
+    "message": "Видалити папку «$1»"
+  },
+  "confirmFolder": {
+    "message": "Видалити папку?"
+  },
+  "deleteFolderInfo": {
+    "message": "Chrome видалить цю папку разом з усіма вкладеними папками й закладками. Посилання на панелі FaviBoard збережуться."
+  },
+  "myLinks": {
+    "message": "Мої посилання"
+  },
+  "transferInfo": {
+    "message": "Використовуйте імпорт та експорт для перенесення ваших груп посилань між пристроями."
+  },
+  "exportLinks": {
+    "message": "Експорт"
+  },
+  "importLinks": {
+    "message": "Імпорт"
+  },
+  "exportFailed": {
+    "message": "Не вдалося створити файл JSON."
+  },
+  "invalidFile": {
+    "message": "Виберіть дійсний JSON-файл, експортований із FaviBoard."
+  },
+  "imported": {
+    "message": "Імпорт завершено."
+  },
+  "folders": {
+    "message": "Папки"
   }
 }

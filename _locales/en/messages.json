@@ -99,7 +99,7 @@
     "message": "Show clock and date"
   },
   "consentText": {
-    "message": "Allow FaviBoard to show and search your Chrome bookmarks. Bookmarks are only deleted after you confirm."
+    "message": "Allow FaviBoard to show, search and organize your Chrome bookmarks. Deleting bookmarks or folders requires your confirmation."
   },
   "allow": {
     "message": "Allow access"
@@ -292,5 +292,47 @@
   },
   "createdBy": {
     "message": "Created by"
+  },
+  "newFolder": {
+    "message": "New folder"
+  },
+  "parentFolder": {
+    "message": "Create in"
+  },
+  "newSubfolder": {
+    "message": "New folder in “$1”"
+  },
+  "removeFolder": {
+    "message": "Delete folder “$1”"
+  },
+  "confirmFolder": {
+    "message": "Delete this folder?"
+  },
+  "deleteFolderInfo": {
+    "message": "Chrome will delete this folder and all bookmarks and subfolders inside it. Your FaviBoard shortcuts will stay in place."
+  },
+  "myLinks": {
+    "message": "My links"
+  },
+  "transferInfo": {
+    "message": "Use import and export to transfer your link groups between devices."
+  },
+  "exportLinks": {
+    "message": "Export"
+  },
+  "importLinks": {
+    "message": "Import"
+  },
+  "exportFailed": {
+    "message": "Could not create the JSON file."
+  },
+  "invalidFile": {
+    "message": "Choose a valid JSON file exported from FaviBoard."
+  },
+  "imported": {
+    "message": "Import complete."
+  },
+  "folders": {
+    "message": "Folders"
   }
 }

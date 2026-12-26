@@ -99,7 +99,7 @@
     "message": "Pokaż zegar i datę"
   },
   "consentText": {
-    "message": "Zezwól FaviBoard na wyświetlanie i przeszukiwanie zakładek Chrome. Zakładki są usuwane dopiero po potwierdzeniu."
+    "message": "Zezwól FaviBoard na wyświetlanie, wyszukiwanie i porządkowanie zakładek Chrome. Usuwanie zakładek i folderów wymaga potwierdzenia."
   },
   "allow": {
     "message": "Zezwól na dostęp"
@@ -292,5 +292,47 @@
   },
   "createdBy": {
     "message": "Autor"
+  },
+  "newFolder": {
+    "message": "Nowy folder"
+  },
+  "parentFolder": {
+    "message": "Utwórz w folderze"
+  },
+  "newSubfolder": {
+    "message": "Nowy folder w „$1”"
+  },
+  "removeFolder": {
+    "message": "Usuń folder „$1”"
+  },
+  "confirmFolder": {
+    "message": "Usunąć ten folder?"
+  },
+  "deleteFolderInfo": {
+    "message": "Chrome usunie ten folder wraz ze wszystkimi zakładkami i podfolderami. Skróty w FaviBoard pozostaną na miejscu."
+  },
+  "myLinks": {
+    "message": "Moje linki"
+  },
+  "transferInfo": {
+    "message": "Korzystaj z importu i eksportu, aby przenosić swoje grupy linków między urządzeniami."
+  },
+  "exportLinks": {
+    "message": "Eksportuj"
+  },
+  "importLinks": {
+    "message": "Importuj"
+  },
+  "exportFailed": {
+    "message": "Nie udało się utworzyć pliku JSON."
+  },
+  "invalidFile": {
+    "message": "Wybierz prawidłowy plik JSON wyeksportowany z FaviBoard."
+  },
+  "imported": {
+    "message": "Import zakończony."
+  },
+  "folders": {
+    "message": "Foldery"
   }
 }

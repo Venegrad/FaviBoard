@@ -99,7 +99,7 @@
     "message": "Hiện đồng hồ và ngày tháng"
   },
   "consentText": {
-    "message": "Cho phép FaviBoard hiển thị và tìm kiếm trong dấu trang Chrome của bạn. Dấu trang chỉ bị xóa sau khi bạn xác nhận."
+    "message": "Cho phép FaviBoard hiển thị, tìm kiếm và sắp xếp dấu trang Chrome. Bạn cần xác nhận khi xóa dấu trang hoặc thư mục."
   },
   "allow": {
     "message": "Cho phép truy cập"
@@ -292,5 +292,47 @@
   },
   "createdBy": {
     "message": "Nhà phát triển"
+  },
+  "newFolder": {
+    "message": "Thư mục mới"
+  },
+  "parentFolder": {
+    "message": "Tạo trong"
+  },
+  "newSubfolder": {
+    "message": "Thư mục mới trong “$1”"
+  },
+  "removeFolder": {
+    "message": "Xóa thư mục “$1”"
+  },
+  "confirmFolder": {
+    "message": "Xóa thư mục này?"
+  },
+  "deleteFolderInfo": {
+    "message": "Chrome sẽ xóa thư mục này cùng tất cả dấu trang và thư mục con bên trong. Các lối tắt trên FaviBoard vẫn được giữ lại."
+  },
+  "myLinks": {
+    "message": "Liên kết của tôi"
+  },
+  "transferInfo": {
+    "message": "Dùng tính năng nhập và xuất để chuyển các nhóm liên kết của bạn giữa các thiết bị."
+  },
+  "exportLinks": {
+    "message": "Xuất"
+  },
+  "importLinks": {
+    "message": "Nhập"
+  },
+  "exportFailed": {
+    "message": "Không thể tạo tệp JSON."
+  },
+  "invalidFile": {
+    "message": "Chọn một tệp JSON hợp lệ đã xuất từ FaviBoard."
+  },
+  "imported": {
+    "message": "Đã nhập xong."
+  },
+  "folders": {
+    "message": "Thư mục"
   }
 }

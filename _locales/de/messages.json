@@ -99,7 +99,7 @@
     "message": "Uhrzeit und Datum anzeigen"
   },
   "consentText": {
-    "message": "Erlaube FaviBoard, deine Chrome-Lesezeichen anzuzeigen und zu durchsuchen. Lesezeichen werden nur nach deiner Bestätigung gelöscht."
+    "message": "Erlaube FaviBoard, deine Chrome-Lesezeichen anzuzeigen, zu durchsuchen und zu organisieren. Das Löschen von Lesezeichen und Ordnern musst du bestätigen."
   },
   "allow": {
     "message": "Zugriff erlauben"
@@ -292,5 +292,47 @@
   },
   "createdBy": {
     "message": "Entwickelt von"
+  },
+  "newFolder": {
+    "message": "Neuer Ordner"
+  },
+  "parentFolder": {
+    "message": "Erstellen in"
+  },
+  "newSubfolder": {
+    "message": "Neuer Ordner in „$1“"
+  },
+  "removeFolder": {
+    "message": "Ordner „$1“ löschen"
+  },
+  "confirmFolder": {
+    "message": "Diesen Ordner löschen?"
+  },
+  "deleteFolderInfo": {
+    "message": "Chrome löscht diesen Ordner mit allen Lesezeichen und Unterordnern. Deine Verknüpfungen in FaviBoard bleiben erhalten."
+  },
+  "myLinks": {
+    "message": "Meine Links"
+  },
+  "transferInfo": {
+    "message": "Nutze den Import und Export, um deine Linkgruppen zwischen Geräten zu übertragen."
+  },
+  "exportLinks": {
+    "message": "Exportieren"
+  },
+  "importLinks": {
+    "message": "Importieren"
+  },
+  "exportFailed": {
+    "message": "Die JSON-Datei konnte nicht erstellt werden."
+  },
+  "invalidFile": {
+    "message": "Wähle eine gültige, aus FaviBoard exportierte JSON-Datei."
+  },
+  "imported": {
+    "message": "Import abgeschlossen."
+  },
+  "folders": {
+    "message": "Ordner"
   }
 }

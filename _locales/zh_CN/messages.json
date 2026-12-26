@@ -99,7 +99,7 @@
     "message": "显示时钟和日期"
   },
   "consentText": {
-    "message": "允许 FaviBoard 显示和搜索您的 Chrome 书签。只有在您确认后才会删除书签。"
+    "message": "允许 FaviBoard 显示、搜索和整理 Chrome 书签。删除书签或文件夹需要您确认。"
   },
   "allow": {
     "message": "允许访问"
@@ -292,5 +292,47 @@
   },
   "createdBy": {
     "message": "开发者"
+  },
+  "newFolder": {
+    "message": "新建文件夹"
+  },
+  "parentFolder": {
+    "message": "创建位置"
+  },
+  "newSubfolder": {
+    "message": "在“$1”中新建文件夹"
+  },
+  "removeFolder": {
+    "message": "删除文件夹“$1”"
+  },
+  "confirmFolder": {
+    "message": "删除此文件夹？"
+  },
+  "deleteFolderInfo": {
+    "message": "Chrome 将删除此文件夹及其中的所有书签和子文件夹。您的 FaviBoard 快捷方式将会保留。"
+  },
+  "myLinks": {
+    "message": "我的链接"
+  },
+  "transferInfo": {
+    "message": "使用导入和导出功能，在不同设备之间转移您的链接分组。"
+  },
+  "exportLinks": {
+    "message": "导出"
+  },
+  "importLinks": {
+    "message": "导入"
+  },
+  "exportFailed": {
+    "message": "无法创建 JSON 文件。"
+  },
+  "invalidFile": {
+    "message": "请选择从 FaviBoard 导出的有效 JSON 文件。"
+  },
+  "imported": {
+    "message": "导入完成。"
+  },
+  "folders": {
+    "message": "文件夹"
   }
 }

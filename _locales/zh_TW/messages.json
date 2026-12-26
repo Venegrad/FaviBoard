@@ -99,7 +99,7 @@
     "message": "顯示時鐘和日期"
   },
   "consentText": {
-    "message": "允許 FaviBoard 顯示及搜尋您的 Chrome 書籤。只有在您確認後才會刪除書籤。"
+    "message": "允許 FaviBoard 顯示、搜尋及整理 Chrome 書籤。刪除書籤或資料夾前需要您確認。"
   },
   "allow": {
     "message": "允許存取"
@@ -292,5 +292,47 @@
   },
   "createdBy": {
     "message": "開發人員"
+  },
+  "newFolder": {
+    "message": "新增資料夾"
+  },
+  "parentFolder": {
+    "message": "建立位置"
+  },
+  "newSubfolder": {
+    "message": "在「$1」中新增資料夾"
+  },
+  "removeFolder": {
+    "message": "刪除資料夾「$1」"
+  },
+  "confirmFolder": {
+    "message": "要刪除這個資料夾嗎？"
+  },
+  "deleteFolderInfo": {
+    "message": "Chrome 會刪除這個資料夾及其中的所有書籤和子資料夾。您的 FaviBoard 捷徑會保留。"
+  },
+  "myLinks": {
+    "message": "我的連結"
+  },
+  "transferInfo": {
+    "message": "使用匯入與匯出功能，在不同裝置間移轉您的連結群組。"
+  },
+  "exportLinks": {
+    "message": "匯出"
+  },
+  "importLinks": {
+    "message": "匯入"
+  },
+  "exportFailed": {
+    "message": "無法建立 JSON 檔案。"
+  },
+  "invalidFile": {
+    "message": "請選擇從 FaviBoard 匯出的有效 JSON 檔案。"
+  },
+  "imported": {
+    "message": "匯入完成。"
+  },
+  "folders": {
+    "message": "資料夾"
   }
 }

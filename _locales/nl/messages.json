@@ -99,7 +99,7 @@
     "message": "Klok en datum tonen"
   },
   "consentText": {
-    "message": "Geef FaviBoard toestemming om je Chrome-bladwijzers te tonen en te doorzoeken. Ze worden alleen na je bevestiging verwijderd."
+    "message": "Geef FaviBoard toestemming om je Chrome-bladwijzers weer te geven, te doorzoeken en te ordenen. Je moet het verwijderen van bladwijzers en mappen bevestigen."
   },
   "allow": {
     "message": "Toegang toestaan"
@@ -292,5 +292,47 @@
   },
   "createdBy": {
     "message": "Gemaakt door"
+  },
+  "newFolder": {
+    "message": "Nieuwe map"
+  },
+  "parentFolder": {
+    "message": "Maken in"
+  },
+  "newSubfolder": {
+    "message": "Nieuwe map in ‘$1’"
+  },
+  "removeFolder": {
+    "message": "Map ‘$1’ verwijderen"
+  },
+  "confirmFolder": {
+    "message": "Deze map verwijderen?"
+  },
+  "deleteFolderInfo": {
+    "message": "Chrome verwijdert de map met alle bladwijzers en submappen erin. Je FaviBoard-snelkoppelingen blijven staan."
+  },
+  "myLinks": {
+    "message": "Mijn links"
+  },
+  "transferInfo": {
+    "message": "Gebruik de import- en exportfuncties om je groepen met links van het ene apparaat naar het andere over te zetten."
+  },
+  "exportLinks": {
+    "message": "Exporteren"
+  },
+  "importLinks": {
+    "message": "Importeren"
+  },
+  "exportFailed": {
+    "message": "Kan het JSON-bestand niet maken."
+  },
+  "invalidFile": {
+    "message": "Kies een geldig JSON-bestand dat uit FaviBoard is geëxporteerd."
+  },
+  "imported": {
+    "message": "Import voltooid."
+  },
+  "folders": {
+    "message": "Mappen"
   }
 }

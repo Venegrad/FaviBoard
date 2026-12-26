@@ -99,7 +99,7 @@
     "message": "Afficher l’heure et la date"
   },
   "consentText": {
-    "message": "Autorisez FaviBoard à afficher vos favoris Chrome et à y effectuer des recherches. Toute suppression exige votre confirmation."
+    "message": "Autorisez FaviBoard à afficher, rechercher et organiser vos favoris Chrome. La suppression de favoris et de dossiers nécessite votre confirmation."
   },
   "allow": {
     "message": "Autoriser l’accès"
@@ -292,5 +292,47 @@
   },
   "createdBy": {
     "message": "Créé par"
+  },
+  "newFolder": {
+    "message": "Nouveau dossier"
+  },
+  "parentFolder": {
+    "message": "Créer dans"
+  },
+  "newSubfolder": {
+    "message": "Nouveau dossier dans « $1 »"
+  },
+  "removeFolder": {
+    "message": "Supprimer le dossier « $1 »"
+  },
+  "confirmFolder": {
+    "message": "Supprimer ce dossier ?"
+  },
+  "deleteFolderInfo": {
+    "message": "Chrome supprimera ce dossier ainsi que tous les favoris et sous-dossiers qu’il contient. Vos raccourcis FaviBoard seront conservés."
+  },
+  "myLinks": {
+    "message": "Mes liens"
+  },
+  "transferInfo": {
+    "message": "Utilisez l’importation et l’exportation pour transférer vos groupes de liens d’un appareil à l’autre."
+  },
+  "exportLinks": {
+    "message": "Exporter"
+  },
+  "importLinks": {
+    "message": "Importer"
+  },
+  "exportFailed": {
+    "message": "Impossible de créer le fichier JSON."
+  },
+  "invalidFile": {
+    "message": "Choisissez un fichier JSON valide exporté depuis FaviBoard."
+  },
+  "imported": {
+    "message": "Importation terminée."
+  },
+  "folders": {
+    "message": "Dossiers"
   }
 }

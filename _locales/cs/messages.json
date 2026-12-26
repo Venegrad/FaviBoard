@@ -99,7 +99,7 @@
     "message": "Zobrazit hodiny a datum"
   },
   "consentText": {
-    "message": "Povolte FaviBoardu zobrazovat a prohledávat záložky v Chromu. Záložky se smažou až po vašem potvrzení."
+    "message": "Povolte FaviBoardu zobrazovat, vyhledávat a uspořádávat záložky Chromu. Smazání záložek a složek vyžaduje vaše potvrzení."
   },
   "allow": {
     "message": "Povolit přístup"
@@ -292,5 +292,47 @@
   },
   "createdBy": {
     "message": "Autor"
+  },
+  "newFolder": {
+    "message": "Nová složka"
+  },
+  "parentFolder": {
+    "message": "Vytvořit ve složce"
+  },
+  "newSubfolder": {
+    "message": "Nová složka ve složce „$1“"
+  },
+  "removeFolder": {
+    "message": "Smazat složku „$1“"
+  },
+  "confirmFolder": {
+    "message": "Smazat tuto složku?"
+  },
+  "deleteFolderInfo": {
+    "message": "Chrome smaže tuto složku včetně všech záložek a podsložek. Zástupci ve FaviBoardu zůstanou zachováni."
+  },
+  "myLinks": {
+    "message": "Moje odkazy"
+  },
+  "transferInfo": {
+    "message": "Pomocí importu a exportu můžete přenášet své skupiny odkazů mezi zařízeními."
+  },
+  "exportLinks": {
+    "message": "Exportovat"
+  },
+  "importLinks": {
+    "message": "Importovat"
+  },
+  "exportFailed": {
+    "message": "Soubor JSON se nepodařilo vytvořit."
+  },
+  "invalidFile": {
+    "message": "Vyberte platný soubor JSON exportovaný z FaviBoardu."
+  },
+  "imported": {
+    "message": "Import dokončen."
+  },
+  "folders": {
+    "message": "Složky"
   }
 }

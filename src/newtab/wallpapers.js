@@ -1,7 +1,7 @@
 import { $, t, button, element, icon } from '../shared/common.js';
 
-const presets = ['orbit', 'citadel', 'sanctuary', 'coast', 'peaks', 'dunes', 'lanterns', 'blossoms', 'silk'];
-const original = 'landscape';
+export const defaultWallpaper = 'orbit';
+export const presets = [defaultWallpaper, 'citadel', 'sanctuary', 'coast', 'peaks', 'dunes', 'lanterns', 'blossoms', 'silk'];
 
 // Read the selection and change the gallery in the same transaction across tabs.
 // Version 0.3 stored a single WebP under "background". Keep that blob in place.
@@ -19,9 +19,11 @@ function imageStore(mode, operation) {
       let result;
       gallery.onsuccess = () => {
         const state = gallery.result ?? {
-          selected: legacy.result ?? original,
+          selected: legacy.result ?? defaultWallpaper,
           uploads: legacy.result ? [legacy.result] : []
         };
+        // Older profiles may still point to the retired SVG after a reset.
+        if (state.selected === 'landscape') state.selected = defaultWallpaper;
         try {
           result = operation(images, state);
           if (mode === 'readwrite') images.put(state, 'gallery');
@@ -49,10 +51,13 @@ function encode(bitmap, maxSize, quality) {
   return canvas.convertToBlob({ type: 'image/webp', quality });
 }
 
-async function prepareImage(file) {
+// An imported display copy is already WebP. Decode it to validate the image
+// and rebuild the thumbnail, but avoid recompressing the same picture.
+export async function prepareImage(file, imported = false) {
   const bitmap = await createImageBitmap(file);
   try {
-    const photo = await encode(bitmap, 2048, 0.86);
+    const keep = imported && Math.max(bitmap.width, bitmap.height) <= 2048;
+    const photo = keep ? file : await encode(bitmap, 2048, 0.86);
     const thumbnail = await encode(bitmap, 320, 0.86);
     return { photo, thumbnail };
   } finally {
@@ -73,6 +78,43 @@ function readImage(images, id, prefix) {
     }
   };
   return photo;
+}
+
+export function readGallery() {
+  return imageStore('readonly', (images, state) => ({
+    selected: state.selected,
+    uploads: state.uploads.map(id => ({ id, photo: readImage(images, id, 'display:') }))
+  }));
+}
+
+// Only add new keys. If the board exceeds Chrome's quota, roll back just
+// those keys without replacing edits made by another tab in the meantime.
+export async function importGallery(previous, additions, selected, saveBoard) {
+  if (!additions.length && selected === previous.selected) return saveBoard();
+  await imageStore('readwrite', (images, state) => {
+    if (state.selected !== previous.selected || state.uploads.length !== previous.uploads.length ||
+        previous.uploads.some(({ id }, i) => state.uploads[i] !== id)) throw new Error('Gallery changed');
+    for (const { id, photo, thumbnail } of additions) {
+      images.add(photo, 'display:' + id);
+      images.add(thumbnail, 'thumb:' + id);
+      state.uploads.push(id);
+    }
+    state.selected = selected;
+  });
+  try {
+    await saveBoard();
+  } catch (error) {
+    const added = new Set(additions.map(item => item.id));
+    await imageStore('readwrite', (images, state) => {
+      state.uploads = state.uploads.filter(id => !added.has(id));
+      for (const id of added) {
+        images.delete('display:' + id);
+        images.delete('thumb:' + id);
+      }
+      if (state.selected === selected || added.has(state.selected)) state.selected = previous.selected;
+    });
+    throw error;
+  }
 }
 
 async function cacheLegacy(id, layer, blob) {
@@ -218,9 +260,7 @@ export function setupBackground(onRemoved) {
 
   async function show(id, photo, revision) {
     if (current === id) return;
-    const isDefault = id === original;
     let layer = recent.get(id);
-    if (!layer && isDefault) layer = element('div', 'sun');
     if (!layer) {
       layer = new Image();
       layer.alt = '';
@@ -244,8 +284,6 @@ export function setupBackground(onRemoved) {
       }
     }
     backdrop.replaceChildren(layer);
-    backdrop.classList.toggle('landscape', isDefault);
-    document.body.classList.toggle('custom-background', !isDefault);
     current = id;
     recent.delete(id);
     recent.set(id, layer);
@@ -267,7 +305,7 @@ export function setupBackground(onRemoved) {
       });
       if (revision !== generation) return;
       for (const id of recent.keys()) {
-        if (id !== original && !presets.includes(id) && !state.uploads.includes(id)) forget(id);
+        if (!presets.includes(id) && !state.uploads.includes(id)) forget(id);
       }
       if (items && picker.visible) {
         picker.showUploads(items);
@@ -275,7 +313,7 @@ export function setupBackground(onRemoved) {
           chooseGroup(presets.includes(draft) || state.uploads.includes(draft) ? draft : undefined);
         } else {
           general.mark(state.selected);
-          reset.disabled = state.selected === original;
+          reset.disabled = state.selected === defaultWallpaper;
           $('#background-override').hidden = !hasOverride;
         }
       }
@@ -301,7 +339,7 @@ export function setupBackground(onRemoved) {
 
   function select(id) {
     change((images, state) => {
-      if (id === original || presets.includes(id) || state.uploads.includes(id)) state.selected = id;
+      if (presets.includes(id) || state.uploads.includes(id)) state.selected = id;
     });
   }
 
@@ -351,7 +389,7 @@ export function setupBackground(onRemoved) {
     editorSession++;
     $('#save').disabled = false;
   });
-  reset.onclick = () => select(original);
+  reset.onclick = () => select(defaultWallpaper);
   $('#confirm-remove-background').onclick = async () => {
     const id = deleting;
     confirmation.close();
@@ -361,7 +399,7 @@ export function setupBackground(onRemoved) {
       images.delete(id);
       images.delete('display:' + id);
       images.delete('thumb:' + id);
-      if (state.selected === id) state.selected = original;
+      if (state.selected === id) state.selected = defaultWallpaper;
     });
     if (removed) await onRemoved(id);
   };
@@ -372,6 +410,10 @@ export function setupBackground(onRemoved) {
   });
   return {
     refresh,
+    imported() {
+      channel.postMessage('changed');
+      return refresh();
+    },
     translate() {
       general.translate();
       group.translate();

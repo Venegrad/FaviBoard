@@ -1,5 +1,6 @@
-import { $, t, button, element, icon, notice, parseAddress } from '../shared/common.js';
+import { $, t, button, element, notice, parseAddress } from '../shared/common.js';
 import { listIcon } from '../shared/favicons.js';
+import { deleteBookmark, folderContents, setupBookmarks } from './bookmarks.js';
 
 const sections = {
   bookmarks: {
@@ -37,27 +38,6 @@ function pageRow(item, { pin, remove }, visited) {
     row.append(trash);
   }
   return row;
-}
-
-function bookmarkTree(nodes, actions, folders) {
-  const fragment = document.createDocumentFragment();
-  for (const node of nodes) {
-    if (node.children) {
-      const children = bookmarkTree(node.children, actions, folders);
-      if (!children.hasChildNodes()) continue;
-      const folder = element('details');
-      folder.dataset.folder = node.id;
-      folder.open = folders.get(node.id) ?? (node.folderType === 'bookmarks-bar');
-      const summary = element('summary');
-      summary.append(icon('folder'), element('span', '', node.title || t('bookmarks')));
-      folder.append(summary, children);
-      fragment.append(folder);
-    } else {
-      const row = pageRow(node, actions);
-      if (row) fragment.append(row);
-    }
-  }
-  return fragment;
 }
 
 function historyList(pages, actions, batch) {
@@ -100,6 +80,12 @@ export function setupLibrary(onPin) {
   const confirmation = $('#library-confirm');
   const confirmDelete = $('#library-confirm-delete');
   const actions = { pin, remove: (item, title) => askToRemove({ item, title }) };
+  const bookmarks = setupBookmarks(list, item => pageRow(item, actions), actions.remove, reveal => {
+    if (active !== 'bookmarks') return;
+    if (reveal) search.value = '';
+    refreshList();
+  });
+  const bookmarkEvents = ['onCreated', 'onChanged', 'onRemoved', 'onMoved', 'onChildrenReordered'];
   let active, timer, paging, pending;
   let loaded = 0;
   // Invalidate pending reads on close, new input, section change or revoked access.
@@ -112,20 +98,23 @@ export function setupLibrary(onPin) {
 
   function askToRemove({ item, title, all = false }) {
     if (confirmation.open || confirmDelete.disabled || !active || !consent.hidden) return;
-    if (all ? active !== 'history' : !item?.url) return;
+    if (all ? active !== 'history' : !item?.url && !item?.children) return;
     pending = { kind: active, item, all };
     $('#library-target').hidden = all;
     $('#library-target strong').textContent = title || '';
-    $('#library-target span').textContent = item?.url || '';
     translateConfirmation();
     confirmation.showModal();
   }
 
   function translateConfirmation() {
-    const { all, kind } = pending;
+    const { all, kind, item } = pending;
     const history = kind === 'history';
-    $('#library-confirm-title').textContent = t(all ? 'confirmHistory' : history ? 'confirmVisit' : 'confirmBookmark');
-    $('#library-consequence').textContent = t(all ? 'clearHistoryInfo' : history ? 'deleteVisitInfo' : 'deleteBookmarkInfo');
+    const [title, consequence] = all ? ['confirmHistory', 'clearHistoryInfo'] :
+      history ? ['confirmVisit', 'deleteVisitInfo'] :
+      item.children ? ['confirmFolder', 'deleteFolderInfo'] : ['confirmBookmark', 'deleteBookmarkInfo'];
+    $('#library-target span').textContent = item?.children ? folderContents(item) : item?.url || '';
+    $('#library-confirm-title').textContent = t(title);
+    $('#library-consequence').textContent = t(consequence);
     confirmDelete.textContent = t(all ? 'clearHistory' : 'remove');
   }
 
@@ -142,13 +131,7 @@ export function setupLibrary(onPin) {
     confirmation.close();
     try {
       if (kind === 'bookmarks') {
-        // A bookmark can be edited in Chrome while the confirmation is open.
-        const [latest] = await chrome.bookmarks.get(item.id);
-        if (latest?.url !== item.url || latest.title !== item.title || latest.unmodifiable) {
-          notice('changed');
-          return;
-        }
-        await chrome.bookmarks.remove(item.id);
+        await deleteBookmark(item);
       } else if (all) {
         await chrome.history.deleteAll();
       } else {
@@ -163,6 +146,7 @@ export function setupLibrary(onPin) {
   };
 
   function clear() {
+    bookmarks.clear();
     search.value = '';
     search.parentElement.hidden = consent.hidden = footer.hidden = true;
     list.replaceChildren();
@@ -206,10 +190,11 @@ export function setupLibrary(onPin) {
         paging.loading = false;
         if (pages.length <= count) paging = null;
       } else {
-        const nodes = query ? await chrome.bookmarks.search(query) : (await chrome.bookmarks.getTree())[0].children;
+        const [[root], results] = await Promise.all([
+          chrome.bookmarks.getTree(), query ? chrome.bookmarks.search(query) : null
+        ]);
         if (id !== revision) return;
-        const folders = new Map(Array.from(list.querySelectorAll('details'), el => [el.dataset.folder, el.open]));
-        rows = bookmarkTree(nodes, actions, folders);
+        rows = bookmarks.render(root.children, results && new Set(results.map(item => item.id)));
       }
       if (append) list.append(rows);
       else list.replaceChildren(rows);
@@ -227,7 +212,7 @@ export function setupLibrary(onPin) {
   function refreshList() {
     if (!active || search.parentElement.hidden) return;
     clearTimeout(timer);
-    // Coalesce the API completion and Chrome's removal event, including edits in other tabs.
+    // Coalesce the API completion and Chrome's events, including edits in other tabs.
     timer = setTimeout(() => load(false, true), 35);
   }
 
@@ -235,7 +220,9 @@ export function setupLibrary(onPin) {
     paging = null;
     if (confirmation.open) confirmation.close();
     if (active === 'history') chrome.history?.onVisitRemoved.removeListener(refreshList);
-    if (active === 'bookmarks') chrome.bookmarks?.onRemoved.removeListener(refreshList);
+    if (active === 'bookmarks') {
+      for (const key of bookmarkEvents) chrome.bookmarks?.[key].removeListener(refreshList);
+    }
     active = kind;
     for (const key of Object.keys(sections)) {
       $('#show-' + key).ariaExpanded = String(kind === key);
@@ -266,8 +253,12 @@ export function setupLibrary(onPin) {
       if (id !== revision) return;
       if (allowed) {
         if (kind === 'history') chrome.history.onVisitRemoved.addListener(refreshList);
-        else chrome.bookmarks.onRemoved.addListener(refreshList);
-        footer.hidden = kind !== 'history';
+        else {
+          for (const key of bookmarkEvents) chrome.bookmarks[key].addListener(refreshList);
+        }
+        footer.hidden = false;
+        $('#new-folder').hidden = kind !== 'bookmarks';
+        $('#clear-history').hidden = kind !== 'history';
         search.parentElement.hidden = false;
         load();
       } else {
@@ -290,7 +281,7 @@ export function setupLibrary(onPin) {
     if (!active) clear();
   };
   panel.onkeydown = event => {
-    if (event.key === 'Escape' && !confirmation.open) {
+    if (event.key === 'Escape' && !panel.querySelector('dialog[open]')) {
       event.preventDefault();
       panel.hidePopover();
     }

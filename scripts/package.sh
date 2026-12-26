@@ -10,7 +10,7 @@ trap 'rm -f "$stage/FaviBoard.zip"; rmdir "$stage"' EXIT
   src/toolbar/popup.html src/toolbar/popup.css src/toolbar/*.js \
   src/shared/shared.css src/shared/*.js \
   src/assets/icons/mark.svg src/assets/icons/*.png src/assets/sites/*.svg \
-  src/assets/wallpapers/landscape.svg src/assets/wallpapers/*.webp src/assets/wallpapers/thumbs/*.webp
+  src/assets/wallpapers/*.webp src/assets/wallpapers/thumbs/*.webp
 /usr/bin/unzip -tq "$stage/FaviBoard.zip"
 mv "$stage/FaviBoard.zip" output/FaviBoard.zip
 printf '%s\n' "$PWD/output/FaviBoard.zip"

@@ -99,7 +99,7 @@
     "message": "Näytä kello ja päivämäärä"
   },
   "consentText": {
-    "message": "Salli FaviBoardin näyttää Chromen kirjanmerkit ja hakea niistä. Kirjanmerkkejä poistetaan vain vahvistuksesi jälkeen."
+    "message": "Salli FaviBoardin näyttää, hakea ja järjestellä Chromen kirjanmerkkejä. Kirjanmerkkien ja kansioiden poistaminen vaatii vahvistuksen."
   },
   "allow": {
     "message": "Salli pääsy"
@@ -292,5 +292,47 @@
   },
   "createdBy": {
     "message": "Kehittäjä"
+  },
+  "newFolder": {
+    "message": "Uusi kansio"
+  },
+  "parentFolder": {
+    "message": "Luo kansioon"
+  },
+  "newSubfolder": {
+    "message": "Uusi kansio kansioon ”$1”"
+  },
+  "removeFolder": {
+    "message": "Poista kansio ”$1”"
+  },
+  "confirmFolder": {
+    "message": "Poistetaanko tämä kansio?"
+  },
+  "deleteFolderInfo": {
+    "message": "Chrome poistaa kansion ja kaikki sen sisältämät kirjanmerkit ja alikansiot. FaviBoardin pikakuvakkeet säilyvät."
+  },
+  "myLinks": {
+    "message": "Omat linkit"
+  },
+  "transferInfo": {
+    "message": "Siirrä linkkiryhmäsi laitteiden välillä tuonnin ja viennin avulla."
+  },
+  "exportLinks": {
+    "message": "Vie"
+  },
+  "importLinks": {
+    "message": "Tuo"
+  },
+  "exportFailed": {
+    "message": "JSON-tiedoston luonti epäonnistui."
+  },
+  "invalidFile": {
+    "message": "Valitse kelvollinen FaviBoardista viety JSON-tiedosto."
+  },
+  "imported": {
+    "message": "Tuonti valmis."
+  },
+  "folders": {
+    "message": "Kansiot"
   }
 }

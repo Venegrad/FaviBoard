@@ -29,6 +29,9 @@
     <symbol id="trash" viewBox="0 0 24 24"><path d="M3 6h18M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M5 6l1 13a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2l1-13M10 10v7m4-7v7"/></symbol>
     <symbol id="external" viewBox="0 0 24 24"><path d="M14 4h6v6m0-6L10 14M10 5H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-4"/></symbol>
     <symbol id="folder" viewBox="0 0 24 24"><path d="M2 18V6a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2Z"/></symbol>
+    <symbol id="folder-plus" viewBox="0 0 24 24"><path d="M2 18V6a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2ZM12 10.5v6m-3-3h6"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="upload" viewBox="0 0 24 24"><path d="M12 15V3m-5 5 5-5 5 5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
     <symbol id="star" viewBox="0 0 24 24"><path d="m12 2 3.15 6.4 7.05 1.02-5.1 4.98 1.2 7.02-6.3-3.31-6.3 3.31 1.2-7.02-5.1-4.98L8.85 8.4Z"/></symbol>
   </svg>
   <div id="backdrop" aria-hidden="true"></div>
@@ -132,6 +135,16 @@
       <p id="background-error" class="image-error" role="alert" hidden></p>
     </section>
     <label class="toggle"><span data-text="clock"></span><input type="checkbox" id="clock"></label>
+    <section id="transfer" aria-labelledby="transfer-title">
+      <h3 id="transfer-title" data-text="myLinks"></h3>
+      <p data-text="transferInfo"></p>
+      <div>
+        <button id="export-links"><svg aria-hidden="true"><use href="#download"/></svg><span data-text="exportLinks"></span></button>
+        <button id="import-links"><svg aria-hidden="true"><use href="#upload"/></svg><span data-text="importLinks"></span></button>
+      </div>
+      <input type="file" id="links-file" accept=".json,application/json" hidden>
+      <p id="transfer-status" role="status" hidden></p>
+    </section>
     <button id="disconnect" class="disconnect" hidden><svg aria-hidden="true"><use href="#unbookmark"/></svg><span data-text="disconnect"></span></button>
     <button id="disconnect-history" class="disconnect" hidden><svg aria-hidden="true"><use href="#unhistory"/></svg><span data-text="disconnectHistory"></span></button>
     <a id="developer" href="https://onweeks.com/" target="_blank" rel="noopener noreferrer"><span><span data-text="createdBy"></span> <strong>OnWeeks</strong></span><svg aria-hidden="true"><use href="#external"/></svg></a>
@@ -168,8 +181,28 @@
       <div id="library-list"></div>
     </div>
     <div class="library-footer" hidden>
-      <button id="clear-history" class="danger"><svg aria-hidden="true"><use href="#trash"/></svg><span data-text="clearHistory"></span></button>
+      <button id="new-folder" hidden><svg aria-hidden="true"><use href="#folder-plus"/></svg><span data-text="newFolder"></span></button>
+      <button id="clear-history" class="danger" hidden><svg aria-hidden="true"><use href="#trash"/></svg><span data-text="clearHistory"></span></button>
     </div>
+    <dialog id="folder-editor" aria-labelledby="folder-title">
+      <form id="folder-form">
+        <h2 id="folder-title" data-text="newFolder"></h2>
+        <label><span data-text="name"></span>
+          <input id="folder-name" type="text" maxlength="255" autocomplete="off" required autofocus>
+        </label>
+        <label for="parent-folder" id="parent-label" data-text="parentFolder"></label>
+        <button type="button" id="parent-folder" class="select-trigger" role="combobox" aria-labelledby="parent-label"
+                aria-controls="parent-options" aria-expanded="false" aria-haspopup="listbox" popovertarget="parent-options">
+          <span dir="auto"></span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div id="parent-options" class="select-options" popover="auto" role="listbox" aria-labelledby="parent-label"></div>
+        <footer>
+          <button type="button" data-close data-text="cancel"></button>
+          <button type="submit" id="create-folder" class="primary" data-text="add" disabled></button>
+        </footer>
+      </form>
+    </dialog>
     <dialog id="library-confirm" aria-labelledby="library-confirm-title" aria-describedby="library-consequence">
       <h2 id="library-confirm-title"></h2>
       <div id="library-target"><strong dir="auto"></strong><span dir="ltr"></span></div>

@@ -99,7 +99,7 @@
     "message": "Zobraziť hodiny a dátum"
   },
   "consentText": {
-    "message": "Povoľte FaviBoardu zobrazovať a prehľadávať záložky v Chrome. Záložky sa odstránia až po vašom potvrdení."
+    "message": "Povoľte FaviBoardu zobrazovať, vyhľadávať a usporadúvať záložky Chromu. Odstránenie záložiek a priečinkov vyžaduje vaše potvrdenie."
   },
   "allow": {
     "message": "Povoliť prístup"
@@ -292,5 +292,47 @@
   },
   "createdBy": {
     "message": "Autor"
+  },
+  "newFolder": {
+    "message": "Nový priečinok"
+  },
+  "parentFolder": {
+    "message": "Vytvoriť v priečinku"
+  },
+  "newSubfolder": {
+    "message": "Nový priečinok v priečinku „$1“"
+  },
+  "removeFolder": {
+    "message": "Odstrániť priečinok „$1“"
+  },
+  "confirmFolder": {
+    "message": "Odstrániť tento priečinok?"
+  },
+  "deleteFolderInfo": {
+    "message": "Chrome odstráni priečinok so všetkými záložkami a podpriečinkami. Skratky vo FaviBoarde zostanú zachované."
+  },
+  "myLinks": {
+    "message": "Moje odkazy"
+  },
+  "transferInfo": {
+    "message": "Pomocou importu a exportu môžete prenášať svoje skupiny odkazov medzi zariadeniami."
+  },
+  "exportLinks": {
+    "message": "Exportovať"
+  },
+  "importLinks": {
+    "message": "Importovať"
+  },
+  "exportFailed": {
+    "message": "Súbor JSON sa nepodarilo vytvoriť."
+  },
+  "invalidFile": {
+    "message": "Vyberte platný súbor JSON exportovaný z FaviBoardu."
+  },
+  "imported": {
+    "message": "Import je dokončený."
+  },
+  "folders": {
+    "message": "Priečinky"
   }
 }
